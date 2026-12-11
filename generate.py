@@ -6,40 +6,57 @@ import feedparser
 from google import genai
 from google.genai import types
 
-# Her kaynak için yayın adını (gazete/dergi) ve RSS URL'sini birlikte tutuyoruz
 RSS_SOURCES = [
-    # Global & US
-    {"section": "World News", "region": "US & Global", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"section": "World News", "region": "US & Canada", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
-    # UK & Economy
-    {"section": "World News", "region": "UK & Business", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"},
-    {"section": "World News", "region": "Economy", "source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    # Europe
-    {"section": "World News", "region": "Europe", "source": "DW", "url": "https://rss.dw.com/rdf/rss-en-eu"},
-    {"section": "World News", "region": "Europe", "source": "France 24", "url": "https://www.france24.com/en/europe/rss"},
-    # Asia
-    {"section": "World News", "region": "Asia", "source": "BBC Asia", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"},
-    {"section": "World News", "region": "Asia", "source": "DW Asia", "url": "https://rss.dw.com/rdf/rss-en-asia"},
-    # Tech & Science
-    {"section": "Tech & Science", "region": "Tech", "source": "BBC Tech", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
-    {"section": "Tech & Science", "region": "Tech & Engineering", "source": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
-    {"section": "Tech & Science", "region": "Emerging Tech", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/"},
-    # General Knowledge & Ideas (History, Psychology, Philosophy, Science)
-    {"section": "General Knowledge", "region": "Ideas & Psychology", "source": "Aeon", "url": "https://aeon.co/feed.rss"},
-    {"section": "General Knowledge", "region": "History & Culture", "source": "Smithsonian Magazine", "url": "https://www.smithsonianmag.com/rss/latest_articles/"},
-    {"section": "General Knowledge", "region": "Deep Science", "source": "Quanta Magazine", "url": "https://www.quantamagazine.org/feed/"},
+    # 1. Güncel ve Siyaset Haberleri
+    {"category": "politics", "origin": "Türkiye", "source": "Hürriyet", "url": "https://www.hurriyet.com.tr/rss/gundem"},
+    {"category": "politics", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-gundem"},
+    {"category": "politics", "origin": "ABD", "source": "Politico", "url": "https://rss.politico.com/politics-news.xml"},
+    {"category": "politics", "origin": "Avrupa", "source": "Politico Europe", "url": "https://www.politico.eu/feed/"},
+    {"category": "politics", "origin": "Küresel", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"category": "politics", "origin": "Rusya", "source": "The Moscow Times", "url": "https://www.themoscowtimes.com/rss/news"},
+    {"category": "politics", "origin": "Çin & Asya", "source": "South China Morning Post (SCMP)", "url": "https://www.scmp.com/rss/91/feed"},
+
+    # 2. Köşe Yazıları ve Yorumlar
+    {"category": "opinion", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-yazar"},
+    {"category": "opinion", "origin": "ABD", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml"},
+    {"category": "opinion", "origin": "Birleşik Krallık", "source": "The Guardian", "url": "https://www.theguardian.com/uk/commentisfree/rss"},
+    {"category": "opinion", "origin": "Birleşik Krallık", "source": "The Times", "url": "https://www.thetimes.com/feeds/rss/comment"},
+
+    # 3. Ekonomi ve Finans
+    {"category": "economy", "origin": "Türkiye", "source": "Hürriyet", "url": "https://www.hurriyet.com.tr/rss/ekonomi"},
+    {"category": "economy", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-ekonomi"},
+    {"category": "economy", "origin": "Çin", "source": "Caixin Global", "url": "https://www.caixinglobal.com/rss/news.xml"},
+    {"category": "economy", "origin": "Asya-Pasifik", "source": "The Straits Times", "url": "https://www.straitstimes.com/news/business/rss.xml"},
+    {"category": "economy", "origin": "Avrupa", "source": "Politico Europe", "url": "https://www.politico.eu/section/economy/feed/"},
+    {"category": "economy", "origin": "Küresel", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+
+    # 4. Spor
+    {"category": "sports", "origin": "Türkiye", "source": "Hürriyet", "url": "https://www.hurriyet.com.tr/rss/spor"},
+    {"category": "sports", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-spor"},
+    {"category": "sports", "origin": "Küresel", "source": "BBC News", "url": "https://feeds.bbci.co.uk/sport/rss.xml"},
+    {"category": "sports", "origin": "Birleşik Krallık", "source": "The Guardian", "url": "https://www.theguardian.com/uk/sport/rss"},
+
+    # 5. Kültür, Sanat ve Yaşam
+    {"category": "culture", "origin": "Türkiye", "source": "Hürriyet", "url": "https://www.hurriyet.com.tr/rss/magazin"},
+    {"category": "culture", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-kultur-sanat"},
+    {"category": "culture", "origin": "Türkiye", "source": "Sözcü", "url": "https://www.sozcu.com.tr/feeds-rss-category-yasam"},
+    {"category": "culture", "origin": "Birleşik Krallık", "source": "The Guardian", "url": "https://www.theguardian.com/uk/culture/rss"},
+    {"category": "culture", "origin": "ABD", "source": "The New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Arts.xml"},
+    {"category": "culture", "origin": "Asya-Pasifik", "source": "The Straits Times", "url": "https://www.straitstimes.com/news/life/rss.xml"},
+    {"category": "culture", "origin": "Çin & Asya", "source": "South China Morning Post (SCMP)", "url": "https://www.scmp.com/rss/322262/feed"},
 ]
 
 
 def fetch_news() -> str:
     blocks = []
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; DailyBriefBot/1.0)"}
     for item in RSS_SOURCES:
         url = item["url"]
         source_name = item["source"]
-        section = item["section"]
-        region = item["region"]
+        category = item["category"]
+        origin = item["origin"]
         try:
-            feed = feedparser.parse(url)
+            feed = feedparser.parse(url, request_headers=headers)
             entries_text = []
             for entry in feed.entries[:3]:
                 title = entry.get("title", "").strip()
@@ -49,11 +66,12 @@ def fetch_news() -> str:
                     entries_text.append(f"  * Title: {title} | Summary: {clean_summary}")
             if entries_text:
                 blocks.append(
-                    f"[{section} | {region} | Source: {source_name}]\n" + "\n".join(entries_text)
+                    f"[Category: {category} | Region: {origin} | Newspaper: {source_name}]\n"
+                    + "\n".join(entries_text)
                 )
         except Exception as e:
             print(f"RSS atlandi ({source_name} - {url}): {e}")
-    return "\n\n".join(blocks) if blocks else "Global news, technology, and general knowledge updates."
+    return "\n\n".join(blocks) if blocks else "Turkish and global daily newspaper updates."
 
 
 def generate_briefing(raw_news: str) -> dict:
@@ -61,56 +79,85 @@ def generate_briefing(raw_news: str) -> dict:
     client = genai.Client(api_key=api_key) if api_key else genai.Client()
 
     prompt = f"""
-You are creating a high-value daily morning briefing for a Turkish university student at CEFR B1-B2 level who wants:
-1. Detailed, well-explained news summaries (5-6 sentences per story: what happened, background context, and why it matters).
-2. Explicit source attribution (which newspaper/publication each item comes from, e.g., BBC News, DW, France 24, Ars Technica, MIT Technology Review, Aeon, Smithsonian Magazine, Quanta Magazine).
-3. Strong focus on Tech/Science and General Knowledge (history, psychology, philosophy, culture, science).
-4. Natural English expressions/chunks (phrasal verbs, collocations, everyday idioms) instead of isolated single words—every expression MUST actually appear in your summaries or deep-dive story.
+You are a senior newspaper editor curating a comprehensive daily morning edition combining Turkish newspapers (Hürriyet, Sözcü) and international newspapers (The New York Times, Politico, Politico Europe, The Guardian, The Times, BBC News, The Moscow Times, South China Morning Post (SCMP), Caixin Global, The Straits Times) for a Turkish university student (CEFR B1-B2 English).
 
-Return ONLY valid JSON with this exact schema:
+Organize the raw RSS feeds strictly into the 5 newspaper categories below. Every category MUST include a balanced mix of Turkish items (written in clear, detailed Turkish) and international items (written in detailed B1-B2 English with a short Turkish context note).
+
+Return ONLY valid JSON matching this exact schema:
 {{
-  "headline": "Sharp, engaging title for today's briefing",
-  "read_time": "4 min read",
-  "world_news": [
-    {{
-      "region": "US / UK / Europe / Asia",
-      "source": "Exact publication name from the RSS data",
-      "title": "Clear English headline",
-      "summary": "5-6 detailed sentences in clear B1-B2 English covering the event, context, and impact.",
-      "tr_note": "1-2 short sentences in Turkish explaining background context or nuance."
-    }}
-  ],
-  "tech_and_science": [
-    {{
-      "region": "Tech / Science",
-      "source": "Exact publication name from the RSS data",
-      "title": "Clear English headline",
-      "summary": "5-6 detailed sentences in clear B1-B2 English explaining how it works and why it matters.",
-      "tr_note": "1-2 short sentences in Turkish."
-    }}
-  ],
-  "general_knowledge": {{
-    "source": "Exact publication name (e.g., Aeon, Smithsonian Magazine, Quanta Magazine)",
-    "category": "History / Psychology / Philosophy / Science",
-    "topic": "Compelling title of the deep-dive idea or discovery",
-    "story": "6-7 rich, clear B1-B2 English sentences explaining the concept, story, and insight.",
-    "tr_takeaway": "2 clear sentences in Turkish summarizing the core takeaway."
+  "headline": "Günün Manşeti / Today's Front Page Headline",
+  "read_time": "5 min read",
+  "sections": {{
+    "politics": [
+      {{
+        "origin": "Türkiye / ABD / Avrupa / Küresel / Rusya / Çin & Asya",
+        "source": "Exact newspaper name (e.g., Hürriyet, Sözcü, Politico, Politico Europe, BBC News, The Moscow Times, South China Morning Post (SCMP))",
+        "lang": "tr or en",
+        "title": "Headline in the item's language",
+        "summary": "4-5 detailed sentences explaining the news, background, and significance.",
+        "tr_note": "If lang is 'en', 1-2 short sentences in Turkish giving context. If lang is 'tr', leave empty string ''."
+      }}
+    ],
+    "opinion": [
+      {{
+        "origin": "Türkiye / ABD / Birleşik Krallık",
+        "source": "Exact newspaper name (Sözcü, The New York Times, The Guardian, The Times)",
+        "lang": "tr or en",
+        "title": "Column or essay title",
+        "summary": "4-5 detailed sentences summarizing the author's main argument and analysis.",
+        "tr_note": "If lang is 'en', 1-2 short sentences in Turkish. If lang is 'tr', ''."
+      }}
+    ],
+    "economy": [
+      {{
+        "origin": "Türkiye / Çin / Asya-Pasifik / Avrupa / Küresel",
+        "source": "Exact newspaper name (Hürriyet, Sözcü, Caixin Global, The Straits Times, Politico Europe, BBC News)",
+        "lang": "tr or en",
+        "title": "Economy & finance headline",
+        "summary": "4-5 detailed sentences covering market data, business news, or economic impact.",
+        "tr_note": "If lang is 'en', 1-2 short sentences in Turkish. If lang is 'tr', ''."
+      }}
+    ],
+    "sports": [
+      {{
+        "origin": "Türkiye / Küresel / Birleşik Krallık",
+        "source": "Exact newspaper name (Hürriyet, Sözcü, BBC News, The Guardian)",
+        "lang": "tr or en",
+        "title": "Sports headline",
+        "summary": "4-5 detailed sentences covering match results, transfer news, or athlete updates.",
+        "tr_note": "If lang is 'en', 1-2 short sentences in Turkish. If lang is 'tr', ''."
+      }}
+    ],
+    "culture": [
+      {{
+        "origin": "Türkiye / Birleşik Krallık / ABD / Asya-Pasifik / Çin & Asya",
+        "source": "Exact newspaper name (Hürriyet, Sözcü, The Guardian, The New York Times, The Straits Times, South China Morning Post (SCMP))",
+        "lang": "tr or en",
+        "title": "Culture, arts, or lifestyle headline",
+        "summary": "4-5 detailed sentences covering cinema, music, arts, health, or lifestyle.",
+        "tr_note": "If lang is 'en', 1-2 short sentences in Turkish. If lang is 'tr', ''."
+      }}
+    ]
   }},
   "expressions": [
     {{
-      "phrase": "Natural phrasal verb, collocation, or everyday expression (2-5 words) actually used in the text above",
+      "phrase": "Natural phrasal verb, collocation, or everyday expression used in the English items above",
       "type": "Phrasal Verb / Collocation / Idiom",
-      "meaning_en": "Clear B1-B2 English explanation",
-      "meaning_tr": "Natural Turkish meaning",
-      "in_context": "Short sentence showing natural usage"
+      "meaning_en": "Clear B1-B2 English definition",
+      "meaning_tr": "Natural Turkish equivalent",
+      "in_context": "Natural example sentence"
     }}
   ]
 }}
 
 Rules:
-- Include 4 items in world_news, 2 items in tech_and_science, 1 rich general_knowledge item, and 7 expressions.
-- Make sure every item includes its accurate 'source' publication name.
-- Prioritize natural multi-word expressions (phrasal verbs, collocations, set phrases) over single words.
+- Put 4-5 items in 'politics' (covering Türkiye, US/Europe, Russia, and China/Asia).
+- Put 3 items in 'opinion' (combining Sözcü columnists with NYT, The Guardian, or The Times).
+- Put 3-4 items in 'economy' (combining Türkiye with Caixin Global, The Straits Times, Politico Europe, or BBC News).
+- Put 3 items in 'sports' (combining Hürriyet/Sözcü with BBC News or The Guardian).
+- Put 3-4 items in 'culture' (combining Hürriyet/Sözcü with The Guardian, NYT, The Straits Times, or SCMP).
+- Include 7 useful English expressions (phrasal verbs, collocations, idioms) extracted from the English items.
+- Always state the exact newspaper name in 'source'.
 
 RSS DATA:
 {raw_news}
@@ -132,7 +179,7 @@ RSS DATA:
                 if text.startswith("json"):
                     text = text[4:].strip()
             data = json.loads(text)
-            if isinstance(data, dict) and data.get("headline"):
+            if isinstance(data, dict) and data.get("sections"):
                 return data
         except Exception as e:
             wait = min(attempt * 5, 25)
@@ -140,32 +187,31 @@ RSS DATA:
             time.sleep(wait)
 
     return {
-        "headline": "Daily Briefing — Model Busy, Retry Soon",
+        "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
         "read_time": "2 min read",
-        "world_news": [
-            {
-                "region": "Global",
-                "source": "System Notice",
-                "title": "Temporary high demand on the language model",
-                "summary": "The briefing generator hit temporary high demand before completing all sections. You can trigger the workflow again shortly to pull fresh stories across world news, science, and culture. In the meantime, the archive remains available from the top date selector.",
-                "tr_note": "Model tarafında anlık yoğunluk yaşandı; birkaç dakika sonra yeniden çalıştırdığında güncel bülten eklenecek."
-            }
-        ],
-        "tech_and_science": [],
-        "general_knowledge": {
-            "source": "Learning Note",
-            "category": "Psychology",
-            "topic": "Chunking in Language Acquisition",
-            "story": "Learners remember multi-word chunks more easily than isolated words because the brain stores familiar combinations as single units. Spotting phrases like 'step up efforts' or 'shed light on' helps you build fluency faster.",
-            "tr_takeaway": "Kelimeleri tek tek ezberlemek yerine kalıp halinde görmek akıcılığı hızlandırır."
+        "sections": {
+            "politics": [
+                {
+                    "origin": "Sistem",
+                    "source": "Günlük Gazete",
+                    "lang": "tr",
+                    "title": "Model tarafında anlık yoğunluk yaşandı",
+                    "summary": "Yapay zeka servisi bu çalıştırmada geçici yoğunluk nedeniyle yanıt veremedi. Birkaç dakika sonra GitHub Actions üzerinden tekrar çalıştırdığında seçtiğin 11 gazetenin güncel baskısı hazırlanacaktır.",
+                    "tr_note": ""
+                }
+            ],
+            "opinion": [],
+            "economy": [],
+            "sports": [],
+            "culture": []
         },
         "expressions": [
             {
                 "phrase": "shed light on",
                 "type": "Collocation",
-                "meaning_en": "to make something easier to understand by providing new information",
-                "meaning_tr": "bir konuya ışık tutmak, aydınlatmak",
-                "in_context": "New findings shed light on how early cities adapted to climate shifts."
+                "meaning_en": "to clarify or explain something",
+                "meaning_tr": "aydınlatmak, ışık tutmak",
+                "in_context": "Analysts shed light on the recent market shift."
             }
         ]
     }
@@ -174,13 +220,13 @@ RSS DATA:
 def render_html(archive: list) -> str:
     archive_json = json.dumps(archive, ensure_ascii=False)
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#0d0d0d" />
-  <title>Daily Global & English Briefing</title>
+  <title>Günlük Gazete — TR & Dünya</title>
   <style>
     :root {{
       --bg: #0d0d0d;
@@ -191,13 +237,14 @@ def render_html(archive: list) -> str:
       --accent: #ff6b00;
     }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+    html {{ scroll-behavior: smooth; }}
     body {{
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.68;
-      padding: 18px 16px 68px;
-      max-width: 700px;
+      padding: 16px 16px 72px;
+      max-width: 720px;
       margin: 0 auto;
     }}
     header {{
@@ -205,8 +252,8 @@ def render_html(archive: list) -> str:
       justify-content: space-between;
       align-items: center;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 14px;
-      margin-bottom: 18px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
       gap: 10px;
     }}
     .brand {{ font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }}
@@ -219,6 +266,28 @@ def render_html(archive: list) -> str:
       border-radius: 10px;
       font-size: 0.85rem;
     }}
+    .nav-bar {{
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 6px 0 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      scrollbar-width: none;
+    }}
+    .nav-bar::-webkit-scrollbar {{ display: none; }}
+    .nav-pill {{
+      white-space: nowrap;
+      text-decoration: none;
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }}
+    .nav-pill:hover {{ border-color: var(--accent); color: var(--accent); }}
     .meta-row {{
       display: flex;
       align-items: center;
@@ -228,20 +297,30 @@ def render_html(archive: list) -> str:
       color: var(--muted);
     }}
     .read-pill {{
-      background: #222222;
+      background: #222;
       border: 1px solid var(--border);
       color: var(--text);
       padding: 2px 8px;
       border-radius: 999px;
       font-size: 0.75rem;
     }}
-    h1 {{ font-size: 1.45rem; margin-bottom: 16px; line-height: 1.28; }}
-    h2 {{
-      font-size: 0.8rem;
+    h1 {{ font-size: 1.45rem; margin-bottom: 14px; line-height: 1.3; }}
+    .category-header {{
+      margin: 30px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 16px;
+    }}
+    .category-header h2 {{
+      font-size: 0.92rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.05em;
       color: var(--accent);
-      margin: 26px 0 12px;
+    }}
+    .category-sub {{
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
     }}
     .card {{
       background: var(--card);
@@ -254,7 +333,7 @@ def render_html(archive: list) -> str:
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
+      gap: 7px;
       margin-bottom: 10px;
     }}
     .badge {{
@@ -268,14 +347,22 @@ def render_html(archive: list) -> str:
       text-transform: uppercase;
     }}
     .source-tag {{
-      font-size: 0.75rem;
+      font-size: 0.76rem;
+      color: #ffffff;
+      background: #242424;
+      border: 1px solid #333333;
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-weight: 700;
+    }}
+    .lang-tag {{
+      font-size: 0.7rem;
       color: var(--muted);
-      background: #202020;
       border: 1px solid var(--border);
-      padding: 2px 8px;
+      padding: 2px 6px;
       border-radius: 6px;
     }}
-    .card h3 {{ font-size: 1.06rem; margin-bottom: 8px; line-height: 1.35; }}
+    .card h3 {{ font-size: 1.05rem; margin-bottom: 8px; line-height: 1.36; }}
     .card p {{ font-size: 0.95rem; color: #e8e8e8; }}
     .tr-note {{
       margin-top: 11px;
@@ -311,10 +398,21 @@ def render_html(archive: list) -> str:
 </head>
 <body>
   <header>
-    <div class="brand">DAILY<span>BRIEF</span></div>
+    <div class="brand">GÜNLÜK<span>GAZETE</span></div>
     <select id="dateSelect"></select>
   </header>
+
+  <nav class="nav-bar">
+    <a class="nav-pill" href="#sec-politics">1. Güncel & Siyaset</a>
+    <a class="nav-pill" href="#sec-opinion">2. Köşe Yazıları</a>
+    <a class="nav-pill" href="#sec-economy">3. Ekonomi & Finans</a>
+    <a class="nav-pill" href="#sec-sports">4. Spor</a>
+    <a class="nav-pill" href="#sec-culture">5. Kültür, Sanat & Yaşam</a>
+    <a class="nav-pill" href="#sec-phrases">İngilizce Kalıplar</a>
+  </nav>
+
   <main id="app"></main>
+
   <script>
     const ARCHIVE = {archive_json};
     const select = document.getElementById("dateSelect");
@@ -323,20 +421,24 @@ def render_html(archive: list) -> str:
     ARCHIVE.forEach((entry, idx) => {{
       const opt = document.createElement("option");
       opt.value = idx;
-      opt.textContent = entry.date;
+      opt.textContent = entry.date + (idx === 0 ? " (Bugün)" : "");
       select.appendChild(opt);
     }});
 
-    function renderArticleCards(list) {{
-      return (list || []).map(item => `
+    function renderCards(items) {{
+      if (!items || !items.length) {{
+        return '<div class="card"><p style="color:var(--muted);">Bu kategori için bugün içerik bulunamadı.</p></div>';
+      }}
+      return items.map(item => `
         <div class="card">
           <div class="tags">
-            <span class="badge">${{item.region || "Brief"}}</span>
-            <span class="source-tag">Source: ${{item.source || "RSS"}}</span>
+            <span class="badge">${{item.origin || "Gündem"}}</span>
+            <span class="source-tag">📰 ${{item.source || "Gazete"}}</span>
+            <span class="lang-tag">${{(item.lang || "tr").toUpperCase()}}</span>
           </div>
           <h3>${{item.title || ""}}</h3>
           <p>${{item.summary || ""}}</p>
-          <div class="tr-note">💡 ${{item.tr_note || ""}}</div>
+          ${{item.tr_note ? `<div class="tr-note">💡 ${{item.tr_note}}</div>` : ""}}
         </div>
       `).join("");
     }}
@@ -345,22 +447,7 @@ def render_html(archive: list) -> str:
       const entry = ARCHIVE[index];
       if (!entry) return;
       const data = entry.content || {{}};
-
-      const worldHtml = renderArticleCards(data.world_news);
-      const techHtml = renderArticleCards(data.tech_and_science);
-
-      const gk = data.general_knowledge || {{}};
-      const gkHtml = gk.topic ? `
-        <div class="card" style="border-color: rgba(255,107,0,0.45);">
-          <div class="tags">
-            <span class="badge">${{gk.category || "General Knowledge"}}</span>
-            <span class="source-tag">Source: ${{gk.source || "Curated"}}</span>
-          </div>
-          <h3>${{gk.topic}}</h3>
-          <p>${{gk.story || ""}}</p>
-          <div class="tr-note">🧠 ${{gk.tr_takeaway || ""}}</div>
-        </div>
-      ` : "";
+      const sec = data.sections || {{}};
 
       const exprHtml = (data.expressions || []).map(ex => `
         <div class="expr-item">
@@ -376,19 +463,45 @@ def render_html(archive: list) -> str:
 
       app.innerHTML = `
         <div class="meta-row">
-          <span>${{entry.date}}</span>
-          <span class="read-pill">⏱ ${{data.read_time || "4 min read"}}</span>
+          <span>${{entry.date}} • Son 7 Gün Arşivi</span>
+          <span class="read-pill">⏱ ${{data.read_time || "5 min read"}}</span>
         </div>
-        <h1>${{data.headline || "Daily Briefing"}}</h1>
+        <h1>${{data.headline || "Günlük Gazete"}}</h1>
 
-        <h2>World & Regional News</h2>
-        ${{worldHtml}}
+        <div class="category-header" id="sec-politics">
+          <h2>1. Güncel ve Siyaset Haberleri</h2>
+          <div class="category-sub">Hürriyet • Sözcü • Politico & Politico Europe • BBC News • The Moscow Times • SCMP</div>
+        </div>
+        ${{renderCards(sec.politics)}}
 
-        <h2>Science, Tech & Ideas</h2>
-        ${{techHtml}}
-        ${{gkHtml}}
+        <div class="category-header" id="sec-opinion">
+          <h2>2. Köşe Yazıları ve Yorumlar</h2>
+          <div class="category-sub">Sözcü • The New York Times • The Guardian • The Times</div>
+        </div>
+        ${{renderCards(sec.opinion)}}
 
-        <h2>Phrases & Collocations in Context</h2>
+        <div class="category-header" id="sec-economy">
+          <h2>3. Ekonomi ve Finans</h2>
+          <div class="category-sub">Hürriyet • Sözcü • Caixin Global • The Straits Times • Politico Europe • BBC News</div>
+        </div>
+        ${{renderCards(sec.economy)}}
+
+        <div class="category-header" id="sec-sports">
+          <h2>4. Spor</h2>
+          <div class="category-sub">Hürriyet • Sözcü • BBC News • The Guardian</div>
+        </div>
+        ${{renderCards(sec.sports)}}
+
+        <div class="category-header" id="sec-culture">
+          <h2>5. Kültür, Sanat ve Yaşam</h2>
+          <div class="category-sub">Hürriyet • Sözcü • The Guardian • The New York Times • The Straits Times • SCMP</div>
+        </div>
+        ${{renderCards(sec.culture)}}
+
+        <div class="category-header" id="sec-phrases">
+          <h2>Phrases & Collocations (İngilizce Kalıplar)</h2>
+          <div class="category-sub">Bugünkü İngilizce haber ve köşe yazılarından seçilen doğal ifadeler</div>
+        </div>
         <div class="card">${{exprHtml}}</div>
       `;
     }}
@@ -414,9 +527,10 @@ def main():
     else:
         archive = []
 
+    # Bugünü güncelle ve yalnızca son 7 günü sakla
     archive = [item for item in archive if item.get("date") != today_str]
     archive.insert(0, {"date": today_str, "content": briefing})
-    archive = archive[:60]
+    archive = archive[:7]
 
     with open(archive_file, "w", encoding="utf-8") as f:
         json.dump(archive, f, ensure_ascii=False, indent=2)
@@ -425,7 +539,7 @@ def main():
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(html_output)
 
-    print(f"Bulten olusturuldu: {today_str}")
+    print(f"Gunluk gazete olusturuldu (Son 7 gun arsivi): {today_str}")
 
 
 if __name__ == "__main__":
