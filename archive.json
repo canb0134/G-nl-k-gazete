@@ -2,93 +2,110 @@
   {
     "date": "2026-12-11",
     "content": {
-      "headline": "Global Leadership Changes, Economic Updates, and Tech Security Alerts",
+      "headline": "Global Shifts in Politics, Tech Vulnerabilities, and the Physics of Quantum AI",
+      "read_time": "4 min read",
       "world_news": [
         {
-          "region": "US / UK",
-          "title": "Gadi Eisenkot Takes Office as Israel's New Prime Minister",
-          "summary": "Former military chief Gadi Eisenkot has formed a diverse coalition and taken over as Israel's new prime minister after ousting Benjamin Netanyahu. Eisenkot promised to change the country's political course and received congratulations from Donald Trump. This historic leadership shift comes at a critical time for the region.",
-          "tr_note": "Eski askeri lider Gadi Eisenkot, Binyamin Netanyahu'yu görevden alarak İsrail'in yeni başbakanı oldu."
+          "region": "US / UK / Europe / Asia",
+          "source": "BBC News",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "summary": "The political landscape in the Middle East has shifted dramatically as a new government takes office in Israel. Former military chief Gadi Eisenkot has successfully led the most diverse coalition in the nation's history to remove Benjamin Netanyahu from power. Following this historic transition, the US president promptly invited Eisenkot to visit the White House for formal discussions. Meanwhile, Netanyahu has publicly vowed to keep fighting, signaling that domestic political friction is far from over. Observers are watching closely to see how this new leadership will alter regional diplomacy and internal stability.",
+          "tr_note": "Benjamin Netanyahu'nin iktidardan düşmesi ve Gadi Eisenkot'un koalisyon kurması İsrail siyasetinde yeni bir dönemin başlangıcı olarak görülüyor."
         },
         {
-          "region": "Europe",
-          "title": "EU Reaches Agreement on the Digital Euro",
-          "summary": "The European Union has agreed on plans to create a digital euro to complement traditional physical cash. This new digital currency is Europe's strategic response to a growing reliance on American payment networks like Visa and MasterCard. Officials hope it will strengthen the bloc's financial independence.",
-          "tr_note": "Avrupa Birliği, ABD ödeme sistemlerine bağımlılığı azaltmak için dijital euro konusunda önemli bir anlaşmaya vardı."
+          "region": "US / UK / Europe / Asia",
+          "source": "DW",
+          "title": "EU reaches key agreement on digital euro",
+          "summary": "European officials have reached a landmark agreement regarding the development and implementation of a digital euro. This upcoming digital currency is primarily intended to complement physical cash rather than completely replace it. More importantly, it serves as Europe's strategic response to a growing economic dependency on foreign payment systems like Visa and MasterCard. Policymakers hope that creating an independent financial framework will protect the eurozone from external economic shocks. Financial analysts expect further technical rollouts over the coming months as testing phases begin.",
+          "tr_note": "Avrupa Birliği, ABD merkezli ödeme sistemlerine olan bağımlılığı azaltmak için dijital euro projesinde kritik bir anlaşmaya vardı."
         },
         {
-          "region": "Asia",
-          "title": "Cyclone Kaani Threatens the Maldives After Flooding Sri Lanka",
-          "summary": "The Maldives has declared a state of national disaster as severe weather approaches the island nation. Before heading toward the Maldives, Cyclone Kaani caused heavy flooding and widespread damage in Sri Lanka. Authorities are taking emergency precautions to protect residents and tourists.",
-          "tr_note": "Sri Lanka'da sel felaketine yol açan Kaani Kasırgası, Maldivler'de ulusal afet ilan edilmesine neden oldu."
+          "region": "US / UK / Europe / Asia",
+          "source": "France 24",
+          "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
+          "summary": "Tensions escalated sharply in Ukraine following a wave of overnight ballistic missile strikes conducted by Russia. The attacks heavily impacted the city of Dnipro and caused visible damage to Kyiv’s critical infrastructure, including the Southern Bridge. Journalists on the ground described the explosions as extremely loud and frightening for local residents. Although the damaged bridge was temporarily closed for urgent repairs, authorities partially reopened it for restricted traffic by Friday morning. President Volodymyr Zelensky has once again urgently appealed to international allies for enhanced air defence support.",
+          "tr_note": "Ukrayna'nın Dnipro ve başkent Kıyiv bölgelerine düzenlenen şiddetli füze saldırıları altyapıya zarar verirken, hava savunma sistemleri ihtiyacını yeniden gündeme getirdi."
         },
         {
-          "region": "Tech",
-          "title": "Critical Windows Security Vulnerability Under Active Attack",
-          "summary": "Thousands of organizations worldwide have been hit by a critical Windows security flaw currently being exploited by hackers. Security experts warn that many affected companies might not even realize they have been compromised. Users and administrators are urged to apply patch updates immediately.",
-          "tr_note": "Binlerce kuruluşu etkileyen kritik bir Windows açığı, hackerlar tarafından aktif olarak kötüye kullanılıyor."
-        },
-        {
-          "region": "Europe",
-          "title": "Ursula von der Leyen Rules Out a Third Term as EU Chief",
-          "summary": "European Commission President Ursula von der Leyen has announced she will not run for a third term when her current mandate ends in 2029. While she did not reveal her future career plans, she mentioned a desire to spend more time with her family. Her decision opens the door for future leadership discussions in Europe.",
-          "tr_note": "Avrupa Komisyonu Başkanı Ursula von der Leyen, 2029'daki görev süresinin ardından üçüncü bir dönem aday olmayacağını açıkladı."
+          "region": "US / UK / Europe / Asia",
+          "source": "DW Asia",
+          "title": "India news: New H-1B visa salary requirements could hit Indian workers",
+          "summary": "Indian professionals working abroad are facing new uncertainties as the US administration moves to raise minimum wage thresholds for H-1B visas. These employment-based visa adjustments are designed to overhaul current immigration standards but could significantly disadvantage foreign applicants. Historical data shows that Indian nationals accounted for nearly seventy percent of all approved H-1B petitions last year. Consequently, tech companies and prospective workers are scrambling to assess how these stricter salary criteria will affect future employment pipelines.",
+          "tr_note": "ABD'nin H-1B vizesi için asgari ücret eşiklerini yükseltmesi, bu vizelerin çoğunu alan Hintli teknoloji çalışanlarını ve şirketleri endişelendiriyor."
         }
       ],
-      "did_you_know": {
-        "topic": "The Mystery of 'Green Arabia'",
-        "story": "Scientists have discovered that the Arabian Peninsula, which is mostly dry desert today, was once a lush, green landscape filled with lakes and rivers. Ancient climate shifts transformed this region repeatedly over thousands of years, allowing humans and animals to thrive there. Researchers use satellite imaging and archaeological digs to uncover ancient riverbeds hidden beneath the sand. These findings completely change our understanding of early human migration out of Africa.",
-        "tr_trkanway": "Günümüzde çöl olan Arabistan Yarımadası'nın geçmişte göller ve nehirlerle dolu yeşil bir bölge olduğu keşfedildi."
+      "tech_and_science": [
+        {
+          "region": "Tech / Science",
+          "source": "Ars Technica",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "summary": "Cybersecurity experts have issued urgent warnings after discovering a severe vulnerability in Microsoft Windows operating systems. This security flaw is currently undergoing active, mass exploitation by malicious hackers in what many describe as a digital free-for-all. Thousands of organizations globally have already been hit by sophisticated NemesIIS exploits before many system administrators even realized they were compromised. Security researchers emphasize that immediate patching is essential to prevent widespread corporate data breaches. Many affected companies may not even know they have been infiltrated yet.",
+          "tr_note": "Windows sistemlerindeki kritik bir açık siber saldırganlar tarafından yoğun şekilde sömürülüyor ve uzmanlar acil yama yapılması konusunda uyarıyor."
+        },
+        {
+          "region": "Tech / Science",
+          "source": "MIT Technology Review",
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping",
+          "summary": "Artificial intelligence is rapidly infiltrating modern medicine, finding its way into specialized fertility treatments like in vitro fertilization. Scientists and doctors are eagerly exploring ways to use automation and machine learning algorithms to screen sperm and analyze eggs more efficiently. However, medical researchers point out that we still lack definitive proof whether these AI tools genuinely improve overall pregnancy success rates. While tech companies promote these innovations as revolutionary breakthroughs, cautious clinicians urge for more rigorous clinical trials. Ultimately, patients are left hoping that computational assistance will genuinely help them build families.",
+          "tr_note": "Yapay zeka tüp bebek (IVF) tedavilerine hızla entegre ediliyor ancak uzmanlar bu teknolojinin başarı oranını gerçekten artırıp artırmadığından henüz emin değil."
+        }
+      ],
+      "general_knowledge": {
+        "source": "Quanta Magazine",
+        "category": "Science",
+        "topic": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+        "story": "Mathematical physics has experienced a massive revival following a pair of dramatic breakthroughs driven by artificial intelligence. Researchers working on the notoriously difficult Yang-Mills Millennium Problem have turned to machine learning to decode complex quantum field theories. This dormant area of science had frustrated theoretical physicists for decades due to its insurmountable mathematical equations. Now, scientists are frantically reinventing the way they work as computational models help bridge stubborn gaps in their calculations. While the entire problem is not yet fully solved, these partial breakthroughs mark a historic milestone in theoretical physics. The fusion of artificial intelligence and fundamental physics is fundamentally changing how humanity approaches the deepest secrets of the universe.",
+        "tr_takeaway": "Yapay zeka modellerinin kuantum alan teorisine uygulanması, onlarca yıldır çözülemeyen Yang-Mills Millennium Problemi'nde çığır açan kısmi ilerlemeler sağladı."
       },
-      "vocabulary": [
+      "expressions": [
         {
-          "word": "oust",
-          "pronunciation": "/aʊst/",
-          "meaning_en": "To force someone out of a position of power",
-          "meaning_tr": "Görevden uzaklaştırmak, devirmek",
-          "example": "The new coalition worked together to oust the long-serving prime minister."
+          "phrase": "take office",
+          "type": "Phrasal Verb",
+          "meaning_en": "To assume a position of authority or political power",
+          "meaning_tr": "Göreve başlamak",
+          "in_context": "A new government will take office after ousting the previous prime minister."
         },
         {
-          "word": "complement",
-          "pronunciation": "/ˈkɒmplɪmɛnt/",
-          "meaning_en": "To add to something in a way that improves it",
-          "meaning_tr": "Bütünlemek, tamamlamak",
-          "example": "The digital euro is intended to complement physical cash, not replace it entirely."
+          "phrase": "vow to fight on",
+          "type": "Collocation",
+          "meaning_en": "To promise or determine to continue struggling or opposing",
+          "meaning_tr": "Mücadeleye devam edeceğine söz vermek",
+          "in_context": "Despite losing the election, he vowed to fight on against his political rivals."
         },
         {
-          "word": "evade",
-          "pronunciation": "/ɪˈveɪd/",
-          "meaning_en": "To escape or avoid someone or something, especially cleverly",
-          "meaning_tr": "Kaçınmak, kurtulmak, yakayı ele vermemek",
-          "example": "The escaped tiger managed to evade the search party for several days."
+          "phrase": "reach a landmark agreement",
+          "type": "Collocation",
+          "meaning_en": "To successfully conclude a very important and historic deal",
+          "meaning_tr": "Dönüm noktası niteliğinde bir anlaşmaya varmak",
+          "in_context": "European officials reached a landmark agreement on the digital euro."
         },
         {
-          "word": "vulnerability",
-          "pronunciation": "/ˌvʌlnərəˈbɪləti/",
-          "meaning_en": "A weakness that can be attacked or exploited",
-          "meaning_tr": "Zayıflık, güvenlik açık noktası",
-          "example": "IT experts quickly fixed the critical software vulnerability."
+          "phrase": "scramble to assess",
+          "type": "Collocation",
+          "meaning_en": "To rush hastily in order to evaluate or understand a sudden situation",
+          "meaning_tr": "Durumu değerlendirmek için telaşla çabalamak",
+          "in_context": "Tech companies are scrambling to assess how the new visa rules will affect them."
         },
         {
-          "word": "robust",
-          "pronunciation": "/rəʊˈbʌst/",
-          "meaning_en": "Strong and healthy; vigorous",
-          "meaning_tr": "Güçlü, sağlam, dirençli",
-          "example": "Despite some slowing in October, overall economic growth remains robust."
+          "phrase": "undergo active exploitation",
+          "type": "Collocation",
+          "meaning_en": "To be actively attacked or taken advantage of by malicious actors",
+          "meaning_tr": "Aktif olarak kötüye kullanılmaya / sömürülmeye maruz kalmak",
+          "in_context": "The security flaw is currently undergoing active exploitation by hackers."
         },
         {
-          "word": "exploit",
-          "pronunciation": "/ɪkˈsplɔɪt/",
-          "meaning_en": "To make use of a weakness for one's own advantage",
-          "meaning_tr": "Kötüye kullanmak, istismar etmek, sömürmek",
-          "example": "Hackers continue to exploit security flaws in outdated operating systems."
+          "phrase": "find its way into",
+          "type": "Idiom",
+          "meaning_en": "To eventually enter or be included in a field or place",
+          "meaning_tr": "Bir alana sızmak / dahil olmak",
+          "in_context": "Artificial intelligence is rapidly finding its way into modern medicine."
         },
         {
-          "word": "reassure",
-          "pronunciation": "/ˌriːəˈʃʊə/",
-          "meaning_en": "To say or do something to remove someone's doubts or fears",
-          "meaning_tr": "Gönlünü almak, güvence vermek",
-          "example": "The prime minister tried to reassure citizens after the cyber attacks."
+          "phrase": "turn to",
+          "type": "Phrasal Verb",
+          "meaning_en": "To apply to someone or something for help, advice, or a solution",
+          "meaning_tr": "Yardım veya çözüm için başvurmak",
+          "in_context": "Physicists turned to machine learning to solve complex quantum equations."
         }
       ]
     }
