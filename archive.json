@@ -2,110 +2,213 @@
   {
     "date": "2026-12-11",
     "content": {
-      "headline": "Global Shifts in Politics, Tech Vulnerabilities, and the Physics of Quantum AI",
-      "read_time": "4 min read",
-      "world_news": [
-        {
-          "region": "US / UK / Europe / Asia",
-          "source": "BBC News",
-          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "summary": "The political landscape in the Middle East has shifted dramatically as a new government takes office in Israel. Former military chief Gadi Eisenkot has successfully led the most diverse coalition in the nation's history to remove Benjamin Netanyahu from power. Following this historic transition, the US president promptly invited Eisenkot to visit the White House for formal discussions. Meanwhile, Netanyahu has publicly vowed to keep fighting, signaling that domestic political friction is far from over. Observers are watching closely to see how this new leadership will alter regional diplomacy and internal stability.",
-          "tr_note": "Benjamin Netanyahu'nin iktidardan düşmesi ve Gadi Eisenkot'un koalisyon kurması İsrail siyasetinde yeni bir dönemin başlangıcı olarak görülüyor."
-        },
-        {
-          "region": "US / UK / Europe / Asia",
-          "source": "DW",
-          "title": "EU reaches key agreement on digital euro",
-          "summary": "European officials have reached a landmark agreement regarding the development and implementation of a digital euro. This upcoming digital currency is primarily intended to complement physical cash rather than completely replace it. More importantly, it serves as Europe's strategic response to a growing economic dependency on foreign payment systems like Visa and MasterCard. Policymakers hope that creating an independent financial framework will protect the eurozone from external economic shocks. Financial analysts expect further technical rollouts over the coming months as testing phases begin.",
-          "tr_note": "Avrupa Birliği, ABD merkezli ödeme sistemlerine olan bağımlılığı azaltmak için dijital euro projesinde kritik bir anlaşmaya vardı."
-        },
-        {
-          "region": "US / UK / Europe / Asia",
-          "source": "France 24",
-          "title": "‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged",
-          "summary": "Tensions escalated sharply in Ukraine following a wave of overnight ballistic missile strikes conducted by Russia. The attacks heavily impacted the city of Dnipro and caused visible damage to Kyiv’s critical infrastructure, including the Southern Bridge. Journalists on the ground described the explosions as extremely loud and frightening for local residents. Although the damaged bridge was temporarily closed for urgent repairs, authorities partially reopened it for restricted traffic by Friday morning. President Volodymyr Zelensky has once again urgently appealed to international allies for enhanced air defence support.",
-          "tr_note": "Ukrayna'nın Dnipro ve başkent Kıyiv bölgelerine düzenlenen şiddetli füze saldırıları altyapıya zarar verirken, hava savunma sistemleri ihtiyacını yeniden gündeme getirdi."
-        },
-        {
-          "region": "US / UK / Europe / Asia",
-          "source": "DW Asia",
-          "title": "India news: New H-1B visa salary requirements could hit Indian workers",
-          "summary": "Indian professionals working abroad are facing new uncertainties as the US administration moves to raise minimum wage thresholds for H-1B visas. These employment-based visa adjustments are designed to overhaul current immigration standards but could significantly disadvantage foreign applicants. Historical data shows that Indian nationals accounted for nearly seventy percent of all approved H-1B petitions last year. Consequently, tech companies and prospective workers are scrambling to assess how these stricter salary criteria will affect future employment pipelines.",
-          "tr_note": "ABD'nin H-1B vizesi için asgari ücret eşiklerini yükseltmesi, bu vizelerin çoğunu alan Hintli teknoloji çalışanlarını ve şirketleri endişelendiriyor."
-        }
-      ],
-      "tech_and_science": [
-        {
-          "region": "Tech / Science",
-          "source": "Ars Technica",
-          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-          "summary": "Cybersecurity experts have issued urgent warnings after discovering a severe vulnerability in Microsoft Windows operating systems. This security flaw is currently undergoing active, mass exploitation by malicious hackers in what many describe as a digital free-for-all. Thousands of organizations globally have already been hit by sophisticated NemesIIS exploits before many system administrators even realized they were compromised. Security researchers emphasize that immediate patching is essential to prevent widespread corporate data breaches. Many affected companies may not even know they have been infiltrated yet.",
-          "tr_note": "Windows sistemlerindeki kritik bir açık siber saldırganlar tarafından yoğun şekilde sömürülüyor ve uzmanlar acil yama yapılması konusunda uyarıyor."
-        },
-        {
-          "region": "Tech / Science",
-          "source": "MIT Technology Review",
-          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping",
-          "summary": "Artificial intelligence is rapidly infiltrating modern medicine, finding its way into specialized fertility treatments like in vitro fertilization. Scientists and doctors are eagerly exploring ways to use automation and machine learning algorithms to screen sperm and analyze eggs more efficiently. However, medical researchers point out that we still lack definitive proof whether these AI tools genuinely improve overall pregnancy success rates. While tech companies promote these innovations as revolutionary breakthroughs, cautious clinicians urge for more rigorous clinical trials. Ultimately, patients are left hoping that computational assistance will genuinely help them build families.",
-          "tr_note": "Yapay zeka tüp bebek (IVF) tedavilerine hızla entegre ediliyor ancak uzmanlar bu teknolojinin başarı oranını gerçekten artırıp artırmadığından henüz emin değil."
-        }
-      ],
-      "general_knowledge": {
-        "source": "Quanta Magazine",
-        "category": "Science",
-        "topic": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-        "story": "Mathematical physics has experienced a massive revival following a pair of dramatic breakthroughs driven by artificial intelligence. Researchers working on the notoriously difficult Yang-Mills Millennium Problem have turned to machine learning to decode complex quantum field theories. This dormant area of science had frustrated theoretical physicists for decades due to its insurmountable mathematical equations. Now, scientists are frantically reinventing the way they work as computational models help bridge stubborn gaps in their calculations. While the entire problem is not yet fully solved, these partial breakthroughs mark a historic milestone in theoretical physics. The fusion of artificial intelligence and fundamental physics is fundamentally changing how humanity approaches the deepest secrets of the universe.",
-        "tr_takeaway": "Yapay zeka modellerinin kuantum alan teorisine uygulanması, onlarca yıldır çözülemeyen Yang-Mills Millennium Problemi'nde çığır açan kısmi ilerlemeler sağladı."
+      "headline": "Günün Manşeti / Today's Front Page Headline: Global Political Shifts and Cultural Milestones Dominate the Agenda",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "İçişleri Bakanlığı'ndan 81 ile 'kış' genelgesi! İşte 10 maddelik tedbir planı",
+            "summary": "İçişleri Bakanlığı, vatandaşların can ve mal güvenliğini korumak ve olumsuz hava koşullarının günlük yaşamı aksatmasını önlemek amacıyla 81 ile Kış Tedbirleri Genelgesi gönderdi. Plan kapsamında trafik güvenliği, karla mücadele çalışmaları ve acil durum müdahale ekiplerinin koordinasyonu gibi 10 temel madde yer alıyor. Yetkililer, sürücülerin kış lastiği kullanımı konusunda duyarlı olmalarını ve valiliklerin uyarılarını yakından takip etmelerini istedi. Bu tedbirlerin, özellikle sert geçen kış aylarında yaşanabilecek olası kazaların ve ulaşım aksaklıklarının önüne geçmesi bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "US lawmakers push back against proposed EU tech tax",
+            "summary": "A bipartisan group of US House members has sent a letter urging European officials to drop the controversial digital levy from the latest EU budget proposal. American lawmakers argue that the proposed tech tax unfairly targets US technology companies and could trigger transatlantic trade tensions. The pressure adds significant complexity to Brussels as it attempts to finalize its long-term financial framework amidst competing domestic and international interests. EU leaders must now carefully balance their digital sovereignty goals with the risk of escalating trade disputes with Washington.",
+            "tr_note": "ABD'li milletvekilleri, Avrupa Birliği'nin önerdiği yeni dijital verginin Amerikan teknoloji şirketlerini hedef aldığını belirterek bu tasarının bütçeden çıkarılmasını talep ediyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+            "summary": "The political landscape in Israel is undergoing a major shift as Gadi Eisenkot takes office as the new prime minister following the ouster of long-serving leader Benjamin Netanyahu. US President Donald Trump quickly extended his congratulations and formally invited Eisenkot to visit the White House. Meanwhile, Netanyahu has vowed to continue his political fight, signaling potential internal instability despite the formation of the new government. International observers are closely monitoring how this leadership transition will impact regional diplomacy and ongoing security dynamics in the Middle East.",
+            "tr_note": "İsrail'de Netanyahu'nun dönemi sona ererken yeni Başbakan Gadi Eisenkot göreve başladı ve ABD Başkanı Trump tarafından Beyaz Saray'a davet edildi."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
+            "summary": "Moscow has officially responded to the leadership change in Israel, stating that it expects all positive and pragmatic elements in bilateral relations to be preserved. Russian President Vladimir Putin congratulated Gadi Eisenkot on his new role as prime minister. The Kremlin emphasized the historical ties between the two nations and expressed hope for continued cooperation despite the shifting political tides in the region. Analysts note that maintaining stable diplomatic channels with Israel remains a key priority for Russian foreign policy in the Middle East.",
+            "tr_note": "Moskova yönetimi, İsrail'in yeni Başbakanı Eisenkot'u tebrik ederek iki ülke arasındaki pragmatik ilişkilerin devam etmesini beklediklerini açıkladı."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+            "summary": "Leading figures within China's booming artificial intelligence industry have strongly criticized proposed US restrictions. The new policy would require strict real-time 'know your customer' (KYC) verification for anyone downloading Chinese open-weight AI models in the United States. Industry experts argue that such measures will severely hinder independent researchers, academics, and students who rely on open-source collaboration. This friction highlights the escalating technological rivalry between Washington and Beijing, particularly in cutting-edge fields like machine learning and AI development.",
+            "tr_note": "ABD'nin Çin yapımı açık kaynaklı yapay zeka modellerini indirenler için 'müşterini tanı' (KYC) doğrulaması zorunluluğu getirmesi Çin sektöründe büyük tepki çekti."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Kültür ve sanata vefa ve yerel yönetimlerin sorumlulukları",
+            "summary": "Yazar, son dönemde artan kültürel etkinlikler ve bakanlık ödülleri üzerinden Türkiye'deki sanat altyapısının gelişimini ele alıyor. Yerel yönetimlerin ve merkezi kurumların sanatçıları desteklemesinin toplumsal huzur açısından hayati önem taşıdığını vurguluyor. Eski geleneklerin yaşatılması ve genç kuşağın sanata erişiminin kolaylaştırılması gerektiğinin altı çiziliyor. Yazıda, popülist yaklaşımların aksine kalıcı eserler bırakmanın temel bir devlet ve toplum ödevi olduğu savunuluyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Full marks to Burnham: at least he's brave enough to tackle the crises other PMs preferred to forget",
+            "summary": "Polly Toynbee argues that current political leadership is finally displaying the necessary courage to address long-neglected structural failures in Britain. The author points to decaying parliamentary infrastructure, crumbling social care systems, and complex European relations as problems previous prime ministers deliberately avoided. By confronting these immense challenges head-on, the administration is taking a high-risk political gamble that could redefine national governance. The piece concludes that genuine reform requires confronting uncomfortable truths rather than maintaining convenient political silence.",
+            "tr_note": "Yazar, İngiltere'deki çürüyen altyapı ve ihmal edilen sosyal krizlerle yüzleşme cesareti gösteren mevcut liderliği övüyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "How to Exit the Stage Gracefully",
+            "summary": "This essay explores the lost art of political retirement and stepping down from power with dignity and mutual respect. Focusing on recent examples from veteran American lawmakers, the author contrasts graceful exits with bitter, prolonged clinging to office. The piece argues that knowing when to leave is just as important for a politician's legacy as their legislative achievements. Ultimately, graceful departures help restore public faith in democratic institutions by showing that politicians view public service as temporary rather than permanent ownership.",
+            "tr_note": "Yazı, siyasetçilerin iktidardan onurlu ve zamanında ayrılmasının demokrasiler için ne kadar hayati olduğunu ele alıyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "AB'de sigara vergisini iki katından fazla artıracak uzlaşma",
+            "summary": "Avrupa Birliği ülkeleri, tütün ürünleri üzerindeki vergi yükünü artırmak amacıyla kapsamlı bir mali uzlaşmaya vardılar. Mevcut uygulamada 1000 sigara için 90 euro olan asgari özel tüketim vergisinin, 2032 yılına kadar kademeli olarak iki katından fazla artırılması planlanıyor. Bu hamlenin temel amacı, halk sağlığını korumak, sigara tüketimini caydırmak ve üye ülkeler arasındaki vergi oranlarını dengelemektir. Kararın Türkiye gibi dış ticaret ortaklarını ve küresel tütün pazarını da dolaylı olarak etkilemesi bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
+            "summary": "The holding company behind Lego has announced a major strategic acquisition to buy out financial firms Blackstone and CPPIB from their stakes in the Legoland Park operating company. This significant financial move is designed to reassure bondholders and stabilize market confidence regarding Merlin Entertainments' corporate liabilities. By consolidating ownership, the Lego group aims to streamline operations and ensure long-term brand consistency across its global entertainment assets. Financial analysts view the transaction as a stabilizing force for the themed entertainment sector amid fluctuating economic conditions.",
+            "tr_note": "Lego'nun sahibi olan şirket, Blackstone ve CPPIB'nin Legoland parklarındaki hisselerini satın alarak şirketin mali yapısını güçlendirmeyi hedefliyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "UK economy stalls in October but overall growth robust",
+            "summary": "Official economic data reveals that the United Kingdom's economy completely stalled in October, performing well below initial forecasts by market analysts. Despite this unexpected monthly flatline, economists emphasize that the broader quarterly growth trend remains relatively robust. Factors such as cautious consumer spending and lingering supply chain bottlenecks contributed to the October slowdown. Government officials maintain an optimistic outlook, pointing out that robust fundamentals will help the economy weather short-term volatility.",
+            "tr_note": "İngiltere ekonomisi ekim ayında büyüme kaydedemeyerek beklentilerin altında kalırken, genel ekonomik büyümenin uzun vadede güçlü kalmaya devam ettiği belirtiliyor."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Anadolu Efes'ten Collin Malcolm için sakatlık açıklaması!",
+            "summary": "Anadolu Efes kulübü, kritik Fenerbahçe Tarfin karşılaşmasında sakatlanan oyuncuları Collin Malcolm'un sağlık durumu hakkında resmi bir açıklama yaptı. Yapılan detaylı MR tetkikleri sonucunda başarılı basketbolcunun hamstring bölgesinde yırtık tespit edildiği duyuruldu. Kulüp sağlık ekibi oyuncunun tedavisine hemen başlandığını ancak sahalardan ne kadar uzak kalacağının ilerleyen günlerde netleşeceğini belirtti. Bu gelişme, EuroLeague ve lig maratonunda yoğun bir fikstürden geçen sarı-lacivertli ekip için büyük bir talihsizlik olarak değerlendiriliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Rugby concussion case collapses as court throws out all 530 claims",
+            "summary": "London’s High Court has officially dismissed a landmark class-action lawsuit brought by over 500 former rugby union and league players against World Rugby and domestic governing bodies. The judge ruled that the claims must stand struck out due to the persistent failure of plaintiffs to disclose essential medical records. Legal representatives for the players expressed deep disappointment and indicated that their only remaining recourse is to launch an immediate appeal. This high-profile legal battle highlights the growing tension between player safety and institutional liability in contact sports.",
+            "tr_note": "Londra Yüksek Mahkemesi, eski ragbi oyuncularının beyin sarsıntısı nedeniyle açtığı 530'dan fazla tazminat davasını tıbbi kayıtların sunulmaması gerekçesiyle reddetti."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+            "summary": "Football analysts and legal experts are intensely debating the potential punishment Manchester City could face if their ongoing legal appeal regarding alleged breaches of Premier League profit and sustainability rules fails. Speculation surrounds the severity of sporting sanctions, with theoretical point deductions ranging drastically across various penalty models. A severe points deduction could fundamentally alter the Premier League title race and reshape the upper echelons of English football. The club continues to deny all wrongdoing, setting the stage for one of the most consequential legal verdicts in sports history.",
+            "tr_note": "Manchester City'nin finansal kuralları ihlal ettiği iddiasıyla açılan davayı kaybetmesi durumunda alabileceği olası puan silme cezasının büyüklüğü tartışılıyor."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Osmanlı'nın gizli hazineleri ortaya çıktı: Padişahlar yemek yiyormuş",
+            "summary": "Osmanlı sarayının yüzyıllardır saklı kalan nadide porselenleri ve mutfak eşyaları ilk kez sanatseverlerle buluştu. Padişahların günlük sofra kültürüne ve saray mutfağının inceliklerine ışık tutan bu özel koleksiyon, ziyaretçilerden büyük ilgi görüyor. Sergide yer alan eserler, dönemin hem estetik anlayışını hem de uluslararası saraylar arası diplomatik hediyeleşme geleneklerini gözler önüne seriyor. Uzmanlar, bu tür sergilerin kültürel mirası korumak ve gelecek nesillere aktarmak adına son derece kıymetli olduğunu belirtiyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
+            "summary": "Rockstar Games' highly anticipated blockbuster 'Grand Theft Auto VI' completely dominated the annual Game Awards 2026 by securing eight major trophies, including the coveted Game of the Year award. The game's unprecedented critical and commercial success was celebrated by developers and fans alike around the globe. Additionally, British game studios celebrated success as 'Star Wars: Galactic Racer' won the award for best sports and racing game. The ceremony once again demonstrated the immense cultural and economic influence of the modern video game industry.",
+            "tr_note": "Rockstar Games'in yeni oyunu GTA VI, Game Awards 2026 töreninde yılın oyunu dahil sekiz ödül kazanarak geceye damgasını vurdu."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Rosamund Pike Is Putting a Mother’s Worst Nightmare Onstage, 8 Times a Week",
+            "summary": "Acclaimed actress Rosamund Pike is delivering an emotionally explosive performance on Broadway in Suzie Miller’s gripping new play, 'Inter Alia.' The theatrical production deals with complex and distressing themes surrounding parenting adolescent boys, sexual violence, and the limitations of modern legal frameworks. Performing such an intense and harrowing role eight times a week demands extraordinary physical and emotional stamina from the lead actress. Critics have praised the production for sparking vital, uncomfortable public conversations about justice and maternal responsibility.",
+            "tr_note": "Ünlü aktris Rosamund Pike, Broadway'de anne olmanın zorluklarını ve cinsel şiddeti konu alan 'Inter Alia' adlı oyundaki yoğun performansıyla büyük övgü topluyor."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "Don McLean, US singer-songwriter behind American Pie, dead at 81",
+            "summary": "Don McLean, the legendary American singer-songwriter whose anthemic 1971 masterpiece 'American Pie' captured a generational loss of innocence, has passed away in California at the age of 81. Known for chronicling historic cultural moments through poetic lyricism, McLean also composed other timeless classics such as 'Vincent,' a heartfelt tribute to painter Vincent van Gogh. His brand manager confirmed that the musician died of heart failure resulting from long-standing heart disease. Tributes have poured in from musicians and fans worldwide, mourning the loss of a true musical giant.",
+            "tr_note": "Unutulmaz 'American Pie' şarkısının sahibi ABD'li ünlü müzisyen Don McLean 81 yaşında yaşamını yitirdi."
+          }
+        ]
       },
       "expressions": [
         {
+          "phrase": "push back against",
+          "type": "Phrasal Verb",
+          "meaning_en": "To protest, resist, or oppose something strongly",
+          "meaning_tr": "Karşı çıkmak, direnmek",
+          "in_context": "US lawmakers continue to push back against the proposed digital tax."
+        },
+        {
           "phrase": "take office",
-          "type": "Phrasal Verb",
-          "meaning_en": "To assume a position of authority or political power",
+          "type": "Collocation",
+          "meaning_en": "To officially begin a political job or position",
           "meaning_tr": "Göreve başlamak",
-          "in_context": "A new government will take office after ousting the previous prime minister."
+          "in_context": "The new prime minister will take office on Monday morning."
         },
         {
-          "phrase": "vow to fight on",
+          "phrase": "stand struck out",
           "type": "Collocation",
-          "meaning_en": "To promise or determine to continue struggling or opposing",
-          "meaning_tr": "Mücadeleye devam edeceğine söz vermek",
-          "in_context": "Despite losing the election, he vowed to fight on against his political rivals."
+          "meaning_en": "To be officially cancelled or rejected by a court",
+          "meaning_tr": "Mahkeme tarafından reddedilmek / düşürülmek",
+          "in_context": "The lawsuits stand struck out due to missing documents."
         },
         {
-          "phrase": "reach a landmark agreement",
-          "type": "Collocation",
-          "meaning_en": "To successfully conclude a very important and historic deal",
-          "meaning_tr": "Dönüm noktası niteliğinde bir anlaşmaya varmak",
-          "in_context": "European officials reached a landmark agreement on the digital euro."
-        },
-        {
-          "phrase": "scramble to assess",
-          "type": "Collocation",
-          "meaning_en": "To rush hastily in order to evaluate or understand a sudden situation",
-          "meaning_tr": "Durumu değerlendirmek için telaşla çabalamak",
-          "in_context": "Tech companies are scrambling to assess how the new visa rules will affect them."
-        },
-        {
-          "phrase": "undergo active exploitation",
-          "type": "Collocation",
-          "meaning_en": "To be actively attacked or taken advantage of by malicious actors",
-          "meaning_tr": "Aktif olarak kötüye kullanılmaya / sömürülmeye maruz kalmak",
-          "in_context": "The security flaw is currently undergoing active exploitation by hackers."
-        },
-        {
-          "phrase": "find its way into",
+          "phrase": "sweep the board",
           "type": "Idiom",
-          "meaning_en": "To eventually enter or be included in a field or place",
-          "meaning_tr": "Bir alana sızmak / dahil olmak",
-          "in_context": "Artificial intelligence is rapidly finding its way into modern medicine."
+          "meaning_en": "To win all the prizes or successes in a competition",
+          "meaning_tr": "Bütün ödülleri silip süpürmek / hepsini kazanmak",
+          "in_context": "The new video game managed to sweep the board at the awards."
         },
         {
-          "phrase": "turn to",
+          "phrase": "bear the brunt",
+          "type": "Idiom",
+          "meaning_en": "To receive the main force or worst part of something unpleasant",
+          "meaning_tr": "İşin yükünü çekmek / en büyük zararı göğüslemek",
+          "in_context": "Local businesses often bear the brunt of unexpected economic changes."
+        },
+        {
+          "phrase": "keep track of",
           "type": "Phrasal Verb",
-          "meaning_en": "To apply to someone or something for help, advice, or a solution",
-          "meaning_tr": "Yardım veya çözüm için başvurmak",
-          "in_context": "Physicists turned to machine learning to solve complex quantum equations."
+          "meaning_en": "To stay informed or make sure you know what is happening",
+          "meaning_tr": "Takip etmek, haberdar olmak",
+          "in_context": "Citizens use news apps to keep track of political developments."
+        },
+        {
+          "phrase": "face the music",
+          "type": "Idiom",
+          "meaning_en": "To accept the unpleasant consequences of one's actions",
+          "meaning_tr": "Sonuçlarına katlanmak, cezayı göğüslemek",
+          "in_context": "The corporation had to face the music after breaking the rules."
         }
       ]
     }
