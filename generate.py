@@ -6,54 +6,54 @@ import feedparser
 from google import genai
 from google.genai import types
 
-RSS_FEEDS = {
-    "Global & US": [
-        "https://feeds.bbci.co.uk/news/world/rss.xml",
-        "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml",
-    ],
-    "UK & Economy": [
-        "https://feeds.bbci.co.uk/news/uk/rss.xml",
-        "https://feeds.bbci.co.uk/news/business/rss.xml",
-    ],
-    "Europe": [
-        "https://rss.dw.com/rdf/rss-en-eu",
-        "https://www.france24.com/en/europe/rss",
-    ],
-    "Asia": [
-        "https://feeds.bbci.co.uk/news/world/asia/rss.xml",
-        "https://rss.dw.com/rdf/rss-en-asia",
-    ],
-    "Tech & Science": [
-        "https://feeds.bbci.co.uk/news/technology/rss.xml",
-        "https://feeds.arstechnica.com/arstechnica/index",
-        "https://www.technologyreview.com/feed/",
-    ],
-    "General Knowledge & Ideas": [
-        "https://aeon.co/feed.rss",
-        "https://www.smithsonianmag.com/rss/latest_articles/",
-        "https://www.quantamagazine.org/feed/",
-    ],
-}
+# Her kaynak için yayın adını (gazete/dergi) ve RSS URL'sini birlikte tutuyoruz
+RSS_SOURCES = [
+    # Global & US
+    {"section": "World News", "region": "US & Global", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
+    {"section": "World News", "region": "US & Canada", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
+    # UK & Economy
+    {"section": "World News", "region": "UK & Business", "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"},
+    {"section": "World News", "region": "Economy", "source": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+    # Europe
+    {"section": "World News", "region": "Europe", "source": "DW", "url": "https://rss.dw.com/rdf/rss-en-eu"},
+    {"section": "World News", "region": "Europe", "source": "France 24", "url": "https://www.france24.com/en/europe/rss"},
+    # Asia
+    {"section": "World News", "region": "Asia", "source": "BBC Asia", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"},
+    {"section": "World News", "region": "Asia", "source": "DW Asia", "url": "https://rss.dw.com/rdf/rss-en-asia"},
+    # Tech & Science
+    {"section": "Tech & Science", "region": "Tech", "source": "BBC Tech", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
+    {"section": "Tech & Science", "region": "Tech & Engineering", "source": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+    {"section": "Tech & Science", "region": "Emerging Tech", "source": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/"},
+    # General Knowledge & Ideas (History, Psychology, Philosophy, Science)
+    {"section": "General Knowledge", "region": "Ideas & Psychology", "source": "Aeon", "url": "https://aeon.co/feed.rss"},
+    {"section": "General Knowledge", "region": "History & Culture", "source": "Smithsonian Magazine", "url": "https://www.smithsonianmag.com/rss/latest_articles/"},
+    {"section": "General Knowledge", "region": "Deep Science", "source": "Quanta Magazine", "url": "https://www.quantamagazine.org/feed/"},
+]
 
 
 def fetch_news() -> str:
-    collected = []
-    for category, urls in RSS_FEEDS.items():
-        items = []
-        for url in urls:
-            try:
-                feed = feedparser.parse(url)
-                for entry in feed.entries[:3]:
-                    title = entry.get("title", "").strip()
-                    summary = entry.get("summary", entry.get("description", "")).strip()
-                    clean_summary = " ".join(summary.split())[:300]
-                    if title:
-                        items.append(f"- {title}: {clean_summary}")
-            except Exception as e:
-                print(f"RSS atlandi ({url}): {e}")
-        if items:
-            collected.append(f"### {category}\n" + "\n".join(items[:5]))
-    return "\n\n".join(collected) if collected else "Global technology and science updates."
+    blocks = []
+    for item in RSS_SOURCES:
+        url = item["url"]
+        source_name = item["source"]
+        section = item["section"]
+        region = item["region"]
+        try:
+            feed = feedparser.parse(url)
+            entries_text = []
+            for entry in feed.entries[:3]:
+                title = entry.get("title", "").strip()
+                summary = entry.get("summary", entry.get("description", "")).strip()
+                clean_summary = " ".join(summary.split())[:420]
+                if title:
+                    entries_text.append(f"  * Title: {title} | Summary: {clean_summary}")
+            if entries_text:
+                blocks.append(
+                    f"[{section} | {region} | Source: {source_name}]\n" + "\n".join(entries_text)
+                )
+        except Exception as e:
+            print(f"RSS atlandi ({source_name} - {url}): {e}")
+    return "\n\n".join(blocks) if blocks else "Global news, technology, and general knowledge updates."
 
 
 def generate_briefing(raw_news: str) -> dict:
@@ -61,35 +61,56 @@ def generate_briefing(raw_news: str) -> dict:
     client = genai.Client(api_key=api_key) if api_key else genai.Client()
 
     prompt = f"""
-Create a daily English learning & world briefing for a CEFR B1-B2 learner based on these RSS items.
-Return ONLY valid JSON matching this schema:
+You are creating a high-value daily morning briefing for a Turkish university student at CEFR B1-B2 level who wants:
+1. Detailed, well-explained news summaries (5-6 sentences per story: what happened, background context, and why it matters).
+2. Explicit source attribution (which newspaper/publication each item comes from, e.g., BBC News, DW, France 24, Ars Technica, MIT Technology Review, Aeon, Smithsonian Magazine, Quanta Magazine).
+3. Strong focus on Tech/Science and General Knowledge (history, psychology, philosophy, culture, science).
+4. Natural English expressions/chunks (phrasal verbs, collocations, everyday idioms) instead of isolated single words—every expression MUST actually appear in your summaries or deep-dive story.
+
+Return ONLY valid JSON with this exact schema:
 {{
-  "headline": "Catchy title for today's briefing",
+  "headline": "Sharp, engaging title for today's briefing",
+  "read_time": "4 min read",
   "world_news": [
     {{
-      "region": "US / UK / Europe / Asia / Tech",
+      "region": "US / UK / Europe / Asia",
+      "source": "Exact publication name from the RSS data",
       "title": "Clear English headline",
-      "summary": "3-4 sentences in clear B1-B2 English.",
-      "tr_note": "1 short context note in Turkish."
+      "summary": "5-6 detailed sentences in clear B1-B2 English covering the event, context, and impact.",
+      "tr_note": "1-2 short sentences in Turkish explaining background context or nuance."
     }}
   ],
-  "did_you_know": {{
-    "topic": "Interesting science, history, or idea topic",
-    "story": "4-5 sentences in clear B1-B2 English.",
-    "tr_takeaway": "1-2 sentences summary in Turkish."
-  }},
-  "vocabulary": [
+  "tech_and_science": [
     {{
-      "word": "Useful English word or phrase from text",
-      "pronunciation": "/phonetic/",
-      "meaning_en": "Short English definition",
-      "meaning_tr": "Turkish meaning",
-      "example": "Short example sentence"
+      "region": "Tech / Science",
+      "source": "Exact publication name from the RSS data",
+      "title": "Clear English headline",
+      "summary": "5-6 detailed sentences in clear B1-B2 English explaining how it works and why it matters.",
+      "tr_note": "1-2 short sentences in Turkish."
+    }}
+  ],
+  "general_knowledge": {{
+    "source": "Exact publication name (e.g., Aeon, Smithsonian Magazine, Quanta Magazine)",
+    "category": "History / Psychology / Philosophy / Science",
+    "topic": "Compelling title of the deep-dive idea or discovery",
+    "story": "6-7 rich, clear B1-B2 English sentences explaining the concept, story, and insight.",
+    "tr_takeaway": "2 clear sentences in Turkish summarizing the core takeaway."
+  }},
+  "expressions": [
+    {{
+      "phrase": "Natural phrasal verb, collocation, or everyday expression (2-5 words) actually used in the text above",
+      "type": "Phrasal Verb / Collocation / Idiom",
+      "meaning_en": "Clear B1-B2 English explanation",
+      "meaning_tr": "Natural Turkish meaning",
+      "in_context": "Short sentence showing natural usage"
     }}
   ]
 }}
 
-Include 5 items in world_news and 7 items in vocabulary.
+Rules:
+- Include 4 items in world_news, 2 items in tech_and_science, 1 rich general_knowledge item, and 7 expressions.
+- Make sure every item includes its accurate 'source' publication name.
+- Prioritize natural multi-word expressions (phrasal verbs, collocations, set phrases) over single words.
 
 RSS DATA:
 {raw_news}
@@ -102,7 +123,7 @@ RSS DATA:
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
-                    temperature=0.3,
+                    temperature=0.35,
                 ),
             )
             text = (response.text or "").strip()
@@ -119,27 +140,32 @@ RSS DATA:
             time.sleep(wait)
 
     return {
-        "headline": "Daily Briefing - Temporary Model Busy",
+        "headline": "Daily Briefing — Model Busy, Retry Soon",
+        "read_time": "2 min read",
         "world_news": [
             {
-                "region": "Tech",
-                "title": "Model service was busy during this run",
-                "summary": "The AI model experienced temporary high demand. Run the workflow again in a few minutes to fetch today's full briefing.",
-                "tr_note": "Sunucu yoğunluğu nedeniyle bu çalıştırmada yedek sayfa üretildi; birkaç dakika sonra tekrar çalıştırabilirsin."
+                "region": "Global",
+                "source": "System Notice",
+                "title": "Temporary high demand on the language model",
+                "summary": "The briefing generator hit temporary high demand before completing all sections. You can trigger the workflow again shortly to pull fresh stories across world news, science, and culture. In the meantime, the archive remains available from the top date selector.",
+                "tr_note": "Model tarafında anlık yoğunluk yaşandı; birkaç dakika sonra yeniden çalıştırdığında güncel bülten eklenecek."
             }
         ],
-        "did_you_know": {
-            "topic": "Spaced Repetition",
-            "story": "Reviewing new vocabulary right before it is forgotten strengthens long-term memory far more effectively than cramming all at once.",
-            "tr_takeaway": "Yeni kelimeleri aralıklı tekrar etmek kalıcı hafızayı güçlendirir."
+        "tech_and_science": [],
+        "general_knowledge": {
+            "source": "Learning Note",
+            "category": "Psychology",
+            "topic": "Chunking in Language Acquisition",
+            "story": "Learners remember multi-word chunks more easily than isolated words because the brain stores familiar combinations as single units. Spotting phrases like 'step up efforts' or 'shed light on' helps you build fluency faster.",
+            "tr_takeaway": "Kelimeleri tek tek ezberlemek yerine kalıp halinde görmek akıcılığı hızlandırır."
         },
-        "vocabulary": [
+        "expressions": [
             {
-                "word": "demand",
-                "pronunciation": "/dɪˈmɑːnd/",
-                "meaning_en": "strong request or need for something",
-                "meaning_tr": "talep",
-                "example": "High demand can slow down online services."
+                "phrase": "shed light on",
+                "type": "Collocation",
+                "meaning_en": "to make something easier to understand by providing new information",
+                "meaning_tr": "bir konuya ışık tutmak, aydınlatmak",
+                "in_context": "New findings shed light on how early cities adapted to climate shifts."
             }
         ]
     }
@@ -169,9 +195,9 @@ def render_html(archive: list) -> str:
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      padding: 20px 16px 64px;
-      max-width: 680px;
+      line-height: 1.68;
+      padding: 18px 16px 68px;
+      max-width: 700px;
       margin: 0 auto;
     }}
     header {{
@@ -180,10 +206,10 @@ def render_html(archive: list) -> str:
       align-items: center;
       border-bottom: 1px solid var(--border);
       padding-bottom: 14px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
       gap: 10px;
     }}
-    .brand {{ font-weight: 800; font-size: 1.15rem; }}
+    .brand {{ font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }}
     .brand span {{ color: var(--accent); }}
     select {{
       background: var(--card);
@@ -193,13 +219,29 @@ def render_html(archive: list) -> str:
       border-radius: 10px;
       font-size: 0.85rem;
     }}
-    h1 {{ font-size: 1.45rem; margin-bottom: 18px; line-height: 1.3; }}
+    .meta-row {{
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }}
+    .read-pill {{
+      background: #222222;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+    }}
+    h1 {{ font-size: 1.45rem; margin-bottom: 16px; line-height: 1.28; }}
     h2 {{
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--accent);
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
     }}
     .card {{
       background: var(--card);
@@ -208,43 +250,63 @@ def render_html(archive: list) -> str:
       padding: 16px;
       margin-bottom: 14px;
     }}
+    .tags {{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }}
     .badge {{
       display: inline-block;
-      background: rgba(255, 107, 0, 0.15);
+      background: rgba(255, 107, 0, 0.16);
       color: var(--accent);
       font-size: 0.72rem;
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 6px;
-      margin-bottom: 8px;
       text-transform: uppercase;
     }}
-    .card h3 {{ font-size: 1.05rem; margin-bottom: 8px; }}
-    .card p {{ font-size: 0.95rem; color: #e5e5e5; }}
+    .source-tag {{
+      font-size: 0.75rem;
+      color: var(--muted);
+      background: #202020;
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }}
+    .card h3 {{ font-size: 1.06rem; margin-bottom: 8px; line-height: 1.35; }}
+    .card p {{ font-size: 0.95rem; color: #e8e8e8; }}
     .tr-note {{
-      margin-top: 10px;
+      margin-top: 11px;
       padding-top: 10px;
       border-top: 1px dashed var(--border);
       font-size: 0.85rem;
       color: var(--muted);
     }}
-    .vocab-item {{
+    .expr-item {{
       border-bottom: 1px solid var(--border);
-      padding: 13px 0;
+      padding: 14px 0;
     }}
-    .vocab-item:last-child {{ border-bottom: none; padding-bottom: 0; }}
-    .vocab-top {{
+    .expr-item:last-child {{ border-bottom: none; padding-bottom: 0; }}
+    .expr-top {{
       display: flex;
       justify-content: space-between;
       align-items: baseline;
+      flex-wrap: wrap;
       gap: 8px;
     }}
-    .word-group {{ display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }}
-    .word {{ font-weight: 700; color: var(--accent); font-size: 1.02rem; }}
-    .phonetic {{ font-size: 0.8rem; color: var(--muted); }}
-    .tr-word {{ font-size: 0.85rem; color: #fff; font-weight: 600; }}
-    .meaning {{ font-size: 0.88rem; color: var(--muted); margin-top: 4px; }}
-    .example {{ font-size: 0.86rem; font-style: italic; color: #d4d4d4; margin-top: 5px; }}
+    .phrase {{ font-weight: 700; color: var(--accent); font-size: 1.02rem; }}
+    .expr-type {{
+      font-size: 0.72rem;
+      color: var(--muted);
+      background: #222;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }}
+    .tr-meaning {{ font-size: 0.88rem; color: #fff; font-weight: 600; margin-top: 4px; }}
+    .meaning-en {{ font-size: 0.87rem; color: var(--muted); margin-top: 3px; }}
+    .example {{ font-size: 0.86rem; font-style: italic; color: #d4d4d4; margin-top: 6px; }}
   </style>
 </head>
 <body>
@@ -265,52 +327,69 @@ def render_html(archive: list) -> str:
       select.appendChild(opt);
     }});
 
-    function render(index) {{
-      const item = ARCHIVE[index];
-      if (!item) return;
-      const data = item.content;
-
-      const newsHtml = (data.world_news || []).map(n => `
+    function renderArticleCards(list) {{
+      return (list || []).map(item => `
         <div class="card">
-          <span class="badge">${{n.region || "World"}}</span>
-          <h3>${{n.title || ""}}</h3>
-          <p>${{n.summary || ""}}</p>
-          <div class="tr-note">💡 ${{n.tr_note || ""}}</div>
+          <div class="tags">
+            <span class="badge">${{item.region || "Brief"}}</span>
+            <span class="source-tag">Source: ${{item.source || "RSS"}}</span>
+          </div>
+          <h3>${{item.title || ""}}</h3>
+          <p>${{item.summary || ""}}</p>
+          <div class="tr-note">💡 ${{item.tr_note || ""}}</div>
         </div>
       `).join("");
+    }}
 
-      const dyk = data.did_you_know || {{}};
-      const dykHtml = `
+    function render(index) {{
+      const entry = ARCHIVE[index];
+      if (!entry) return;
+      const data = entry.content || {{}};
+
+      const worldHtml = renderArticleCards(data.world_news);
+      const techHtml = renderArticleCards(data.tech_and_science);
+
+      const gk = data.general_knowledge || {{}};
+      const gkHtml = gk.topic ? `
         <div class="card" style="border-color: rgba(255,107,0,0.45);">
-          <span class="badge">Did You Know?</span>
-          <h3>${{dyk.topic || ""}}</h3>
-          <p>${{dyk.story || ""}}</p>
-          <div class="tr-note">🧠 ${{dyk.tr_takeaway || ""}}</div>
-        </div>
-      `;
-
-      const vocabHtml = (data.vocabulary || []).map(v => `
-        <div class="vocab-item">
-          <div class="vocab-top">
-            <div class="word-group">
-              <span class="word">${{v.word || ""}}</span>
-              <span class="phonetic">${{v.pronunciation || ""}}</span>
-            </div>
-            <span class="tr-word">${{v.meaning_tr || ""}}</span>
+          <div class="tags">
+            <span class="badge">${{gk.category || "General Knowledge"}}</span>
+            <span class="source-tag">Source: ${{gk.source || "Curated"}}</span>
           </div>
-          <div class="meaning">${{v.meaning_en || ""}}</div>
-          <div class="example">"${{v.example || ""}}"</div>
+          <h3>${{gk.topic}}</h3>
+          <p>${{gk.story || ""}}</p>
+          <div class="tr-note">🧠 ${{gk.tr_takeaway || ""}}</div>
+        </div>
+      ` : "";
+
+      const exprHtml = (data.expressions || []).map(ex => `
+        <div class="expr-item">
+          <div class="expr-top">
+            <span class="phrase">${{ex.phrase || ""}}</span>
+            <span class="expr-type">${{ex.type || "Expression"}}</span>
+          </div>
+          <div class="tr-meaning">${{ex.meaning_tr || ""}}</div>
+          <div class="meaning-en">${{ex.meaning_en || ""}}</div>
+          <div class="example">"${{ex.in_context || ""}}"</div>
         </div>
       `).join("");
 
       app.innerHTML = `
+        <div class="meta-row">
+          <span>${{entry.date}}</span>
+          <span class="read-pill">⏱ ${{data.read_time || "4 min read"}}</span>
+        </div>
         <h1>${{data.headline || "Daily Briefing"}}</h1>
-        <h2>World & Tech Briefing</h2>
-        ${{newsHtml}}
-        <h2>General Knowledge</h2>
-        ${{dykHtml}}
-        <h2>Vocabulary Box</h2>
-        <div class="card">${{vocabHtml}}</div>
+
+        <h2>World & Regional News</h2>
+        ${{worldHtml}}
+
+        <h2>Science, Tech & Ideas</h2>
+        ${{techHtml}}
+        ${{gkHtml}}
+
+        <h2>Phrases & Collocations in Context</h2>
+        <div class="card">${{exprHtml}}</div>
       `;
     }}
 
