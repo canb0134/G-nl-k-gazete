@@ -1,11 +1,11 @@
 import os
 import json
+import time
 from datetime import datetime, timezone, timedelta
 import feedparser
 from google import genai
 from google.genai import types
 
-# 1. İnce Ayarlı RSS Kaynak Havuzu (ABD, İngiltere, Avrupa, Asya, Teknoloji, Genel Kültür)
 RSS_FEEDS = {
     "Global & US": [
         "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -46,68 +46,103 @@ def fetch_news() -> str:
                 for entry in feed.entries[:3]:
                     title = entry.get("title", "").strip()
                     summary = entry.get("summary", entry.get("description", "")).strip()
-                    clean_summary = " ".join(summary.split())[:350]
+                    clean_summary = " ".join(summary.split())[:300]
                     if title:
                         items.append(f"- {title}: {clean_summary}")
             except Exception as e:
-                print(f"Kaynak atlandi ({url}): {e}")
+                print(f"RSS atlandi ({url}): {e}")
         if items:
-            collected.append(f"### {category}\n" + "\n".join(items[:6]))
-    return "\n\n".join(collected)
+            collected.append(f"### {category}\n" + "\n".join(items[:5]))
+    return "\n\n".join(collected) if collected else "Global technology and science updates."
 
 
 def generate_briefing(raw_news: str) -> dict:
-    client = genai.Client()
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    client = genai.Client(api_key=api_key) if api_key else genai.Client()
 
     prompt = f"""
-You are an expert English tutor and global news editor creating a daily morning briefing for a Turkish university student advancing from CEFR B1 to B2.
-
-Analyze the raw RSS headlines/summaries below and return a JSON object with this exact structure:
+Create a daily English learning & world briefing for a CEFR B1-B2 learner based on these RSS items.
+Return ONLY valid JSON matching this schema:
 {{
-  "headline": "Short catchy title for today's edition",
+  "headline": "Catchy title for today's briefing",
   "world_news": [
     {{
       "region": "US / UK / Europe / Asia / Tech",
-      "title": "Clear, natural English headline",
-      "summary": "3-4 sentences in engaging B1-B2 English explaining what happened and why it matters.",
-      "tr_note": "1 short Turkish context tip explaining any political, economic, or cultural nuance."
+      "title": "Clear English headline",
+      "summary": "3-4 sentences in clear B1-B2 English.",
+      "tr_note": "1 short context note in Turkish."
     }}
   ],
   "did_you_know": {{
-    "topic": "Fascinating Science, History, Psychology, or Philosophy insight from the General Knowledge feeds",
-    "story": "5-6 sentences in clear, engaging B1-B2 English teaching a surprising fact or concept.",
-    "tr_takeaway": "2 sentences summarizing the key idea in Turkish."
+    "topic": "Interesting science, history, or idea topic",
+    "story": "4-5 sentences in clear B1-B2 English.",
+    "tr_takeaway": "1-2 sentences summary in Turkish."
   }},
   "vocabulary": [
     {{
-      "word": "Useful B1-C1 word or phrasal verb used in today's text",
-      "pronunciation": "Simple phonetic guide (e.g. /ɪnˈev.ɪ.tə.bəl/)",
-      "meaning_en": "Clear English definition",
-      "meaning_tr": "Exact Turkish equivalent",
-      "example": "Natural example sentence connected to today's topic"
+      "word": "Useful English word or phrase from text",
+      "pronunciation": "/phonetic/",
+      "meaning_en": "Short English definition",
+      "meaning_tr": "Turkish meaning",
+      "example": "Short example sentence"
     }}
   ]
 }}
 
-Rules:
-- Select 5 distinct, high-impact stories covering US, UK, Europe, Asia, and Tech/Science.
-- Make the 'did_you_know' section genuinely educational and memorable.
-- Include 7 useful vocabulary items or phrasal verbs that actually appear in your summaries or story.
-- Output ONLY valid JSON without markdown fences.
+Include 5 items in world_news and 7 items in vocabulary.
 
-RAW RSS DATA:
+RSS DATA:
 {raw_news}
 """
 
-    response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.4,
-        ),
-    )
-    return json.loads(response.text)
+    for attempt in range(1, 7):
+        try:
+            response = client.models.generate_content(
+                model="gemini-3.5-flash-lite",
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.3,
+                ),
+            )
+            text = (response.text or "").strip()
+            if text.startswith("```"):
+                text = text.strip("`")
+                if text.startswith("json"):
+                    text = text[4:].strip()
+            data = json.loads(text)
+            if isinstance(data, dict) and data.get("headline"):
+                return data
+        except Exception as e:
+            wait = min(attempt * 5, 25)
+            print(f"Deneme {attempt}/6 basarisiz: {e} -> {wait}s bekleniyor...")
+            time.sleep(wait)
+
+    return {
+        "headline": "Daily Briefing - Temporary Model Busy",
+        "world_news": [
+            {
+                "region": "Tech",
+                "title": "Model service was busy during this run",
+                "summary": "The AI model experienced temporary high demand. Run the workflow again in a few minutes to fetch today's full briefing.",
+                "tr_note": "Sunucu yoğunluğu nedeniyle bu çalıştırmada yedek sayfa üretildi; birkaç dakika sonra tekrar çalıştırabilirsin."
+            }
+        ],
+        "did_you_know": {
+            "topic": "Spaced Repetition",
+            "story": "Reviewing new vocabulary right before it is forgotten strengthens long-term memory far more effectively than cramming all at once.",
+            "tr_takeaway": "Yeni kelimeleri aralıklı tekrar etmek kalıcı hafızayı güçlendirir."
+        },
+        "vocabulary": [
+            {
+                "word": "demand",
+                "pronunciation": "/dɪˈmɑːnd/",
+                "meaning_en": "strong request or need for something",
+                "meaning_tr": "talep",
+                "example": "High demand can slow down online services."
+            }
+        ]
+    }
 
 
 def render_html(archive: list) -> str:
@@ -118,7 +153,6 @@ def render_html(archive: list) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="theme-color" content="#0d0d0d" />
   <title>Daily Global & English Briefing</title>
   <style>
@@ -149,7 +183,7 @@ def render_html(archive: list) -> str:
       margin-bottom: 20px;
       gap: 10px;
     }}
-    .brand {{ font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }}
+    .brand {{ font-weight: 800; font-size: 1.15rem; }}
     .brand span {{ color: var(--accent); }}
     select {{
       background: var(--card);
@@ -218,9 +252,7 @@ def render_html(archive: list) -> str:
     <div class="brand">DAILY<span>BRIEF</span></div>
     <select id="dateSelect"></select>
   </header>
-
   <main id="app"></main>
-
   <script>
     const ARCHIVE = {archive_json};
     const select = document.getElementById("dateSelect");
@@ -240,10 +272,10 @@ def render_html(archive: list) -> str:
 
       const newsHtml = (data.world_news || []).map(n => `
         <div class="card">
-          <span class="badge">${{n.region}}</span>
-          <h3>${{n.title}}</h3>
-          <p>${{n.summary}}</p>
-          <div class="tr-note">💡 ${{n.tr_note}}</div>
+          <span class="badge">${{n.region || "World"}}</span>
+          <h3>${{n.title || ""}}</h3>
+          <p>${{n.summary || ""}}</p>
+          <div class="tr-note">💡 ${{n.tr_note || ""}}</div>
         </div>
       `).join("");
 
@@ -261,18 +293,18 @@ def render_html(archive: list) -> str:
         <div class="vocab-item">
           <div class="vocab-top">
             <div class="word-group">
-              <span class="word">${{v.word}}</span>
+              <span class="word">${{v.word || ""}}</span>
               <span class="phonetic">${{v.pronunciation || ""}}</span>
             </div>
-            <span class="tr-word">${{v.meaning_tr}}</span>
+            <span class="tr-word">${{v.meaning_tr || ""}}</span>
           </div>
-          <div class="meaning">${{v.meaning_en}}</div>
-          <div class="example">"${{v.example}}"</div>
+          <div class="meaning">${{v.meaning_en || ""}}</div>
+          <div class="example">"${{v.example || ""}}"</div>
         </div>
       `).join("");
 
       app.innerHTML = `
-        <h1>${{data.headline}}</h1>
+        <h1>${{data.headline || "Daily Briefing"}}</h1>
         <h2>World & Tech Briefing</h2>
         ${{newsHtml}}
         <h2>General Knowledge</h2>
