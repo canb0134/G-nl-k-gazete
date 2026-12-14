@@ -1,5 +1,227 @@
 [
   {
+    "date": "2026-12-15",
+    "content": {
+      "headline": "Günün Manşeti / G20 Zirvesi ve Küresel Gelişmeler",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır",
+            "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin tarımsal hasılada Avrupa'da birinci, dünyada ise yedinci sırada yer aldığını belirterek ülkenin bu alandaki güçlü konumunu sürdürdüğünü ifade etti. Bakan Yumaklı, 2002 yılından bu yana tarımsal hasılanın 2,7 kat artırıldığını ve bu yıl itibarıyla 90 milyar doların üzerine çıkarılacağını vurguladı. Açıklanan bu veriler, ülkenin tarımsal üretim kapasitesinin ve ekonomik değerinin istikrarlı bir şekilde büyüdüğünü ortaya koyuyor. Yetkililer, tarımsal kalkınma hamlelerinin önümüzdeki dönemde de artarak devam edeceğini belirtti.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
+            "summary": "Several prominent Democratic figures are actively positioning themselves to capture Rep. Alexandria Ocasio-Cortez's influential base as the race for the 2028 presidential primary begins to take shape. Potential contenders like Ro Khanna, J.B. Pritzker, and Gavin Newsom are testing different messages to appeal to progressive voters across the nation. This early maneuvering highlights deep strategic thinking within the party as they search for a unifying leader following recent electoral shifts. Analysts suggest that winning over the party's progressive wing will be essential for any successful nomination bid.",
+            "tr_note": "Demokrat Parti'nin 2028 başkanlık ön seçimleri için şimdiden lider arayışına girmesi ve olası adayların stratejileri ele alınıyor."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Finland’s Stubb predicts ‘AI catastrophe’ within the next 6 months",
+            "summary": "During high-level discussions at the G20, Finnish leaders warned about the immediate dangers posed by rapid technological advancements without adequate global oversight. Echoing similar concerns from German politicians, experts emphasized that autonomous systems could spiral out of control within a shockingly short timeframe. The warnings focus on the urgent need for international guardrails to prevent severe disruptions in economic and security infrastructures. Leaders stressed that cooperation between superpowers is critical to managing these unprecedented risks.",
+            "tr_note": "Finlandiya liderinin yapay zeka alanında yakın gelecekte olası bir felaket yaşanabileceği yönündeki uyarıları aktarılıyor."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
+            "summary": "The Russian military announced an extension of its temporary holiday ceasefire to include the December 25 Christmas celebrations, alongside previously planned pauses for New Year and Orthodox Christmas. This diplomatic gesture aims to halt offensive operations temporarily, though broader peace negotiations remain stalled over fundamental disagreements. Kremlin spokespersons reiterated that while humanitarian pauses are possible, a comprehensive settlement requires Western acknowledgment of Moscow's core demands. International observers are closely monitoring whether these brief ceasefires could lead to more durable diplomatic talks.",
+            "tr_note": "Rusya'nın Ukrayna'daki çatışmalara yönelik tatil ateşkesini genişletme kararı ve diplomatik arka planı inceleniyor."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "How Cold War guardrails can help the US and China contain AI risks",
+            "summary": "As artificial intelligence advances at a breakbreak speed, policy experts are looking back at historical Cold War frameworks to manage bilateral tech competition. The emergence of autonomous agents and potential threats to critical cryptographic systems have alarmed security specialists in both Washington and Beijing. Establishing clear communication channels and mutual boundaries is seen as vital to preventing accidental escalations in the digital domain. Authors argue that political consensus between the two global superpowers is urgently required before frontier technologies outpace regulatory frameworks.",
+            "tr_note": "ABD ve Çin'in yapay zeka risklerini yönetmek için Soğuk Savaş dönemindeki güvenlik mekanizmalarından nasıl yararlanabileceği tartışılıyor."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Asgari Ücrette Kimsenin Konuşmadığı Gizli Zam ve Beklentiler",
+            "summary": "Ekonomistlerin ve uzmanların önümüzdeki döneme ilişkin asgari ücret tahminleri, çalışanların alım gücünü koruma odaklı yeni tartışmaları beraberinde getiriyor. Yazar, resmi rakamların arkasında kalan ve enflasyon karşısında eriyen gelirlerin halk üzerindeki gerçek etkilerini detaylı bir şekilde inceliyor. Asgari ücret artışlarının sadece bir rakam ibaret olmadığını, piyasadaki genel fiyat istikrarı ve temel tüketim maddelerinin maliyetiyle doğrudan bağlantılı olduğunu vurguluyor. Karar vericilerin, toplumsal refahı artırmak adına daha kapsayıcı ve gerçekçi ekonomik politikalar izlemesi gerektiği savunuluyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work",
+            "summary": "The author argues that contemporary political leaders are failing to address the existential threat that artificial intelligence poses to the traditional labor market. Young workers are increasingly frozen out of entry-level jobs while corporate entities accumulate massive wealth through automated systems. Without robust intervention from labor-oriented political movements, society risks sliding into a bleak technological dystopia characterized by extreme inequality. The commentary calls for an immediate rethinking of economic policies to protect human workers in an automated future.",
+            "tr_note": "Yapay zekanın iş dünyasını ele geçirmesinin genç nesiller ve iş gücü piyasası üzerindeki olumsuz etkileri ele alınıyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "The Art World Needs to Loosen Up",
+            "summary": "This essay critiques the modern art establishment for becoming overly rigid, commercialized, and detached from genuine human expression. The author contends that contemporary galleries and institutions prioritize market value and academic pretension over raw, accessible creativity. By loosening institutional constraints, the art world could foster a more inclusive environment that welcomes diverse perspectives and experimental mediums. Ultimately, the piece champions a return to art that engages the public emotionally rather than merely serving as an investment asset.",
+            "tr_note": "Sanat dünyasının aşırı ticarileşmesi ve kurumsal katılığı eleştirilerek daha özgür bir yaklaşım savunuluyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Şirket Adres Değişikliği İçin Gerekli Belgeler ve Mersis Süreçleri",
+            "summary": "Ticari işletmelerin büyüme, küçülme veya lokasyon değiştirme gibi stratejik kararlar doğrultusunda iş yerlerini başka bir bölgeye taşımaları belirli yasal yükümlülükleri beraberinde getirmektedir. Şirketlerin adres değişikliği işlemlerini zamanında gerçekleştirmemesi durumunda çeşitli idari yaptırımlar ve cezalarla karşılaşması söz konusudur. Sürecin sorunsuz yürütülebilmesi için öncelikle Mersis sistemi üzerinden resmi kaydın güncellenmesi ve gerekli evrakların ilgili kurumlara iletilmesi gerekmektedir. Uzmanlar, özellikle şehir dışına taşınma durumlarında evrak takibinin titizlikle yapılması konusunda işletmeleri uyarıyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Sigorta Sektöründe Dev Satış: 682,6 Milyon Dolarlık Anlaşma",
+            "summary": "Doğan Holding'in bağlı ortaklığı Öncü Girişim, Hepiyi Sigorta bünyesindeki yüzde 65,01 oranındaki hissesini Avusturyalı sigorta devi VIG'e devretmek üzere büyük bir anlaşmaya imza attı. Yaklaşık 682,6 milyon dolar değerindeki bu stratejik işlem, Türkiye sigorta sektöründeki yabancı yatırımların ve pazar hareketliliğinin devam ettiğini gösteriyor. Sektör temsilcileri, bu tür büyük ölçekli ortaklıkların rekabet gücünü artıracağını ve hizmet kalitesine olumlu yansıyacağını belirtiyor. Satış sürecinin ilgili yasal onayların ardından kısa sürede tamamlanması bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
+            "summary": "Singapore's newly implemented 15% minimum corporate tax is generating substantial public revenue while reshaping the financial strategies of major multinational corporations. Prominent global firms including Micron, Apple, and Visa have collectively incurred nearly $12 billion in top-up tax charges under the new framework. This policy adjustment aims to align with global tax standards, though it simultaneously reduces the long-term attractiveness of traditional local tax incentives. Business analysts note that corporations are currently reviewing their operational structures to adapt to these shifting fiscal realities.",
+            "tr_note": "Singapur'un yeni uygulamaya koyduğu asgari kurumlar vergisinin büyük uluslararası şirketler üzerindeki mali etkileri raporlanıyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "summary": "Energy giant BP has finalized a major $3.6 billion transaction to sell its remaining assets and officially exit the North Sea oil and gas sector after six decades of operations. This strategic withdrawal aligns with the company's broader transition toward renewable energy sources, though it has reignited fierce debates regarding Britain's long-term energy security. Critics and industry insiders are questioning how the UK will manage domestic fuel supplies during the transition period away from fossil fuels. The decision marks a historic turning point for the nation's industrial heritage and energy policy.",
+            "tr_note": "Enerji devi BP'nin Kuzey Denizi'ndeki operasyonlarını sonlandırma kararı ve bunun Birleşik Krallık enerji politikasına etkileri ele alınıyor."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Volkan Demirel: '5-6 transferle lige tutunabiliriz!'",
+            "summary": "Gaziantep FK Teknik Direktörü Volkan Demirel, takımının son lig maçında yaşadığı mağlubiyetin ardından kadro derinliğine dikkat çekti. Devre arasında yapılacak doğru takviyelerle takımın ligde kalıcı bir başarı yakalayabileceğine inandığını belirtti. Yönetimle görüşmelerin sürdüğünü ifade eden genç teknik adam, taraftarların desteğiyle bu zorlu dönemi geride bırakacaklarını söyledi. Takımın performansını artırmak için yoğun bir kamp dönemi planlandığı da vurgulandı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Kenan Yıldız'ın dönüş maçında Juventus'a evinde Monza darbesi",
+            "summary": "İtalya Serie A'nın 15. haftasında sahasında Monza'yı ağırlayan Juventus, öne geçtiği karşılaşmadan 2-1 mağlubiyetle ayrılarak büyük bir hayal kırıklığı yaşadı. Uzun süren sakatlığının ardından sahalara dönen milli futbolcumuz Kenan Yıldız'ın çabaları galibiyet için yeterli olmazken, konuk ekip bulduğu gollerle skoru lehine çevirmeyi başardı. Bu sonuçla zirve yarışında yara alan Torino ekibinde teknik heyet ve oyuncular eleştiri oklarının hedefi oldu. Taraftarlar, takımın sahadaki savunma hatalarından duyduğu rahatsızlığı dile getirdi.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Vasseur resigns as Ferrari team boss after difficult season",
+            "summary": "Frederic Vasseur has stepped down from his position as Ferrari Formula 1 team principal with immediate effect following a challenging and inconsistent racing season. The decision comes amidst mounting internal pressure to restore the iconic Italian constructor to its former winning glory. Team management thanked Vasseur for his dedication while initiating an immediate search for a replacement ahead of upcoming winter testing. Formula 1 analysts suggest that swift leadership changes are common in high-pressure environments when constructors fail to meet competitive expectations.",
+            "tr_note": "Ferrari takım patronu Frederic Vasseur'ün zorlu geçen sezonun ardından istifa etmesi spor gündemine taşındı."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Mısır'ın Luxor Kentinde 3 Bin 500 Yıldır Dokunulmamış Mezar Bulundu",
+            "summary": "Arkeologlar, Mısır'ın tarihi kenti Luxor'da 17'nci Hanedanlık dönemine ait ve aradan geçen 3 bin 500 yıl boyunca hiç açılmamış gizli bir mezar keşfetti. Üst düzey devlet görevlisi Teti Nefer'e ait olduğu belirlenen mezar, kraliçenin tapınağının hemen yakınında yer almasıyla dikkat çekiyor. Uzmanlar, içeride bulunan eserlerin dönemin cenaze ritüelleri ve günlük yaşamı hakkında çok önemli ipuçları barındırdığını ifade ediyor. Yapılan bu nadide keşif, dünya arkeoloji camiasında büyük bir heyecan yarattı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
+            "summary": "Celebrating its 25th anniversary, the monumental Bollywood film *Kabhi Khushi Kabhie Gham* continues to resonate with audiences globally as a defining cultural milestone. Director Karan Johar reflected on the creative ambition, lavish sets, and emotional familial conflicts that made the movie an international phenomenon upon its 2001 release. He noted that while cinematic styles have evolved significantly over the decades, the timeless themes of parental expectations and generational rebellion remain painfully relevant today. Special retrospective screenings are currently planned across several major cities to honor its enduring legacy.",
+            "tr_note": "Hint sinemasının dev yapımı Kabhi Khushi Kabhie Gham'in 25. yılı vesilesiyle yönetmen Karan Johar'ın kültürel etkisi hakkındaki görüşleri aktarılıyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "From Brain Scans to Art in the MoMA Garden",
+            "summary": "Renowned artist Pierre Huyghe has unveiled a mesmerizing new exhibition at the Museum of Modern Art that explores the intricate boundaries between human consciousness and artificial intelligence. By incorporating advanced brain scan data and dynamic environmental elements, the installation continually shifts and reacts to museum visitors in real time. Critics have praised the project for pushing traditional artistic limits and provoking deep philosophical questions about perception and technology. The exhibition promises to be one of the most talked-about cultural events of the season.",
+            "tr_note": "Sanatçı Pierre Huyghe'nin insan bilinçi ile yapay zekayı harmanlayan MoMA'daki yeni sergisi ele alınıyor."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Nissan unveils new Skyline developed in 26 months as it accelerates turnaround",
+            "summary": "Japanese automaker Nissan has officially introduced its newly redesigned Skyline model, engineered in a remarkably short span of just 26 months to revitalize its product lineup. The modern vehicle features a high-output V6 engine paired with flexible transmission options, catering to both traditional driving enthusiasts and modern performance seekers. Company executives emphasized that this rapid development cycle demonstrates Nissan's renewed agility and commitment to overcoming recent market challenges. Industry analysts view the launch as a crucial step in the brand's ongoing corporate turnaround strategy.",
+            "tr_note": "Nissan'ın dönüşüm stratejisi kapsamında rekor sürede geliştirdiği yeni Skyline modelini tanıtması işleniyor."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "spiral out of control",
+          "type": "Phrasal Verb / Idiom",
+          "meaning_en": "To develop very quickly and in a way that is not possible to control",
+          "meaning_tr": "Kontrolden çıkmak",
+          "in_context": "Experts warned that autonomous AI systems could spiral out of control within a shockingly short timeframe."
+        },
+        {
+          "phrase": "frozen out",
+          "type": "Phrasal Verb",
+          "meaning_en": "Excluded from a group, activity, or opportunity by unfriendly methods",
+          "meaning_tr": "Dışlanmak, mahrum bırakılmak",
+          "in_context": "Young workers are increasingly frozen out of entry-level jobs while corporate entities accumulate massive wealth."
+        },
+        {
+          "phrase": "stalled over",
+          "type": "Phrasal Verb / Collocation",
+          "meaning_en": "Delayed or stopped making progress because of a disagreement",
+          "meaning_tr": "Anlaşmazlık nedeniyle durma noktasına gelmek",
+          "in_context": "Broader peace negotiations remain stalled over fundamental disagreements between the conflicting parties."
+        },
+        {
+          "phrase": "outpace regulatory frameworks",
+          "type": "Collocation",
+          "meaning_en": "To grow or develop faster than the laws and rules designed to govern them",
+          "meaning_tr": "Düzenleyici çerçevelerin gerisinde bırakmak / yasal düzenlemelerden daha hızlı ilerlemek",
+          "in_context": "Authors argue that new technologies often outpace regulatory frameworks before governments can respond."
+        },
+        {
+          "phrase": "bear the brunt of",
+          "type": "Idiom",
+          "meaning_en": "To suffer the worst part of an unpleasant or damaging force",
+          "meaning_tr": "En büyük yükü veya zararı göğüslemek",
+          "in_context": "Citizens often bear the brunt of sudden economic shifts and unexpected inflation spikes."
+        },
+        {
+          "phrase": "at breakneck speed",
+          "type": "Collocation",
+          "meaning_en": "Extremely fast, often dangerously so",
+          "meaning_tr": "Deli bile / son derece hızlı bir şekilde",
+          "in_context": "As artificial intelligence advances at breakneck speed, policy experts are looking for ways to manage risks."
+        },
+        {
+          "phrase": "turn a blind eye",
+          "type": "Idiom",
+          "meaning_en": "To pretend you do not notice something, usually something bad",
+          "meaning_tr": "Görmezden gelmek, göz yumak",
+          "in_context": "Authorities cannot simply turn a blind eye to systemic failures in critical sectors."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-13",
     "content": {
       "headline": "Günün Manşeti / Global Politics and Cultural Shifts Dominate the Agenda",
