@@ -2,221 +2,31 @@
   {
     "date": "2026-12-16",
     "content": {
-      "headline": "Günün Manşeti / G20 Zirvesi'nde Ukrayna Krizi ve Yapay Zeka Tartışmaları",
-      "read_time": "5 min read",
+      "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
+      "read_time": "2 min read",
       "sections": {
         "politics": [
           {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
+            "origin": "Sistem",
+            "source": "Günlük Gazete",
             "lang": "tr",
-            "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
-            "summary": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden düzenlendi. Yapılan bu değişiklik, akaryakıt piyasasındaki maliyet unsurlarını ve vergi yükünü doğrudan etkileyecek nitelikte. Yetkililer, piyasa dengelerini gözeterek yeni oranların hayata geçirildiğini belirtti. Sürücüler ve nakliye sektörü bu gelişmenin bütçelerine yansımalarını yakından takip ediyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-            "summary": "European leaders recently signed up to a G20 statement that Vladimir Putin could accept, omitting the word 'Ukraine' for the first time since the full-scale war started. The declaration instead referred to the conflict indirectly through its impact on Black Sea trade routes. This diplomatic compromise highlights shifting priorities among international negotiators attempting to secure broad consensus. Critics argue this omission weakens the global diplomatic stance against ongoing military aggression.",
-            "tr_note": "G20 zirvesinde tam kapsamlı savaşın başlamasından bu yana ilk kez 'Ukrayna' kelimesinin ortak bildiride yer almadığı açıklandı."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-            "summary": "Russia and Ukraine have commenced the largest prisoner swap since the war began, with the first phase taking place in Belarus. Negotiators agreed to this significant humanitarian exchange following confidential talks held in Abu Dhabi last month. Families on both sides are expressing cautious relief as hundreds of detained service members finally return home. International observers hope this diplomatic breakthrough could pave the way for further humanitarian agreements.",
-            "tr_note": "Rusya ve Ukrayna, savaşın başlangıcından bu yana en büyük esir takası sürecini Belarus'ta başlattı."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Russian Firm Used AI to Lure Foreign Men to Fight in Ukraine, AI Companies Say",
-            "summary": "Leading artificial intelligence companies have revealed that a Russian firm utilized advanced AI tools to target economically vulnerable foreign men across twenty countries. The recruitment campaign promised generous signing bonuses and high monthly salaries in exchange for noncombat roles within the Russian Armed Forces. Investigators noted that the sophisticated digital campaign successfully deceived numerous individuals into considering military contracts. Cybersecurity experts warn that automated recruitment tactics pose an emerging cross-border threat.",
-            "tr_note": "Yapay zeka şirketlerinin raporuna göre, Rus bir firma Ukrayna'da savaşmak üzere yabancı erkekleri çekmek için yapay zeka kullandı."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "Why India’s new US trade deal is sparking warnings of a ‘one-sided’ bargain",
-            "summary": "An interim US-India pact signed at the recent G20 summit targets five hundred billion dollars in bilateral trade by 2030. While proponents claim the agreement could help New Delhi surpass Asian supply-chain rivals, critics warn it might represent a heavily lopsided bargain. Unresolved tariff terms and substantial market concessions have left India's broader manufacturing ambitions hanging on fine print. Economic analysts suggest that domestic industries may face intense competitive pressures under the new terms.",
-            "tr_note": "G20 zirvesinde imzalanan geçici ABD-Hindistan ticaret anlaşması, uzmanlar tarafından tek taraflı bir pazarlık olarak eleştiriliyor."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "The Casey report lays bare the failures in social care for all to see",
-            "summary": "Frances Ryan argues that Baroness Casey's long-awaited analysis of England's adult social care system exposes deep-rooted systemic failures and neglect. The author emphasizes that vulnerable citizens deserve a dignified support framework rather than ongoing chaos and institutional injustice. Without radical structural reforms, the sector will continue to collapse under mounting financial and demographic pressures. The article calls on political leaders to stop ignoring clear evidence and take immediate remedial action.",
-            "tr_note": "Frances Ryan, İngiltere'deki sosyal bakım sisteminin çöküşünü ve acil reform gerekliliğini kaleme aldı."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Ignore the brickbats: gen Z is the most maligned generation",
-            "summary": "Polly Toynbee defends Generation Z against widespread public stereotypes depicting young people as idle, frivolous, and disconnected from reality. The columnist points out that today's youth inherit severe economic and environmental crises created by older generations through no fault of their own. Despite facing immense job market hurdles and social criticism, young adults continue to display remarkable resilience and hope. Toynbee concludes that society owes the younger demographic greater respect and constructive support.",
-            "tr_note": "Polly Toynbee, Z kuşağının haksız yere eleştirildiğini ve asıl geleceğin umudunu temsil ettiğini savunuyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "‘Housing First’ Can Be Deadly for Addicted Homeless People",
-            "summary": "This opinion piece contends that unconditional housing policies without mandatory rehabilitation support can prove fatal for severely addicted homeless individuals. The author stresses that comprehensive medical treatment and mental health care must remain central to any effective homelessness strategy. Providing shelter alone fails to address the underlying root causes of substance abuse and chronic despair. Policymakers are urged to redesign intervention programs to prioritize intensive clinical recovery alongside permanent housing.",
-            "tr_note": "Yazar, bağımlı evsizler için sadece barınma sağlamanın yetersiz olduğunu ve tıbbi tedavinin şart olduğunu savunuyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "SPK'dan üç fona tasfiye, yedi fona birleşme onayı",
-            "summary": "Sermaye Piyasası Kurulu (SPK) haftalık bülteninde yatırımcıları ilgilendiren önemli kararlara imza attı. Kurul, üç yatırım fonunun tasfiye edilmesine karar verirken, TEB Portföy bünyesindeki yedi fonun da dört farklı çat altında birleştirilmesine onay verdi. Bu düzenlemeler sermaye piyasalarındaki verimliliği artırmayı ve yatırımcı operasyonlarını sadeleştirmeyi amaçlıyor. Uzmanlar fon sahiplerinin süreç boyunca hak kaybı yaşamaması için duyuruları dikkatle incelemesi gerektiğini vurguluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Nvidia’s stock swings wildly as Jensen Huang scrutiny lingers over firm",
-            "summary": "Nvidia shares experienced high volatility on stock exchanges as ongoing scrutiny surrounding CEO Jensen Huang's personal life continued to impact market sentiment. Despite maintaining its dominant position as a leading artificial intelligence chipmaker, investor confidence faced temporary jitters. Market analysts are closely watching whether corporate governance concerns will exert long-term pressure on the company's valuation. Institutional investors remain divided on how executive controversies might influence future hardware deployment schedules.",
-            "tr_note": "CEO Jensen Huang hakkındaki iddialar nedeniyle Nvidia hisselerinde sert dalgalanmalar yaşandı."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-            "summary": "An estimated nineteen million consumer complaints are now affected following the cancellation of a major car finance compensation scheme. Drivers who expected an average payout of roughly eight hundred and twenty-nine pounds per mis-sold agreement now face prolonged uncertainty and payment delays. Financial regulators are facing heavy criticism from consumer advocacy groups for halting the redress program abruptly. Legal experts suggest alternative dispute resolution paths could emerge as frustrated motorists pursue their claims.",
-            "tr_note": "Araç finansman tazminat programının iptal edilmesiyle milyonlarca sürücü ödeme gecikmeleriyle karşı karşıya kaldı."
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Şirket Adres Değişikliği Nasıl Ve Nereden Yapılır?",
-            "summary": "Ticari işletmeler çeşitli operasyonel gerekçelerle merkezlerini farklı bölgelere ya da illere taşımaktadır. Bu süreçte Mersis sistemi üzerinden resmi bildirimlerin zamanında yapılması yasal bir zorunluluktur. İlgili kurumlara bilgi verilmemesi durumunda şirketler ağır idari para cezalarıyla karşı karşıya kalabilmektedir. İş dünyasının hukuki süreçlerde sorun yaşamaması için adres değişikliği adımlarını eksiksiz tamamlaması önerilmektedir.",
+            "title": "Model tarafında anlık yoğunluk yaşandı",
+            "summary": "Yapay zeka servisi bu çalıştırmada geçici yoğunluk nedeniyle yanıt veremedi. Birkaç dakika sonra GitHub Actions üzerinden tekrar çalıştırdığında seçtiğin 11 gazetenin güncel baskısı hazırlanacaktır.",
             "tr_note": ""
           }
         ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Sarunas Jasikevicius'ten taraftara övgü dolu sözler!",
-            "summary": "Basketbol Avrupa Ligi'nde deplasmanda Hapoel Tel Aviv'i mağlup eden Fenerbahçe'de başantrenör Sarunas Jasikevicius maç sonu açıklamalarda bulundu. Deneyimli çalıştırıcı, takımının savunma direncinden duyduğu memnuniyeti dile getirirken taraftarların deplasmandaki desteğine ayrı bir parantez açtı. Oyuncuların parkede gösterdiği mücadele ruhunun galibiyeti getirdiğini vurgulayan Jasikevicius, hedeflerine emin adımlarla ilerlediklerini belirtti. Sarı-lacivertli camia bu galibiyetle birlikte üst turlar için moral depoladı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-            "summary": "Rayan Cherki delivered a stellar performance as holder Manchester City easily defeated ten-man Bradford City to advance to the Carabao Cup semi-finals. The League One underdogs struggled to contain City's fluid attacks after a disastrous opening spell that effectively ended the contest within minutes. Cherki showcased his exceptional creative vision and technical mastery throughout the dominant encounter. Football commentators praised the young talent's ability to dictate the tempo of high-stakes matches seamlessly.",
-            "tr_note": "Rayan Cherki'nin yıldızlaştığı maçta Manchester City, Bradford City'yi yenerek Lig Kupası'nda yarı finale yükseldi."
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Galatasaray, Strasbourg deplasmanından galibiyetle döndü",
-            "summary": "Basketbol Şampiyonlar Ligi B Grubu 5. hafta karşılaşmasında Galatasaray MCT Technic, deplasmanda Fransa temsilcisi SIG Strasbourg ile kozlarını paylaştı. Baştan sona çekişmeli geçen ve hücum zenginliğine sahne olan mücadeleyi sarı-kırmızılı ekip 95-88 kazanmayı başardı. Bu kritik dış saha galibiyetiyle birlikte gruptaki iddiasını güçlendiren İstanbul temsilcisi taraftarlarını sevindirdi. Antrenör ve oyuncular maç sonunda büyük sevinç yaşarken gözlerini bir sonraki karşılaşmaya çevirdi.",
-            "tr_note": ""
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "IMDb 2026'nın en popüler 20 filmini açıkladı: Sürpriz yapım zirveye oturdu",
-            "summary": "Sinema dünyasının referans kabul edilen platformlarından IMDb, 2026 yılında milyonlarca sinemaseverin ilgi gösterdiği en popüler 20 yapımı duyurdu. Listede korkudan bilim kurguya kadar pek çok farklı türde iddialı film yer alırken sürpriz bir yapım ilk sıraya yerleşti. Sinema eleştirmenleri listenin sinema sektöründeki küresel eğilimleri ve seyirci tercihlerini net bir şekilde yansıttığını ifade ediyor. Yapımcılar bu başarıların ardından devam filmleri için hazırlıklara şimdiden başladı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-            "summary": "This critical review describes the latest Marvel blockbuster as a weightless and frictionless epic burdened by ridiculous plot lurches. The movie relies heavily on a chaotic hodgepodge of colliding timelines and multiversal franchises that ultimately leave viewers indifferent. Despite projected box office financial success, the reviewer argues that the franchise has lost its narrative spark. Fans and critics remain divided over whether cinematic universe fatigue is finally catching up with studio executives.",
-            "tr_note": "The Guardian, yeni Marvel filmi Avengers: Doomsday'i senaryo zayıflığı ve karmaşası nedeniyle eleştirdi."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "The Breakout Stars of 2026: Ella Langley, Inde Navarrette, Connor Storrie and More",
-            "summary": "The New York Times has highlighted the breakout artists who reshaped cultural conversations and artistic boundaries throughout the year. Unfiltered, self-made, and impossible to ignore, figures like Ella Langley and Inde Navarrette captured public imagination across music and television. These rising stars successfully bypassed traditional gatekeepers by building direct connections with global audiences via digital platforms. Cultural analysts note that this independent ethos will continue to define modern entertainment trends.",
-            "tr_note": "The New York Times, 2026 yılının kültür ve eğlence dünyasına damga vuran yükselen yıldızlarını tanıttı."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Mandopop star Faye Wong releases first new record in 23 years",
-            "summary": "Legendary Mandopop icon Faye Wong has surprised the music industry by releasing her first new record in twenty-three years. Titled 'Named Faye Wong', the six-song EP arrived on streaming platforms without any prior teasers, countdowns, or marketing warnings. Fans across Asia expressed immediate excitement and disbelief as the unexpected tracks circulated online. This stealth release demonstrates the enduring artistic power of an icon who refuses to follow conventional promotional playbooks.",
-            "tr_note": "Efsanevi Mandopop yıldızı Faye Wong, 23 yıl sonra hiçbir ön duyuru yapmadan yeni bir albüm yayınladı."
-          }
-        ]
+        "opinion": [],
+        "economy": [],
+        "sports": [],
+        "culture": []
       },
       "expressions": [
         {
-          "phrase": "pave the way",
-          "type": "Phrasal Verb / Collocation",
-          "meaning_en": "To make a later event or development possible by creating the right conditions",
-          "meaning_tr": "Zemin hazırlamak, yol açmak",
-          "in_context": "International observers hope this diplomatic breakthrough could pave the way for further agreements."
-        },
-        {
-          "phrase": "hit the skids",
-          "type": "Idiom",
-          "meaning_en": "To experience a period of rapid decline, failure, or poor performance",
-          "meaning_tr": "Düşüşe geçmek, kötüleşmek",
-          "in_context": "The review suggests that the new film shows how the franchise has hit the skids."
-        },
-        {
-          "phrase": "sweep aside",
-          "type": "Phrasal Verb",
-          "meaning_en": "To easily defeat someone or dismiss something without much effort",
-          "meaning_tr": "Kolayca alt etmek, saf dışı bırakmak",
-          "in_context": "Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals."
-        },
-        {
-          "phrase": "at stake",
+          "phrase": "shed light on",
           "type": "Collocation",
-          "meaning_en": "At risk or that can be won or lost in a situation",
-          "meaning_tr": "Tehlikede olmak, söz konusu olmak",
-          "in_context": "In the high-stakes US-China race for artificial intelligence supremacy, national security is at stake."
-        },
-        {
-          "phrase": "come to light",
-          "type": "Idiom",
-          "meaning_en": "To become known publicly, especially through new information or investigation",
-          "meaning_tr": "Ortaya çıkmak, gün ışığına çıkmak",
-          "in_context": "New details have come to light regarding the data breach at the grocery retailer."
-        },
-        {
-          "phrase": "bear the brunt",
-          "type": "Idiom",
-          "meaning_en": "To receive the main force or worst part of something unpleasant",
-          "meaning_tr": "En büyük zararı/darbeyi göğüslemek",
-          "in_context": "Economic sectors that rely heavily on manual labor often bear the brunt of trade tariffs."
-        },
-        {
-          "phrase": "run the show",
-          "type": "Idiom",
-          "meaning_en": "To be in control or act as the leader of an organization or activity",
-          "meaning_tr": "Kontrolü elinde tutmak, yönetmek",
-          "in_context": "Rayan Cherki ran the show as his team dominated the midfield throughout the match."
+          "meaning_en": "to clarify or explain something",
+          "meaning_tr": "aydınlatmak, ışık tutmak",
+          "in_context": "Analysts shed light on the recent market shift."
         }
       ]
     }
