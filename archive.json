@@ -1,5 +1,227 @@
 [
   {
+    "date": "2026-12-17",
+    "content": {
+      "headline": "Günün Manşeti / Digital Cartels and Global Trade Shifts Shape the Agenda",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "TBMM Başkanı Kurtulmuş'tan dijital kartel uyarısı: Uyuşturucu baronları kadar tehlikeliler",
+            "summary": "TBMM Başkanı Numan Kurtulmuş, TRT Uluslararası Çocuk Medyası Zirvesi'nde yaptığı önemli konuşmada, dijital dünyanın tekno-oligarklarının uyuşturucu kartelleri kadar büyük birer tehdit oluşturduğunu vurguladı. Çocukların dijital platformlardaki zararlı içeriklerden ve bağımlılıktan korunması gerektiğini belirten Kurtulmuş, bu alanda ulusal ve uluslararası düzeyde acil ve kapsamlı bir mücadelenin şart olduğuna dikkat çekti. Yetkililer, dijital denetim mekanizmalarının artırılması için yeni yasal düzenlemelerin sinyalini verdi.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "EU slaps TikTok with record €1.9 billion fine over addictive design",
+            "summary": "The European Commission has imposed a massive penalty on TikTok, citing severe violations regarding its addictive platform design and algorithms. Regulators ordered the company to disable features like infinite scrolling and default video autoplay to better protect younger users. This ruling marks a major escalation in the EU's ongoing battle against Big Tech and its digital practices. Industry experts believe this record fine will set a strict precedent for other social media networks operating within the bloc.",
+            "tr_note": "Avrupa Komisyonu, bağımlılık yapıcı tasarımı ve özellikleri nedeniyle TikTok'a rekor düzeyde 1.9 milyar euro para cezası kesti."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+            "summary": "India and the European Union have successfully signed a landmark trade agreement designed to open vast new markets and strengthen bilateral ties. This strategic pact comes at a time when global trade dynamics are being rapidly reshaped by sweeping US tariffs and shifting geopolitical alliances. Leaders from both sides praised the treaty as a historic milestone that will boost economic growth and supply chain resilience. Analysts note that the deal also serves as a counterweight to rising protectionism worldwide.",
+            "tr_note": "Hindistan ve Avrupa Birliği, ABD'nin küresel ticaret politikaları gölgesinde devasa bir serbest ticaret anlaşmasına imza attı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Putin Offers Up to $119K in Debt Relief to Army Recruits Facing Bankruptcy",
+            "summary": "Russian President Vladimir Putin has announced substantial financial incentives, offering up to $119,000 in debt relief for new military recruits facing bankruptcy. Additionally, the government extended payment holidays on existing loans for soldiers and their family members through the end of 2027. These measures aim to boost troop recruitment amid the ongoing conflict in Ukraine by easing heavy financial burdens on citizens. Critics point out that these policies reflect the mounting economic pressures and desperation within the country's military recruitment apparatus.",
+            "tr_note": "Rusya Devlet Başkanı Putin, iflas eşiğindeki ordu birliklerine katılan yeni askerlere borç silme ve ödeme kolaylığı vadetti."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "Hong Kong gathers views on ads and AI for broadcasters to ease burdens",
+            "summary": "Hong Kong authorities have officially launched a one-month public consultation to revise existing regulations concerning advertising and artificial intelligence for broadcasters. The initiative by the Communications Authority aims to reduce regulatory burdens and adapt to rapid technological advancements in the media industry. Broadcasters are encouraged to provide feedback on proposed changes to the Generic Codes of Practice before the consultation closes in mid-January. Officials hope these modernised rules will enhance the competitiveness of local media companies in the digital age.",
+            "tr_note": "Hong Kong otoriteleri, yayıncılık sektöründeki yasal yükleri hafifletmek ve yapay zeka kurallarını güncellemek için halkın görüşüne başvuruyor."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Ekonomik dengeler ve sokaktaki gerçeklik",
+            "summary": "Yazar köşe yazısında, resmi enflasyon rakamları ile vatandaşın mutfaktaki gerçek yaşam maliyeti arasındaki derin uçuruma dikkat çekiyor. Dar gelirli kesimlerin alım gücünün her geçen gün eridiğini belirten makale, uygulanan mali politikaların sosyal adaleti zedelediğini savunuyor. Kalıcı bir refah artışı için üretim odaklı yapısal reformların kaçınılmaz olduğu vurgulanıyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Burnham’s 10-year plan must reverse Britain’s betrayal of its young – or it’s worthless",
+            "summary": "The author argues that contemporary Britain has profoundly failed its younger generation, leaving them trapped in a cycle of economic precarity and housing crises. Despite changes in political leadership, young people continue to shoulder the burdens of past decades of policy failures and misrule. The article insists that ambitious long-term strategic plans are utterly worthless unless they deliver tangible material improvements for youth. A national reckoning and urgent systemic solutions are prescribed to save Britain's future social fabric.",
+            "tr_note": "Yazar, İngiltere'nin genç nesillere sırtını döndüğünü ve kapsamlı reformlar yapılmazsa uzun vadeli planların hiçbir anlam ifade etmeyeceğini savunuyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "5 Cultural Moments That Helped Us Survive 2026",
+            "summary": "Reflecting on a particularly turbulent and demanding year, the columnist highlights five defining cultural touchstones that provided collective comfort and relief. From breakout television dramas to influential musical works, these moments acted as emotional lifelines for a weary public. The essay explores how art and popular culture help societies process trauma, political anxiety, and daily hardships. Ultimately, it celebrates human resilience and the enduring power of creative expression during tough times.",
+            "tr_note": "Köşe yazarı, zorlu geçen 2026 yılında toplumun psikolojik olarak ayakta kalmasını sağlayan en önemli beş kültürel olayı ve sanat eserini ele alıyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "E-Vergi Levhası Nedir Ve Nasıl Sorgulanır?",
+            "summary": "İşletmelerin mali durumunu ve devlete ödeyecekleri vergi tutarlarını gösteren e-vergi levhası, ticari faaliyetlerin yürütülmesinde kritik bir rol oynamaktadır. 2011 yılında yapılan yasal düzenlemelerle iş yerlerinde fiziksel asma zorunluluğu kaldırılan bu belge, günümüzde dijital ortamda kolayca sorgulanabilmektedir. Şirketler, vergi dairelerine gitmeden internet üzerinden belgelerinin güncelliğini ve geçerliliğini rahatlıkla kontrol edebilirler.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Most Japanese firms with regional Hqs in S’pore keep headcount despite Chinese competition",
+            "summary": "A recent business survey reveals that the vast majority of Japanese companies maintaining regional headquarters in Singapore have preserved their workforce size. Despite intense economic competition and market shifts driven by Chinese firms, these multinational corporations remain committed to their Singaporean operations. However, a small fraction of about 18% reported downsizing their employee headcount due to rising operational costs. Analysts attribute this resilience to Singapore's strategic business environment and robust financial infrastructure.",
+            "tr_note": "Singapur'daki Japon şirketlerinin çoğu, Çinli rakiplerine rağmen bölgesel merkezlerindeki personel sayısını korumaya devam ediyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+            "summary": "Discount retail giant Poundland has successfully secured a last-minute financial rescue package, averting collapse and protecting over 10,000 jobs across the UK and Ireland. The agreement follows weeks of intense uncertainty and financial distress for the popular high street chain, which operates roughly 600 stores. Unions and retail analysts have welcomed the bailout as crucial news for the troubled retail sector and local employment markets. The restructuring plan is expected to streamline operations and ensure long-term commercial viability.",
+            "tr_note": "İndirimli ürün zinciri Poundland, son dakika kurtarma anlaşması sayesinde 10 binden fazla çalışanın işini kaybetmesini önledi."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Security of supply challenges Europe’s energy transition",
+            "summary": "Europe's ambitious green energy transition is encountering significant hurdles regarding long-term supply security and market competitiveness. Energy firms argue that decarbonization targets must be carefully balanced with industrial stability to prevent severe supply chain vulnerabilities. As the continent moves away from traditional fossil fuels, policymakers are under pressure to secure alternative energy sources and raw materials. Experts warn that failing to address these supply bottlenecks could undermine Europe's economic independence and green goals.",
+            "tr_note": "Avrupa'nın yeşil enerji dönüşümü, arz güvenliği ve rekabet gücü açısından önemli zorluklarla karşı karşıya kalmaya devam ediyor."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Fenerbahçe'nin gözden çıkardığı Lukaku'ya bir talip daha! Ayrılığa yeşil ışık yaktı",
+            "summary": "Fenerbahçe'de sezon başında büyük umutlarla transfer edilen ancak beklentilerin altında kalan Romelu Lukaku'ya Fransız devi Olimpik Lyon talip oldu. Belçikalı golcü oyuncunun da takımdan ayrılmaya sıcak baktığı ve taraflar arasında transfer görüşmelerinin başladığı ifade edildi. Yönetimin, ara transfer döneminde gelecek teklifleri değerlendirerek kadroda gerekli revizyonu yapması bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Earps saves five penalties in London City shootout win",
+            "summary": "Former England star goalkeeper Mary Earps delivered a legendary performance by saving five penalties in a dramatic shootout. Her heroic saves propelled the London City Lionesses to a thrilling victory against Bristol City in the Women's Players Cup. Fans and pundits praised her exceptional composure and shot-stopping prowess under immense pressure. This remarkable feat stands out as one of the most memorable moments in recent women's football history.",
+            "tr_note": "İngiliz kaleci Mary Earps, penaltı atışlarında beş kurtarış yaparak takımını galibiyete taşıdı."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+            "summary": "Arsène Wenger has officially agreed to remain in his role as FIFA's chief of global development, bypassing a contractual break clause. The decision comes shortly after the former Arsenal manager voiced strong public criticism of Gianni Infantino's controversial World Cup project. Wenger indicated he may reassess his long-term future following upcoming organizational elections and structural reforms. Football governance experts are closely watching his continued involvement within global sports administration.",
+            "tr_note": "Arsène Wenger, FIFA Başkanı'nın projelerini eleştirmesine rağmen sözleşmesindeki fesih maddesini görmezden gelerek görevinde kalmayı kabul etti."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Denizli'de toprak altından 2 bin yıllık sürpriz çıktı: Kolossai'de gün yüzüne çıkarıldı",
+            "summary": "Denizli'deki tarihi Kolossai Antik Kenti'nde sürdürülen arkeolojik kazı çalışmaları sırasında yaklaşık 2 bin yıllık nadide bir koku şişesi bulundu. Uzmanlar, milattan önceki dönemlere ışık tutan bu eserin dönemin yaşam tarzı, ticaret ağları ve kozmetik alışkanlıkları hakkında önemli ipuçları barındırdığını belirtti. Bölgedeki kazıların her geçen gün yeni tarihi hazineleri ortaya çıkardığı ve turizme büyük katkı sağladığı vurgulandı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Gossip, drama and 5,000 costumes: how The Gilded Age became the frothiest pleasure on TV",
+            "summary": "As its fourth season draws to a close, the hit period drama 'The Gilded Age' continues to captivate audiences with its lavish depiction of late 19th-century New York high society. The show successfully blends high-brow historical aesthetics with low-brow soap opera drama, featuring over 5,000 meticulous costumes. Critics hail its unique cultural alchemy as the ultimate escapist television experience for modern viewers. Fans are already eagerly anticipating how the intricate social rivalries will unfold in future seasons.",
+            "tr_note": "Dönem dizisi 'The Gilded Age', görkemli kostümleri ve entrikalarıyla izleyicilerin favorisi olmaya devam ediyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Sophie Rain Made $120 Million on OnlyFans. Will AI Take Her Job?",
+            "summary": "Adult content creator Sophie Rain has achieved unprecedented financial success, earning an estimated $120 million on the platform OnlyFans. However, rapid advancements in artificial intelligence and the emergence of advanced sex bots threaten to upend the industry entirely. Experts question whether human creators will soon be rendered obsolete by hyper-realistic automated avatars. This phenomenon raises profound ethical, technological, and economic questions about the future of digital entertainment.",
+            "tr_note": "OnlyFans'te milyonlar kazanan Sophie Rain'in başarısı, yapay zeka destekli içerik üreticilerinin insan modellerin yerini alıp almayacağı tartışmasını başlattı."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "How selling Russian missiles to Indonesia could unlock Turkey’s F-35 comeback",
+            "summary": "President Donald Trump has initiated procedures to lift long-standing US sanctions on Turkey's defence procurement agency, opening a potential path back to the F-35 fighter jet programme. To clear the remaining legal and diplomatic hurdles with Washington, Ankara has reportedly engaged in talks to sell its Russian-made S-400 missile systems to Indonesia. This complex geopolitical maneuver could completely reshape military cooperation and arms trade in the region. Analysts are closely monitoring how international allies will react to this defense reshuffle.",
+            "tr_note": "Türkiye'nin F-35 programına geri dönebilmesi için elindeki Rus S-400 sistemlerini Endonezya'ya satma müzakereleri yürüttüğü belirtiliyor."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "to set a strict precedent",
+          "type": "Collocation",
+          "meaning_en": "To establish a rule or action that serves as an example for future situations",
+          "meaning_tr": "Katı bir emsal oluşturmak",
+          "in_context": "The record fine will set a strict precedent for other social media networks operating within the bloc."
+        },
+        {
+          "phrase": "to serve as a counterweight",
+          "type": "Collocation",
+          "meaning_en": "To act as a balancing force against something else",
+          "meaning_tr": "Denge unsuru olmak / karşı ağırlık oluşturmak",
+          "in_context": "Analysts note that the deal also serves as a counterweight to rising protectionism worldwide."
+        },
+        {
+          "phrase": "to shoulder the burdens",
+          "type": "Idiom",
+          "meaning_en": "To carry or accept heavy responsibilities or hardships",
+          "meaning_tr": "Yükleri omuzlamak / sorumluluk taşımak",
+          "in_context": "Young people continue to shoulder the burdens of past decades of policy failures."
+        },
+        {
+          "phrase": "to avert collapse",
+          "type": "Collocation",
+          "meaning_en": "To prevent a complete failure or financial ruin",
+          "meaning_tr": "Çöküşü engellemek",
+          "in_context": "Poundland has successfully secured a financial rescue package, averting collapse across the UK."
+        },
+        {
+          "phrase": "supply bottlenecks",
+          "type": "Collocation",
+          "meaning_en": "Points of congestion or blockage in a production or supply process",
+          "meaning_tr": "Tedarik darboğazları",
+          "in_context": "Experts warn that failing to address these supply bottlenecks could undermine Europe's economic independence."
+        },
+        {
+          "phrase": "to pull back the curtain",
+          "type": "Idiom",
+          "meaning_en": "To reveal something that was previously hidden or secret",
+          "meaning_tr": "Perdeyi aralamak / gizli olanı gözler önüne sermek",
+          "in_context": "The period drama pulls back the curtain on a fictionalised high society New York."
+        },
+        {
+          "phrase": "to render obsolete",
+          "type": "Collocation",
+          "meaning_en": "To make something old-fashioned or no longer useful",
+          "meaning_tr": "Modasını geçirmek / işlevsiz hale getirmek",
+          "in_context": "A new breed of sex bots may render human performers like her obsolete."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-16",
     "content": {
       "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
