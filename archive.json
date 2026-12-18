@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-18",
+    "content": {
+      "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
+      "read_time": "2 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Sistem",
+            "source": "Günlük Gazete",
+            "lang": "tr",
+            "title": "Model tarafında anlık yoğunluk yaşandı",
+            "summary": "Yapay zeka servisi bu çalıştırmada geçici yoğunluk nedeniyle yanıt veremedi. Birkaç dakika sonra GitHub Actions üzerinden tekrar çalıştırdığında seçtiğin 11 gazetenin güncel baskısı hazırlanacaktır.",
+            "tr_note": ""
+          }
+        ],
+        "opinion": [],
+        "economy": [],
+        "sports": [],
+        "culture": []
+      },
+      "expressions": [
+        {
+          "phrase": "shed light on",
+          "type": "Collocation",
+          "meaning_en": "to clarify or explain something",
+          "meaning_tr": "aydınlatmak, ışık tutmak",
+          "in_context": "Analysts shed light on the recent market shift."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-17",
     "content": {
       "headline": "Günün Manşeti / Digital Cartels and Global Trade Shifts Shape the Agenda",
