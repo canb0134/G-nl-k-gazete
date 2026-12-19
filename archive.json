@@ -1,5 +1,203 @@
 [
   {
+    "date": "2026-12-19",
+    "content": {
+      "headline": "Günün Manşeti / Global Developments and Local Updates",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Bahçeli açıkladı: MHP Kongresi 7 Şubat'ta yapılacak",
+            "summary": "MHP Genel Başkanı Devlet Bahçeli, partisinin 15'inci Olağan Kurultay sürecine ilişkin yazılı bir açıklama yaptı. Açıklamada, kurultayın 7 Şubat'ta gerçekleştirileceği duyuruldu. Bahçeli, partisinin Türkiye'nin huzur ve refahına katkı sunmaya devam edeceğini vurguladı. 'Terörsüz Türkiye ve Terörsüz Bölge' hedeflerinin altı çizildi.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Greg Casar is prepared to push his party to the left",
+            "summary": "Progressive lawmakers in the United States are preparing new legislative strategies to challenge moderate consensus within the democratic establishment. Representative Greg Casar has emerged as a vocal advocate for expanding social programs and reforming labor laws. Supporters argue that a bold, left-leaning platform is essential for energizing the working-class electorate ahead of upcoming midterms. Meanwhile, party leadership remains cautious about alienating suburban voters who prefer a more moderate legislative approach.",
+            "tr_note": "ABD'li ilerlemeci siyasetçi Greg Casar'ın partisinin politikalarını daha sol bir çizgiye taşımaya hazırlandığı ve yeni yasama stratejileri geliştirdiği belirtiliyor."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Three ships hit by drones off Romania’s Black Sea coast",
+            "summary": "Maritime security in the Black Sea region faced a new escalation after three commercial vessels were struck by unidentified drones off the coast of Romania. Romanian President Nicuşor Dan convened an emergency security briefing early Saturday morning to evaluate the threat. Defense analysts are investigating the origin of the drone attacks, which threaten critical shipping lanes. Regional authorities have heightened naval patrols to prevent further disruptions to international trade.",
+            "tr_note": "Romanya'nın Karadeniz açıklarında üç ticari geminin insansız hava araçlarıyla vurulmasının ardından Romanya Cumhurbaşkanı acil güvenlik toplantısı düzenledi."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
+            "summary": "Russian authorities are preparing stricter regulations for online purchases of mobile SIM cards to enhance national security and combat digital fraud. According to reports from Kommersant, telecommunications companies will face new verification mandates when registering customers digitally. Industry analysts have warned that these tighter rules could slow down online sales growth. Additionally, virtual mobile operators are expected to bear higher customer acquisition costs under the new framework.",
+            "tr_note": "Rusya, dolandırıcılığı önlemek ve güvenliği artırmak amacıyla çevrim içi SIM kart satışlarında kuralları sıkılaştırmaya hazırlanıyor."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Deprem tehlikesi ve bilimsel hazırlıklar",
+            "summary": "Yazar, Türkiye'nin deprem kuşağında yer alması gerçeğiyle yüzleşirken yerel yönetimlerin ve merkezi hükümetin daha proaktif adımlar atması gerekti savunuyor. Bilim insanlarının yıllardır uyardığı fay hatları üzerindeki araştırmaların hayati önem taşıdığı vurgulanıyor. Sadece kriz anında müdahale etmenin yetersiz olduğu, önleyici kentsel dönüşüm projelerinin hızlandırılması gerektiği belirtiliyor. Toplumsal farkındalığın artırılmasının yanı sıra yapı denetim mekanizmalarının da titizlikle işletilmesi gerektiği ifade ediliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "What Israel’s Election Was Actually About",
+            "summary": "Political analyst Dahlia Scheindlin breaks down the complex dynamics behind recent Israeli elections on a prominent podcast. The discussion highlights how accountability for the events of October 7 dominated the national political discourse. Rather than traditional ideological divides, voters focused heavily on governance failures and leadership trust. This shift led to the formation of an unlikely political coalition that ultimately reshaped the country's legislative balance.",
+            "tr_note": "İsrail'deki son seçimlerde geleneksel ideolojilerden ziyade 7 Ekim olaylarının sorumluluğu ve hesap verebilirlik konularının belirleyici olduğu analiz ediliyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous",
+            "summary": "Columnist Gaby Hinsliff examines the volatile relationship between global leaders Donald Trump and Vladimir Putin. Describing them as unpredictable autocrats, the piece argues that their current political postures create a highly dangerous international environment. Leaked diplomatic cables suggest foreign capitals are increasingly anxious about potential miscalculations. The author warns that a single diplomatic misstep could escalate geopolitical tensions into widespread global conflict.",
+            "tr_note": "Yazar Gaby Hinsliff, ABD ve Rusya liderlerinin öngörülemez tavırlarının küresel barış için büyük bir risk oluşturduğunu ve en küçük bir hatanın büyük çatışmalara yol açabileceğini savunuyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Kredi kartı borcunu yapılandırırken dikkat edilmesi gerekenler",
+            "summary": "BDDK'nın getirdiği 48 aya kadar borç yapılandırma imkânı milyonlarca vatandaşa rahat bir nefes aldırdı. Ancak uzmanlar, sözleşme imza aşamasında yapılan bazı teknik hataların borç yükünü iki katına çıkarabileceği konusunda uyarıyor. Tüketicilerin faiz oranlarını ve vade farklarını dikkatlice incelemesi gerekiyor. Bilinçsiz yapılan yapılandırmalar uzun vadede büyük finansal riskler barındırıyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
+            "summary": "Malaysia announced a massive surge in international trade, with November exports jumping by over seventy-five percent compared to the previous year. This remarkable growth marks the largest monthly increase recorded in decades, driven primarily by strong global demand for electronics and petroleum products. Machinery parts and palm-based goods also contributed significantly to the positive trade balance. Economists view this robust performance as a strong indicator of regional supply chain recovery.",
+            "tr_note": "Malezya'nın kasım ayı ihracatı, elektronik ve petrol ürünleri öncülüğünde yıllık bazda rekor bir artış kaydetti."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+            "summary": "The Competition and Markets Authority has uncovered an illegal cartel operating within the construction sector. Major building firms were found to have systematically rigged bids for critical public infrastructure projects, including schools and hospitals. Regulators stated that taxpayers were severely overcharged due to this anti-competitive behavior. Legal actions and substantial financial penalties are now being pursued against the implicated companies.",
+            "tr_note": "Rekabet kurumu, inşaat sektöründeki bazı büyük firmaların okul ve hastane projelerinde haksız fiyat artışı ve ihale danışıklığı yaptığını ortaya çıkardı."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Beşiktaş'ın borcu açıklandı: Dudak uçuklatan rakam",
+            "summary": "Beşiktaş Kulübü'nün mali durumu gerçekleştirilen divan kurulu toplantısında paylaşıldı. 31 Ağustos 2026 itibarıyla kulübün toplam borcunun yaklaşık 33 milyar liraya ulaştığı duyuruldu. Başkan Serdal Adalı, transfer ve kadro yapılandırması hakkındaki eleştirilere yanıt verdi. Yönetim, mevcut oyuncu kadrosunu koruyarak sportif başarıyı yakalamayı hedeflediklerini belirtti.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+            "summary": "Veteran German forward Thomas Muller played a pivotal role in leading the Vancouver Whitecaps to their first-ever MLS Cup victory. Vancouver secured a hard-fought 1-0 win against the New England Revolution in the championship match. Muller's experience and tactical intelligence on the pitch proved decisive throughout the postseason. Fans and teammates celebrated the historic milestone for the club.",
+            "tr_note": "Deneyimli Alman futbolcu Thomas Muller, Vancouver Whitecaps takımının tarihindeki ilk MLS Kupası'nı kazanmasında kilit rol oynadı."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "South Africa v England: first men’s cricket Test, day three – live",
+            "summary": "The high-stakes cricket Test match between South Africa and England reached an intense phase on the third day in Johannesburg. Bowlers from both sides exploited the morning pitch conditions effectively to trouble the batters. England's middle order attempted to stabilize the innings after losing early wickets. Live updates captured the tactical battles and psychological pressure experienced by players on the field.",
+            "tr_note": "Güney Afrika ile İngiltere arasında oynanan kriket test maçının üçüncü gününde büyük bir taktiksel çekişme yaşandı."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Denizli'de toprak altından 2 bin yıllık sürpriz çıktı",
+            "summary": "Denizli'deki tarihi Kolossai Antik Kenti'nde sürdürülen arkeolojik kazılarda önemli bir buluntuya ulaşıldı. Uzmanlar, yaklaşık 2 bin yıl öncesine ait antik bir koku şişesi keşfetti. Bu bulgu, dönemin sosyal yaşamı ve ticaret ağları hakkında yeni ipuçları sunuyor. Kazı ekibi, bölgedeki tarihi zenginlikleri gün yüzüne çıkarmaya devam ediyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Tinashe on making the album of the year: ‘Pop is about sticky, fun songs, not this dumbed-down thing’",
+            "summary": "Pop star Tinashe opened up about her creative journey and the ambition behind her critically acclaimed latest album. Rejecting overly simplistic formulas, she aimed to craft a sophisticated blend of electronic and R&B sounds. Her dedication to artistic independence finally earned her widespread mainstream recognition. Critics and fans alike praised the record for revitalizing contemporary pop music.",
+            "tr_note": "Pop şarkıcısı Tinashe, son albümünde elektronik ve R&B tarzlarını harmanlayarak müzik eleştirmenlerinden tam not aldığını ve pop müziğe yeni bir soluk getirdiğini anlatıyor."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "A new generation of actors take on the iconic world of Harry Potter for HBO series",
+            "summary": "HBO's highly anticipated television adaptation of the beloved Harry Potter books is set to premiere globally. A fresh generation of young actors has been cast to portray the iconic characters in the multi-season series. Producers promise a faithful yet visually modernized interpretation of the magical universe. Fans around the world eagerly await the holiday release of the first two episodes.",
+            "tr_note": "HBO'nun Harry Potter serisinin yeni dizi uyarlaması için kamera karşısına geçen genç oyuncu kadrosu izleyicilerle buluşmaya hazırlanıyor."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "crack down on",
+          "type": "Phrasal Verb",
+          "meaning_en": "To take severe measures against something illegal or unwanted",
+          "meaning_tr": "Sıkı önlem almak, üzerine gitmek",
+          "in_context": "The government decided to crack down on online fraud to protect consumers."
+        },
+        {
+          "phrase": "pivotal role",
+          "type": "Collocation",
+          "meaning_en": "Of crucial importance in relation to the development or success of something else",
+          "meaning_tr": "Kilit rol, hayati önem taşıyan görev",
+          "in_context": "Experienced players often play a pivotal role in winning championship matches."
+        },
+        {
+          "phrase": "raise concerns",
+          "type": "Collocation",
+          "meaning_en": "To cause people to worry about something",
+          "meaning_tr": "Endişelere yol açmak",
+          "in_context": "The sudden increase in inflation has raised concerns among financial analysts."
+        },
+        {
+          "phrase": "bear the brunt",
+          "type": "Idiom",
+          "meaning_en": "To suffer the main part of something unpleasant",
+          "meaning_tr": "Olumsuz etkileri en çok hissetmek, yükü sırtlamak",
+          "in_context": "Virtual mobile operators are likely to bear the brunt of the new regulatory costs."
+        },
+        {
+          "phrase": "pave the way",
+          "type": "Idiom",
+          "meaning_en": "To create a situation that makes it possible for something else to happen",
+          "meaning_tr": "Zemin hazırlamak, önünü açmak",
+          "in_context": "Recent technological breakthroughs will pave the way for faster digital expansion."
+        },
+        {
+          "phrase": "fall short",
+          "type": "Phrasal Verb",
+          "meaning_en": "To fail to reach a target or standard",
+          "meaning_tr": "Yetersiz kalmak, beklentinin altında kalmak",
+          "in_context": "Their quarterly profits fell short of market expectations."
+        },
+        {
+          "phrase": "shed light on",
+          "type": "Idiom",
+          "meaning_en": "To help to explain something by providing new information",
+          "meaning_tr": "Işık tutmak, açıklığa kavuşturmak",
+          "in_context": "Recent archaeological excavations shed light on ancient trade networks."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-18",
     "content": {
       "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
@@ -923,220 +1121,6 @@
           "meaning_en": "To clarify or provide new information about a previously obscure topic",
           "meaning_tr": "Işık tutmak / aydınlatmak",
           "in_context": "The newly discovered historical artifacts shed light on the lifestyle of Ottoman sultans."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-11",
-    "content": {
-      "headline": "Günün Manşeti / Today's Front Page Headline: Global Political Shifts and Cultural Milestones Dominate the Agenda",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "İçişleri Bakanlığı'ndan 81 ile 'kış' genelgesi! İşte 10 maddelik tedbir planı",
-            "summary": "İçişleri Bakanlığı, vatandaşların can ve mal güvenliğini korumak ve olumsuz hava koşullarının günlük yaşamı aksatmasını önlemek amacıyla 81 ile Kış Tedbirleri Genelgesi gönderdi. Plan kapsamında trafik güvenliği, karla mücadele çalışmaları ve acil durum müdahale ekiplerinin koordinasyonu gibi 10 temel madde yer alıyor. Yetkililer, sürücülerin kış lastiği kullanımı konusunda duyarlı olmalarını ve valiliklerin uyarılarını yakından takip etmelerini istedi. Bu tedbirlerin, özellikle sert geçen kış aylarında yaşanabilecek olası kazaların ve ulaşım aksaklıklarının önüne geçmesi bekleniyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "US lawmakers push back against proposed EU tech tax",
-            "summary": "A bipartisan group of US House members has sent a letter urging European officials to drop the controversial digital levy from the latest EU budget proposal. American lawmakers argue that the proposed tech tax unfairly targets US technology companies and could trigger transatlantic trade tensions. The pressure adds significant complexity to Brussels as it attempts to finalize its long-term financial framework amidst competing domestic and international interests. EU leaders must now carefully balance their digital sovereignty goals with the risk of escalating trade disputes with Washington.",
-            "tr_note": "ABD'li milletvekilleri, Avrupa Birliği'nin önerdiği yeni dijital verginin Amerikan teknoloji şirketlerini hedef aldığını belirterek bu tasarının bütçeden çıkarılmasını talep ediyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-            "summary": "The political landscape in Israel is undergoing a major shift as Gadi Eisenkot takes office as the new prime minister following the ouster of long-serving leader Benjamin Netanyahu. US President Donald Trump quickly extended his congratulations and formally invited Eisenkot to visit the White House. Meanwhile, Netanyahu has vowed to continue his political fight, signaling potential internal instability despite the formation of the new government. International observers are closely monitoring how this leadership transition will impact regional diplomacy and ongoing security dynamics in the Middle East.",
-            "tr_note": "İsrail'de Netanyahu'nun dönemi sona ererken yeni Başbakan Gadi Eisenkot göreve başladı ve ABD Başkanı Trump tarafından Beyaz Saray'a davet edildi."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Putin Congratulates New Israeli PM Eisenkot After Netanyahu’s Ouster",
-            "summary": "Moscow has officially responded to the leadership change in Israel, stating that it expects all positive and pragmatic elements in bilateral relations to be preserved. Russian President Vladimir Putin congratulated Gadi Eisenkot on his new role as prime minister. The Kremlin emphasized the historical ties between the two nations and expressed hope for continued cooperation despite the shifting political tides in the region. Analysts note that maintaining stable diplomatic channels with Israel remains a key priority for Russian foreign policy in the Middle East.",
-            "tr_note": "Moskova yönetimi, İsrail'in yeni Başbakanı Eisenkot'u tebrik ederek iki ülke arasındaki pragmatik ilişkilerin devam etmesini beklediklerini açıkladı."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
-            "summary": "Leading figures within China's booming artificial intelligence industry have strongly criticized proposed US restrictions. The new policy would require strict real-time 'know your customer' (KYC) verification for anyone downloading Chinese open-weight AI models in the United States. Industry experts argue that such measures will severely hinder independent researchers, academics, and students who rely on open-source collaboration. This friction highlights the escalating technological rivalry between Washington and Beijing, particularly in cutting-edge fields like machine learning and AI development.",
-            "tr_note": "ABD'nin Çin yapımı açık kaynaklı yapay zeka modellerini indirenler için 'müşterini tanı' (KYC) doğrulaması zorunluluğu getirmesi Çin sektöründe büyük tepki çekti."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Kültür ve sanata vefa ve yerel yönetimlerin sorumlulukları",
-            "summary": "Yazar, son dönemde artan kültürel etkinlikler ve bakanlık ödülleri üzerinden Türkiye'deki sanat altyapısının gelişimini ele alıyor. Yerel yönetimlerin ve merkezi kurumların sanatçıları desteklemesinin toplumsal huzur açısından hayati önem taşıdığını vurguluyor. Eski geleneklerin yaşatılması ve genç kuşağın sanata erişiminin kolaylaştırılması gerektiğinin altı çiziliyor. Yazıda, popülist yaklaşımların aksine kalıcı eserler bırakmanın temel bir devlet ve toplum ödevi olduğu savunuluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Full marks to Burnham: at least he's brave enough to tackle the crises other PMs preferred to forget",
-            "summary": "Polly Toynbee argues that current political leadership is finally displaying the necessary courage to address long-neglected structural failures in Britain. The author points to decaying parliamentary infrastructure, crumbling social care systems, and complex European relations as problems previous prime ministers deliberately avoided. By confronting these immense challenges head-on, the administration is taking a high-risk political gamble that could redefine national governance. The piece concludes that genuine reform requires confronting uncomfortable truths rather than maintaining convenient political silence.",
-            "tr_note": "Yazar, İngiltere'deki çürüyen altyapı ve ihmal edilen sosyal krizlerle yüzleşme cesareti gösteren mevcut liderliği övüyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "How to Exit the Stage Gracefully",
-            "summary": "This essay explores the lost art of political retirement and stepping down from power with dignity and mutual respect. Focusing on recent examples from veteran American lawmakers, the author contrasts graceful exits with bitter, prolonged clinging to office. The piece argues that knowing when to leave is just as important for a politician's legacy as their legislative achievements. Ultimately, graceful departures help restore public faith in democratic institutions by showing that politicians view public service as temporary rather than permanent ownership.",
-            "tr_note": "Yazı, siyasetçilerin iktidardan onurlu ve zamanında ayrılmasının demokrasiler için ne kadar hayati olduğunu ele alıyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "AB'de sigara vergisini iki katından fazla artıracak uzlaşma",
-            "summary": "Avrupa Birliği ülkeleri, tütün ürünleri üzerindeki vergi yükünü artırmak amacıyla kapsamlı bir mali uzlaşmaya vardılar. Mevcut uygulamada 1000 sigara için 90 euro olan asgari özel tüketim vergisinin, 2032 yılına kadar kademeli olarak iki katından fazla artırılması planlanıyor. Bu hamlenin temel amacı, halk sağlığını korumak, sigara tüketimini caydırmak ve üye ülkeler arasındaki vergi oranlarını dengelemektir. Kararın Türkiye gibi dış ticaret ortaklarını ve küresel tütün pazarını da dolaylı olarak etkilemesi bekleniyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Lego owner to buy Blackstone and CPPIB out of Legoland Park firm",
-            "summary": "The holding company behind Lego has announced a major strategic acquisition to buy out financial firms Blackstone and CPPIB from their stakes in the Legoland Park operating company. This significant financial move is designed to reassure bondholders and stabilize market confidence regarding Merlin Entertainments' corporate liabilities. By consolidating ownership, the Lego group aims to streamline operations and ensure long-term brand consistency across its global entertainment assets. Financial analysts view the transaction as a stabilizing force for the themed entertainment sector amid fluctuating economic conditions.",
-            "tr_note": "Lego'nun sahibi olan şirket, Blackstone ve CPPIB'nin Legoland parklarındaki hisselerini satın alarak şirketin mali yapısını güçlendirmeyi hedefliyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "UK economy stalls in October but overall growth robust",
-            "summary": "Official economic data reveals that the United Kingdom's economy completely stalled in October, performing well below initial forecasts by market analysts. Despite this unexpected monthly flatline, economists emphasize that the broader quarterly growth trend remains relatively robust. Factors such as cautious consumer spending and lingering supply chain bottlenecks contributed to the October slowdown. Government officials maintain an optimistic outlook, pointing out that robust fundamentals will help the economy weather short-term volatility.",
-            "tr_note": "İngiltere ekonomisi ekim ayında büyüme kaydedemeyerek beklentilerin altında kalırken, genel ekonomik büyümenin uzun vadede güçlü kalmaya devam ettiği belirtiliyor."
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Anadolu Efes'ten Collin Malcolm için sakatlık açıklaması!",
-            "summary": "Anadolu Efes kulübü, kritik Fenerbahçe Tarfin karşılaşmasında sakatlanan oyuncuları Collin Malcolm'un sağlık durumu hakkında resmi bir açıklama yaptı. Yapılan detaylı MR tetkikleri sonucunda başarılı basketbolcunun hamstring bölgesinde yırtık tespit edildiği duyuruldu. Kulüp sağlık ekibi oyuncunun tedavisine hemen başlandığını ancak sahalardan ne kadar uzak kalacağının ilerleyen günlerde netleşeceğini belirtti. Bu gelişme, EuroLeague ve lig maratonunda yoğun bir fikstürden geçen sarı-lacivertli ekip için büyük bir talihsizlik olarak değerlendiriliyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Rugby concussion case collapses as court throws out all 530 claims",
-            "summary": "London’s High Court has officially dismissed a landmark class-action lawsuit brought by over 500 former rugby union and league players against World Rugby and domestic governing bodies. The judge ruled that the claims must stand struck out due to the persistent failure of plaintiffs to disclose essential medical records. Legal representatives for the players expressed deep disappointment and indicated that their only remaining recourse is to launch an immediate appeal. This high-profile legal battle highlights the growing tension between player safety and institutional liability in contact sports.",
-            "tr_note": "Londra Yüksek Mahkemesi, eski ragbi oyuncularının beyin sarsıntısı nedeniyle açtığı 530'dan fazla tazminat davasını tıbbi kayıtların sunulmaması gerekçesiyle reddetti."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "207? 77? 42? Calculating how many points Man City could be deducted",
-            "summary": "Football analysts and legal experts are intensely debating the potential punishment Manchester City could face if their ongoing legal appeal regarding alleged breaches of Premier League profit and sustainability rules fails. Speculation surrounds the severity of sporting sanctions, with theoretical point deductions ranging drastically across various penalty models. A severe points deduction could fundamentally alter the Premier League title race and reshape the upper echelons of English football. The club continues to deny all wrongdoing, setting the stage for one of the most consequential legal verdicts in sports history.",
-            "tr_note": "Manchester City'nin finansal kuralları ihlal ettiği iddiasıyla açılan davayı kaybetmesi durumunda alabileceği olası puan silme cezasının büyüklüğü tartışılıyor."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Osmanlı'nın gizli hazineleri ortaya çıktı: Padişahlar yemek yiyormuş",
-            "summary": "Osmanlı sarayının yüzyıllardır saklı kalan nadide porselenleri ve mutfak eşyaları ilk kez sanatseverlerle buluştu. Padişahların günlük sofra kültürüne ve saray mutfağının inceliklerine ışık tutan bu özel koleksiyon, ziyaretçilerden büyük ilgi görüyor. Sergide yer alan eserler, dönemin hem estetik anlayışını hem de uluslararası saraylar arası diplomatik hediyeleşme geleneklerini gözler önüne seriyor. Uzmanlar, bu tür sergilerin kültürel mirası korumak ve gelecek nesillere aktarmak adına son derece kıymetli olduğunu belirtiyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "GTA VI sweeps the board at Game Awards 2026 with eight wins",
-            "summary": "Rockstar Games' highly anticipated blockbuster 'Grand Theft Auto VI' completely dominated the annual Game Awards 2026 by securing eight major trophies, including the coveted Game of the Year award. The game's unprecedented critical and commercial success was celebrated by developers and fans alike around the globe. Additionally, British game studios celebrated success as 'Star Wars: Galactic Racer' won the award for best sports and racing game. The ceremony once again demonstrated the immense cultural and economic influence of the modern video game industry.",
-            "tr_note": "Rockstar Games'in yeni oyunu GTA VI, Game Awards 2026 töreninde yılın oyunu dahil sekiz ödül kazanarak geceye damgasını vurdu."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "Rosamund Pike Is Putting a Mother’s Worst Nightmare Onstage, 8 Times a Week",
-            "summary": "Acclaimed actress Rosamund Pike is delivering an emotionally explosive performance on Broadway in Suzie Miller’s gripping new play, 'Inter Alia.' The theatrical production deals with complex and distressing themes surrounding parenting adolescent boys, sexual violence, and the limitations of modern legal frameworks. Performing such an intense and harrowing role eight times a week demands extraordinary physical and emotional stamina from the lead actress. Critics have praised the production for sparking vital, uncomfortable public conversations about justice and maternal responsibility.",
-            "tr_note": "Ünlü aktris Rosamund Pike, Broadway'de anne olmanın zorluklarını ve cinsel şiddeti konu alan 'Inter Alia' adlı oyundaki yoğun performansıyla büyük övgü topluyor."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "Don McLean, US singer-songwriter behind American Pie, dead at 81",
-            "summary": "Don McLean, the legendary American singer-songwriter whose anthemic 1971 masterpiece 'American Pie' captured a generational loss of innocence, has passed away in California at the age of 81. Known for chronicling historic cultural moments through poetic lyricism, McLean also composed other timeless classics such as 'Vincent,' a heartfelt tribute to painter Vincent van Gogh. His brand manager confirmed that the musician died of heart failure resulting from long-standing heart disease. Tributes have poured in from musicians and fans worldwide, mourning the loss of a true musical giant.",
-            "tr_note": "Unutulmaz 'American Pie' şarkısının sahibi ABD'li ünlü müzisyen Don McLean 81 yaşında yaşamını yitirdi."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "push back against",
-          "type": "Phrasal Verb",
-          "meaning_en": "To protest, resist, or oppose something strongly",
-          "meaning_tr": "Karşı çıkmak, direnmek",
-          "in_context": "US lawmakers continue to push back against the proposed digital tax."
-        },
-        {
-          "phrase": "take office",
-          "type": "Collocation",
-          "meaning_en": "To officially begin a political job or position",
-          "meaning_tr": "Göreve başlamak",
-          "in_context": "The new prime minister will take office on Monday morning."
-        },
-        {
-          "phrase": "stand struck out",
-          "type": "Collocation",
-          "meaning_en": "To be officially cancelled or rejected by a court",
-          "meaning_tr": "Mahkeme tarafından reddedilmek / düşürülmek",
-          "in_context": "The lawsuits stand struck out due to missing documents."
-        },
-        {
-          "phrase": "sweep the board",
-          "type": "Idiom",
-          "meaning_en": "To win all the prizes or successes in a competition",
-          "meaning_tr": "Bütün ödülleri silip süpürmek / hepsini kazanmak",
-          "in_context": "The new video game managed to sweep the board at the awards."
-        },
-        {
-          "phrase": "bear the brunt",
-          "type": "Idiom",
-          "meaning_en": "To receive the main force or worst part of something unpleasant",
-          "meaning_tr": "İşin yükünü çekmek / en büyük zararı göğüslemek",
-          "in_context": "Local businesses often bear the brunt of unexpected economic changes."
-        },
-        {
-          "phrase": "keep track of",
-          "type": "Phrasal Verb",
-          "meaning_en": "To stay informed or make sure you know what is happening",
-          "meaning_tr": "Takip etmek, haberdar olmak",
-          "in_context": "Citizens use news apps to keep track of political developments."
-        },
-        {
-          "phrase": "face the music",
-          "type": "Idiom",
-          "meaning_en": "To accept the unpleasant consequences of one's actions",
-          "meaning_tr": "Sonuçlarına katlanmak, cezayı göğüslemek",
-          "in_context": "The corporation had to face the music after breaking the rules."
         }
       ]
     }
