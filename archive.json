@@ -1,5 +1,227 @@
 [
   {
+    "date": "2026-12-22",
+    "content": {
+      "headline": "Günün Manşeti / Today's Front Page Headline",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Bilal Erdoğan: Gönül istiyor ki 81 ilimizle ilgili birer vakıf olsun",
+            "summary": "İlim Yayma Vakfı Mütevelli Heyeti Başkanı Necmeddin Bilal Erdoğan, Rize Araştırmaları Vakfı'nın yeni merkezinin açılış töreninde önemli açıklamalarda bulundu. Konuşmasında her ilin kendine has birikiminin korunması gerektiğine vurgu yapan Erdoğan, 81 ilin tamamı için ayrı vakıflar kurulmasını temenni etti. Yerel kültürlerin ve tarihin yeni nesillere aktarılmasının büyük bir sorumluluk olduğunu belirten Erdoğan, bu mirasın kitaplar ve filmler aracılığıyla yaşatılması gerektiğini ifade etti. Açılış programı yerel protokolün ve vatandaşların geniş katılımıyla gerçekleşti.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Far-right allies push McEntee toward a 2028 presidential bid",
+            "summary": "Far-right figures James Fishback and Nick Fuentes are actively encouraging John McEntee to launch a presidential campaign for the 2028 election. This sudden push follows McEntee's high-profile speech at Turning Point USA's AmericaFest event, which energized conservative youth groups. Observers note this movement reflects ongoing political realignments and internal power struggles within the broader Republican coalition as future leadership paths take shape. Analysts are closely watching whether this fringe momentum will translate into mainstream political traction over the coming years.",
+            "tr_note": "Aşırı sağcı müttefikler, John McEntee'yi 2028 başkanlık yarışına girmesi için teşvik ediyor; bu hamle Cumhuriyetçi Parti içindeki güç mücadelelerini yansıtıyor."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
+            "summary": "The newly launched European CAUTI-On Alliance at the European Parliament is urging member states to take coordinated action against catheter-associated urinary tract infections. Experts emphasize that improving basic clinical protocols can drastically reduce patient suffering and simultaneously tackle growing antimicrobial resistance across hospitals. Lawmakers and healthcare professionals discussed regulatory frameworks needed to enforce stricter hygiene standards in clinical settings. The alliance aims to raise awareness among policymakers to prioritize funding for preventative healthcare measures.",
+            "tr_note": "Avrupa Parlamentosu'nda kurulan yeni bir ittifak, hastane kaynaklı idrar yolu enfeksiyonlarını önlemek ve antimikrobiyal dirençle mücadele etmek için ortak eylem çağrısında bulundu."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+            "summary": "The United States Congress has officially passed stringent export restrictions on advanced artificial intelligence chips following recent controversies involving major tech firms like Nvidia. Both Beijing and the European Commission strongly criticized the legislation, arguing that it disrupts international supply chains and hampers technological collaboration. China's Commerce Ministry has already issued a stern warning, stating that the nation is fully prepared to take countermeasures if Washington moves forward with enforcement. This escalation marks another tense chapter in the ongoing technological rivalry between global economic superpowers.",
+            "tr_note": "ABD Kongresi, yapay zeka çip ihracatına katı kısıtlamalar getirdi; Pekin yönetimi ise bu adıma karşı önlemler alacağı konusunda Washington'ı uyardı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20",
+            "summary": "The Kremlin has formally rejected allegations linking Moscow to a devastating explosives blast in Serbia that has tragically claimed at least 20 lives. Presidential spokesman Dmitry Peskov dismissed the accusations during a press briefing, labeling them as completely empty and detached from reality. Serbian authorities are continuing their independent forensic investigations to determine the exact cause and potential perpetrators behind the industrial disaster. Meanwhile, international diplomatic circles are monitoring the situation closely to prevent any regional escalation.",
+            "tr_note": "Kremlin, Sırbistan'daki patlamayla ilgili suçlamaları reddetti ve iddiaların gerçeği yansıtmadığını açıkladı."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Yıl sonu ekonomik beklentiler ve asgari ücret tartışmaları",
+            "summary": "Yazar, yıl sonuna yaklaştığımız bu günlerde milyonlarca çalışanın gözünün kulağının yeni asgari ücret rakamlarında olduğunu belirtiyor. Enflasyonun alım gücünü her geçen gün erittiğini vurgulayan köşe yazarı, geçmiş yıllardaki zam oranları ile bugünkü ekonomik gerçeklikler arasında bir kıyaslama yapıyor. Sosyal devlet anlayışının gereği olarak dar gelirli vatandaşların desteklenmesi gerektiğinin altını çizen yazar, ekonomik politikaların halkın refahını önceleyecek şekilde yeniden şekillendirilmesini talep ediyor. Hükümetin atacağı adımların toplumsal huzur açısından kritik önem taşıdığı ifade ediliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "A Fifth-Century Monk’s Warning About Social Media",
+            "summary": "In this reflective essay, the author explores how modern social media platforms mirror ancient philosophical warnings regarding human vanity and perception. Drawing connections to historical figures like a fifth-century monk, the piece argues that algorithmic feeds construct an artificial, distorted version of our identities. This endless digital reflection makes it increasingly difficult for individuals to connect with objective reality and authentic human experiences. Ultimately, the column challenges readers to step away from constant digital validation and reclaim genuine inner quiet.",
+            "tr_note": "Yazar, sosyal medya algoritmalarının insan psikolojisi üzerindeki olumsuz etkilerini 5. yüzyıldan bir keşişin uyarılarıyla bağdaştırarak ele alıyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Poultry farms keep offering me a tour and then chickening out. We know why, don’t we?",
+            "summary": "George Monbiot sharply critiques the lack of transparency within the British mass poultry farming industry. The columnist explains how major agricultural groups repeatedly invite journalists for facility tours only to cancel or back out at the last moment. According to Monbiot, this defensive secrecy points directly to unsustainable and inhumane practices that the industry desperately wants to hide from consumers. He concludes that the public motto regarding mass-produced meat should be 'what you can't see, don't eat.'",
+            "tr_note": "George Monbiot, büyük kümes hayvanı çiftliklerinin gazetecilere kapılarını kapatmasını eleştirerek sektörün gizlemeye çalıştığı şüpheli uygulamalara dikkat çekiyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "E-Vergi Levhası Nedir ve Nasıl Sorgulanır?",
+            "summary": "İşletmelerin ticari faaliyetlerini yasal olarak sürdürebilmeleri için zorunlu olan vergi levhası uygulaması, dijitalleşme süreciyle birlikte tamamen elektronik ortama taşındı. Eski dönemlerde iş yerlerinin duvarlarında sergilenmesi zorunlu olan bu belge, 2011 yılındaki yasal düzenlemeyle birlikte e-Vergi levhası haline getirildi. Şirketler, Gelir İdaresi Başkanlığı'nın internet sistemleri üzerinden vergi levhalarını kolaylıkla sorgulayabilir ve çıktısını alabilirler. Bu pratik sistem, hem bürokratik işlemleri hızlandırmakta hem de denetimleri daha şeffaf kılmaktadır.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
+            "summary": "A civil court in Singapore recently dismissed an artificial intelligence-enhanced photograph submitted by a commercial firm in a high-stakes diamond dispute. The presiding judge ruled firmly that advanced AI tools cannot be utilized to fabricate or digitally plug gaps in evidentiary material during legal trials. Legal experts note this ruling establishes a vital precedent regarding the strict limits of generative technology within formal judicial proceedings. The decision underscores the judiciary's caution against relying on manipulated visual data for factual verification.",
+            "tr_note": "Mahkeme, bir ticari davada delil olarak sunulan yapay zeka ile iyileştirilmiş fotoğrafın geçerli olmadığını ve yapay zekanın kanıt eksiklerini kapatamayacağını kararlaştırdı."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "UK government borrows less than expected in November",
+            "summary": "Newly released official figures indicate that the United Kingdom government borrowed £8.7 billion last month, which is notably lower than initial economic forecasts. Despite this positive borrowing data, independent economists warn that overall national economic growth has been revised downward. Analysts suggest these mixed financial indicators reflect persistent structural sluggishness within the broader British economy. The Treasury is now facing increased pressure to stimulate private investment while maintaining fiscal discipline in upcoming budgets.",
+            "tr_note": "İngiltere hükümeti kasım ayında beklenenden daha az borçlanırken, ekonomik büyüme tahminleri aşağı yönlü revize edildi."
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+            "summary": "Türkiye'de dijital ödeme yöntemlerinin kullanımı hız kesmeden artmaya devam ediyor. Banka kartları, kredi kartları ve ön ödemeli kartlar aracılığıyla kasım ayında gerçekleştirilen toplam harcama tutarı rekor kırarak 3 trilyon liranın üzerine çıktı. Enflasyonist baskılar ve temel ihtiyaçlardaki fiyat artışlarının bu rekor rakamda büyük pay sahibi olduğu belirtiliyor. Uzmanlar, vatandaşların nakit para yerine kart kullanımına yönelmesinin temel nedenleri arasında taksit imkanları ve dijital cüzdanların yaygınlaşmasını gösteriyor.",
+            "tr_note": ""
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Trabzonspor'da Richarlison heyecanı! Geliş saati belli oldu",
+            "summary": "Süper Lig ekiplerinden Trabzonspor, transfer piyasasında adeta bomba patlatmaya hazırlanıyor. Brezilyalı dünyaca ünlü futbolcu Richarlison ile yürütülen görüşmelerde büyük ölçüde anlaşma sağlandığı bildirildi. Yıldız oyuncuyu taşıyan özel uçağın akşam saatlerinde Trabzon Havalimanı'na inmesi bekleniyor. Bordo-mavili taraftarlar, havalimanında büyük bir karşılama töreni organize etmek için hazırlıklara başladı. Bu transferin kulübün sportif hedeflerine büyük katkı sağlaması umuluyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+            "summary": "Australian explosive batter Jake Fraser-McGurk has rewritten cricket history by smashing the fastest century in the Big Bash League. Requiring just 32 balls to reach the three-figure mark, his remarkable innings thrilled spectators at the stadium. He finished with a sensational 136 runs off 50 balls, comfortably guiding the Melbourne Renegades to a decisive victory against the Sydney Sixers. Sports commentators have hailed the performance as one of the most remarkable displays of modern T20 power-hitting.",
+            "tr_note": "Avustralyalı kriketçi Jake Fraser-McGurk, Big Bash Ligi'nde sadece 32 topta yüzyıl yaparak turnuva tarihinin en hızlı yüzlük rekorunu kırdı."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
+            "summary": "Irish Olympic cyclist Alice Sharpe has expressed deep devastation after her prestigious sports medals were stolen directly from her vehicle in Cambridge. The theft occurred when an opportunistic thief broke into her car and took her Olympic backpack containing two silver world championship medals and several European awards. Sharpe immediately launched an emotional public appeal across social media platforms, pleading for the safe return of her irreplaceable career tokens. Local police have initiated a formal investigation and are appealing for CCTV footage from witnesses.",
+            "tr_note": "İrlandalı Olimpiyat bisikletçisi Alice Sharpe, Cambridge'de arabasından dünya ve Avrupa madalyalarının çalınmasının ardından büyük bir üzüntü yaşadığını duyurdu."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Mısır müziğinin Kral'ı Muhammed Münir hayatını kaybetti",
+            "summary": "Arap müziğinin efsanevi isimlerinden ve 'Kral' lakabıyla tanınan Muhammed Münir, 72 yaşında hayata gözlerini yumdu. Yaşamı boyunca özgün tarzı ve güçlü sesiyle milyonların sevgisini kazanan sanatçı, daha önce yaptığı bir röportajda 'Şarkı söylemeden yaşayamam' ifadelerini kullanmıştı. Ölüm haberinin ardından sanat dünyasından pek çok isim derin üzüntülerini dile getiren taziye mesajları yayımladı. Münir'in cenaze törenine binlerce hayranının ve müzik otoritelerinin katılması bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
+            "summary": "The author shares a heartwarming personal essay detailing a cherished holiday tradition of visiting a small independent jazz shop in central London. For more than three decades, meeting her aunt at Ray's Jazz Shop inside Foyles bookstore has served as an essential anchor during the hectic winter season. Riffing through vinyl records and discussing classic reissues like McCoy Tyner's early albums creates an intimate bond that transcends mere shopping. The narrative beautifully highlights how small local spaces preserve cultural heritage and foster lasting human connections.",
+            "tr_note": "Yazar, Londra'daki küçük bir caz dükkanını teyzesiyle birlikte ziyaret etme geleneğinin hayatına kattığı anlamı ve nostaljik atmosferi anlatıyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+            "summary": "The New York Times film critics have released their highly anticipated annual selection of the most notable cinematic works. The list spans major Hollywood blockbusters such as 'The Odyssey' and 'Spider-Man: Brand New Day' alongside unexpected indie gems like 'The Invite.' These selections reflect the diverse artistic trends and shifting audience preferences that defined the global film industry over the past year. Industry experts note that visionary storytelling and technical innovation were the primary criteria for making the final cut.",
+            "tr_note": "New York Times eleştirmenleri, 2026 yılının en dikkat çekici gişe filmlerini ve bağımsız yapımlarını içeren yıllık film listesini yayımladı."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Au revoir, Emily In Paris: Cast wraps final season with more than just memories",
+            "summary": "As the popular Netflix series 'Emily In Paris' concludes its final season, members of the cast have revealed that they took home some unique physical souvenirs. Lead actress Lily Collins kept an iconic apartment doorknob, while her co-stars collected set office decor, keys, and bespoke bags crafted specifically for the show. These lighthearted keepsakes symbolize the deep emotional bonds formed among the production crew throughout years of filming across scenic European locations. Fans have flooded social media with farewell messages as the beloved romantic comedy comes to a definitive close.",
+            "tr_note": "'Emily in Paris' dizisinin oyuncuları final sezonunun çekimlerini tamamlarken setten hatıra olarak çeşitli eşyalar ve dekor parçaları aldıklarını açıkladı."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "take center stage",
+          "type": "Collocation",
+          "meaning_en": "To be the main focus of attention or interest",
+          "meaning_tr": "İlgi odağı olmak, ön plana çıkmak",
+          "in_context": "New economic reforms will take center stage during the upcoming parliamentary session."
+        },
+        {
+          "phrase": "back down",
+          "type": "Phrasal Verb",
+          "meaning_en": "To withdraw from a commitment, claim, or argument",
+          "meaning_tr": "Geri adım atmak, iddiadan vazgeçmek",
+          "in_context": "The government refused to back down despite mounting pressure from international trade unions."
+        },
+        {
+          "phrase": "downward spiral",
+          "type": "Collocation",
+          "meaning_en": "A continuous and worsening decrease or deterioration",
+          "meaning_tr": "Kötüye giden sarmal, sürekli düşüş eğilimi",
+          "in_context": "Experts warned that failing to address supply chain issues could push the regional market into a downward spiral."
+        },
+        {
+          "phrase": "break the ice",
+          "type": "Idiom",
+          "meaning_en": "To make people feel more relaxed and comfortable in a social setting",
+          "meaning_tr": "Buzu eritmek, ortamı yumuşatmak",
+          "in_context": "The team manager told a funny anecdote at the start of the meeting to break the ice."
+        },
+        {
+          "phrase": "raise eyebrows",
+          "type": "Idiom",
+          "meaning_en": "To cause surprise, doubt, or mild disapproval",
+          "meaning_tr": "Şaşkınlık yaratmak, dikkat çekmek",
+          "in_context": "The sudden policy shift by the central bank raised eyebrows among foreign investors."
+        },
+        {
+          "phrase": "close the gap",
+          "type": "Collocation",
+          "meaning_en": "To reduce the distance or difference between two competitors or things",
+          "meaning_tr": "Arayı kapatmak, farkı azaltmak",
+          "in_context": "The local tech startup worked tirelessly all year to close the gap with industry leaders."
+        },
+        {
+          "phrase": "shed light on",
+          "type": "Phrasal Verb",
+          "meaning_en": "To help to explain a situation by providing new information",
+          "meaning_tr": "Işık tutmak, açıklığa kavuşturmak",
+          "in_context": "Recent forensic reports shed light on the mysterious circumstances surrounding the industrial accident."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-21",
     "content": {
       "headline": "Günün Manşeti / Today's Front Page Headline: Küresel Gelişmeler ve Yerel Gündem",
@@ -923,228 +1145,6 @@
           "meaning_en": "to clarify or explain something",
           "meaning_tr": "aydınlatmak, ışık tutmak",
           "in_context": "Analysts shed light on the recent market shift."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-15",
-    "content": {
-      "headline": "Günün Manşeti / G20 Zirvesi ve Küresel Gelişmeler",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Bakan Yumaklı: Ülkemiz tarımsal hasılada Avrupa'da 1'inci sıradadır",
-            "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, Türkiye'nin tarımsal hasılada Avrupa'da birinci, dünyada ise yedinci sırada yer aldığını belirterek ülkenin bu alandaki güçlü konumunu sürdürdüğünü ifade etti. Bakan Yumaklı, 2002 yılından bu yana tarımsal hasılanın 2,7 kat artırıldığını ve bu yıl itibarıyla 90 milyar doların üzerine çıkarılacağını vurguladı. Açıklanan bu veriler, ülkenin tarımsal üretim kapasitesinin ve ekonomik değerinin istikrarlı bir şekilde büyüdüğünü ortaya koyuyor. Yetkililer, tarımsal kalkınma hamlelerinin önümüzdeki dönemde de artarak devam edeceğini belirtti.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "Politico",
-            "lang": "en",
-            "title": "Khanna, Pritzker, Newsom? The left looks for a 2028 standard-bearer.",
-            "summary": "Several prominent Democratic figures are actively positioning themselves to capture Rep. Alexandria Ocasio-Cortez's influential base as the race for the 2028 presidential primary begins to take shape. Potential contenders like Ro Khanna, J.B. Pritzker, and Gavin Newsom are testing different messages to appeal to progressive voters across the nation. This early maneuvering highlights deep strategic thinking within the party as they search for a unifying leader following recent electoral shifts. Analysts suggest that winning over the party's progressive wing will be essential for any successful nomination bid.",
-            "tr_note": "Demokrat Parti'nin 2028 başkanlık ön seçimleri için şimdiden lider arayışına girmesi ve olası adayların stratejileri ele alınıyor."
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "Finland’s Stubb predicts ‘AI catastrophe’ within the next 6 months",
-            "summary": "During high-level discussions at the G20, Finnish leaders warned about the immediate dangers posed by rapid technological advancements without adequate global oversight. Echoing similar concerns from German politicians, experts emphasized that autonomous systems could spiral out of control within a shockingly short timeframe. The warnings focus on the urgent need for international guardrails to prevent severe disruptions in economic and security infrastructures. Leaders stressed that cooperation between superpowers is critical to managing these unprecedented risks.",
-            "tr_note": "Finlandiya liderinin yapay zeka alanında yakın gelecekte olası bir felaket yaşanabileceği yönündeki uyarıları aktarılıyor."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Russia Expands Holiday Ceasefire in Ukraine to Cover Dec. 25 Christmas",
-            "summary": "The Russian military announced an extension of its temporary holiday ceasefire to include the December 25 Christmas celebrations, alongside previously planned pauses for New Year and Orthodox Christmas. This diplomatic gesture aims to halt offensive operations temporarily, though broader peace negotiations remain stalled over fundamental disagreements. Kremlin spokespersons reiterated that while humanitarian pauses are possible, a comprehensive settlement requires Western acknowledgment of Moscow's core demands. International observers are closely monitoring whether these brief ceasefires could lead to more durable diplomatic talks.",
-            "tr_note": "Rusya'nın Ukrayna'daki çatışmalara yönelik tatil ateşkesini genişletme kararı ve diplomatik arka planı inceleniyor."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "How Cold War guardrails can help the US and China contain AI risks",
-            "summary": "As artificial intelligence advances at a breakbreak speed, policy experts are looking back at historical Cold War frameworks to manage bilateral tech competition. The emergence of autonomous agents and potential threats to critical cryptographic systems have alarmed security specialists in both Washington and Beijing. Establishing clear communication channels and mutual boundaries is seen as vital to preventing accidental escalations in the digital domain. Authors argue that political consensus between the two global superpowers is urgently required before frontier technologies outpace regulatory frameworks.",
-            "tr_note": "ABD ve Çin'in yapay zeka risklerini yönetmek için Soğuk Savaş dönemindeki güvenlik mekanizmalarından nasıl yararlanabileceği tartışılıyor."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Asgari Ücrette Kimsenin Konuşmadığı Gizli Zam ve Beklentiler",
-            "summary": "Ekonomistlerin ve uzmanların önümüzdeki döneme ilişkin asgari ücret tahminleri, çalışanların alım gücünü koruma odaklı yeni tartışmaları beraberinde getiriyor. Yazar, resmi rakamların arkasında kalan ve enflasyon karşısında eriyen gelirlerin halk üzerindeki gerçek etkilerini detaylı bir şekilde inceliyor. Asgari ücret artışlarının sadece bir rakam ibaret olmadığını, piyasadaki genel fiyat istikrarı ve temel tüketim maddelerinin maliyetiyle doğrudan bağlantılı olduğunu vurguluyor. Karar vericilerin, toplumsal refahı artırmak adına daha kapsayıcı ve gerçekçi ekonomik politikalar izlemesi gerektiği savunuluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work",
-            "summary": "The author argues that contemporary political leaders are failing to address the existential threat that artificial intelligence poses to the traditional labor market. Young workers are increasingly frozen out of entry-level jobs while corporate entities accumulate massive wealth through automated systems. Without robust intervention from labor-oriented political movements, society risks sliding into a bleak technological dystopia characterized by extreme inequality. The commentary calls for an immediate rethinking of economic policies to protect human workers in an automated future.",
-            "tr_note": "Yapay zekanın iş dünyasını ele geçirmesinin genç nesiller ve iş gücü piyasası üzerindeki olumsuz etkileri ele alınıyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "The Art World Needs to Loosen Up",
-            "summary": "This essay critiques the modern art establishment for becoming overly rigid, commercialized, and detached from genuine human expression. The author contends that contemporary galleries and institutions prioritize market value and academic pretension over raw, accessible creativity. By loosening institutional constraints, the art world could foster a more inclusive environment that welcomes diverse perspectives and experimental mediums. Ultimately, the piece champions a return to art that engages the public emotionally rather than merely serving as an investment asset.",
-            "tr_note": "Sanat dünyasının aşırı ticarileşmesi ve kurumsal katılığı eleştirilerek daha özgür bir yaklaşım savunuluyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Şirket Adres Değişikliği İçin Gerekli Belgeler ve Mersis Süreçleri",
-            "summary": "Ticari işletmelerin büyüme, küçülme veya lokasyon değiştirme gibi stratejik kararlar doğrultusunda iş yerlerini başka bir bölgeye taşımaları belirli yasal yükümlülükleri beraberinde getirmektedir. Şirketlerin adres değişikliği işlemlerini zamanında gerçekleştirmemesi durumunda çeşitli idari yaptırımlar ve cezalarla karşılaşması söz konusudur. Sürecin sorunsuz yürütülebilmesi için öncelikle Mersis sistemi üzerinden resmi kaydın güncellenmesi ve gerekli evrakların ilgili kurumlara iletilmesi gerekmektedir. Uzmanlar, özellikle şehir dışına taşınma durumlarında evrak takibinin titizlikle yapılması konusunda işletmeleri uyarıyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Sigorta Sektöründe Dev Satış: 682,6 Milyon Dolarlık Anlaşma",
-            "summary": "Doğan Holding'in bağlı ortaklığı Öncü Girişim, Hepiyi Sigorta bünyesindeki yüzde 65,01 oranındaki hissesini Avusturyalı sigorta devi VIG'e devretmek üzere büyük bir anlaşmaya imza attı. Yaklaşık 682,6 milyon dolar değerindeki bu stratejik işlem, Türkiye sigorta sektöründeki yabancı yatırımların ve pazar hareketliliğinin devam ettiğini gösteriyor. Sektör temsilcileri, bu tür büyük ölçekli ortaklıkların rekabet gücünü artıracağını ve hizmet kalitesine olumlu yansıyacağını belirtiyor. Satış sürecinin ilgili yasal onayların ardından kısa sürede tamamlanması bekleniyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Micron, Apple and Visa record nearly US$12 billion in Singapore top-up tax charges",
-            "summary": "Singapore's newly implemented 15% minimum corporate tax is generating substantial public revenue while reshaping the financial strategies of major multinational corporations. Prominent global firms including Micron, Apple, and Visa have collectively incurred nearly $12 billion in top-up tax charges under the new framework. This policy adjustment aims to align with global tax standards, though it simultaneously reduces the long-term attractiveness of traditional local tax incentives. Business analysts note that corporations are currently reviewing their operational structures to adapt to these shifting fiscal realities.",
-            "tr_note": "Singapur'un yeni uygulamaya koyduğu asgari kurumlar vergisinin büyük uluslararası şirketler üzerindeki mali etkileri raporlanıyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-            "summary": "Energy giant BP has finalized a major $3.6 billion transaction to sell its remaining assets and officially exit the North Sea oil and gas sector after six decades of operations. This strategic withdrawal aligns with the company's broader transition toward renewable energy sources, though it has reignited fierce debates regarding Britain's long-term energy security. Critics and industry insiders are questioning how the UK will manage domestic fuel supplies during the transition period away from fossil fuels. The decision marks a historic turning point for the nation's industrial heritage and energy policy.",
-            "tr_note": "Enerji devi BP'nin Kuzey Denizi'ndeki operasyonlarını sonlandırma kararı ve bunun Birleşik Krallık enerji politikasına etkileri ele alınıyor."
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Volkan Demirel: '5-6 transferle lige tutunabiliriz!'",
-            "summary": "Gaziantep FK Teknik Direktörü Volkan Demirel, takımının son lig maçında yaşadığı mağlubiyetin ardından kadro derinliğine dikkat çekti. Devre arasında yapılacak doğru takviyelerle takımın ligde kalıcı bir başarı yakalayabileceğine inandığını belirtti. Yönetimle görüşmelerin sürdüğünü ifade eden genç teknik adam, taraftarların desteğiyle bu zorlu dönemi geride bırakacaklarını söyledi. Takımın performansını artırmak için yoğun bir kamp dönemi planlandığı da vurgulandı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Kenan Yıldız'ın dönüş maçında Juventus'a evinde Monza darbesi",
-            "summary": "İtalya Serie A'nın 15. haftasında sahasında Monza'yı ağırlayan Juventus, öne geçtiği karşılaşmadan 2-1 mağlubiyetle ayrılarak büyük bir hayal kırıklığı yaşadı. Uzun süren sakatlığının ardından sahalara dönen milli futbolcumuz Kenan Yıldız'ın çabaları galibiyet için yeterli olmazken, konuk ekip bulduğu gollerle skoru lehine çevirmeyi başardı. Bu sonuçla zirve yarışında yara alan Torino ekibinde teknik heyet ve oyuncular eleştiri oklarının hedefi oldu. Taraftarlar, takımın sahadaki savunma hatalarından duyduğu rahatsızlığı dile getirdi.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Vasseur resigns as Ferrari team boss after difficult season",
-            "summary": "Frederic Vasseur has stepped down from his position as Ferrari Formula 1 team principal with immediate effect following a challenging and inconsistent racing season. The decision comes amidst mounting internal pressure to restore the iconic Italian constructor to its former winning glory. Team management thanked Vasseur for his dedication while initiating an immediate search for a replacement ahead of upcoming winter testing. Formula 1 analysts suggest that swift leadership changes are common in high-pressure environments when constructors fail to meet competitive expectations.",
-            "tr_note": "Ferrari takım patronu Frederic Vasseur'ün zorlu geçen sezonun ardından istifa etmesi spor gündemine taşındı."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Mısır'ın Luxor Kentinde 3 Bin 500 Yıldır Dokunulmamış Mezar Bulundu",
-            "summary": "Arkeologlar, Mısır'ın tarihi kenti Luxor'da 17'nci Hanedanlık dönemine ait ve aradan geçen 3 bin 500 yıl boyunca hiç açılmamış gizli bir mezar keşfetti. Üst düzey devlet görevlisi Teti Nefer'e ait olduğu belirlenen mezar, kraliçenin tapınağının hemen yakınında yer almasıyla dikkat çekiyor. Uzmanlar, içeride bulunan eserlerin dönemin cenaze ritüelleri ve günlük yaşamı hakkında çok önemli ipuçları barındırdığını ifade ediyor. Yapılan bu nadide keşif, dünya arkeoloji camiasında büyük bir heyecan yarattı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "‘Glamour, grandeur, glory. We wanted it all’: Karan Johar on Bollywood blockbuster Kabhi Khushi Kabhie Gham at 25",
-            "summary": "Celebrating its 25th anniversary, the monumental Bollywood film *Kabhi Khushi Kabhie Gham* continues to resonate with audiences globally as a defining cultural milestone. Director Karan Johar reflected on the creative ambition, lavish sets, and emotional familial conflicts that made the movie an international phenomenon upon its 2001 release. He noted that while cinematic styles have evolved significantly over the decades, the timeless themes of parental expectations and generational rebellion remain painfully relevant today. Special retrospective screenings are currently planned across several major cities to honor its enduring legacy.",
-            "tr_note": "Hint sinemasının dev yapımı Kabhi Khushi Kabhie Gham'in 25. yılı vesilesiyle yönetmen Karan Johar'ın kültürel etkisi hakkındaki görüşleri aktarılıyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "From Brain Scans to Art in the MoMA Garden",
-            "summary": "Renowned artist Pierre Huyghe has unveiled a mesmerizing new exhibition at the Museum of Modern Art that explores the intricate boundaries between human consciousness and artificial intelligence. By incorporating advanced brain scan data and dynamic environmental elements, the installation continually shifts and reacts to museum visitors in real time. Critics have praised the project for pushing traditional artistic limits and provoking deep philosophical questions about perception and technology. The exhibition promises to be one of the most talked-about cultural events of the season.",
-            "tr_note": "Sanatçı Pierre Huyghe'nin insan bilinçi ile yapay zekayı harmanlayan MoMA'daki yeni sergisi ele alınıyor."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Nissan unveils new Skyline developed in 26 months as it accelerates turnaround",
-            "summary": "Japanese automaker Nissan has officially introduced its newly redesigned Skyline model, engineered in a remarkably short span of just 26 months to revitalize its product lineup. The modern vehicle features a high-output V6 engine paired with flexible transmission options, catering to both traditional driving enthusiasts and modern performance seekers. Company executives emphasized that this rapid development cycle demonstrates Nissan's renewed agility and commitment to overcoming recent market challenges. Industry analysts view the launch as a crucial step in the brand's ongoing corporate turnaround strategy.",
-            "tr_note": "Nissan'ın dönüşüm stratejisi kapsamında rekor sürede geliştirdiği yeni Skyline modelini tanıtması işleniyor."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "spiral out of control",
-          "type": "Phrasal Verb / Idiom",
-          "meaning_en": "To develop very quickly and in a way that is not possible to control",
-          "meaning_tr": "Kontrolden çıkmak",
-          "in_context": "Experts warned that autonomous AI systems could spiral out of control within a shockingly short timeframe."
-        },
-        {
-          "phrase": "frozen out",
-          "type": "Phrasal Verb",
-          "meaning_en": "Excluded from a group, activity, or opportunity by unfriendly methods",
-          "meaning_tr": "Dışlanmak, mahrum bırakılmak",
-          "in_context": "Young workers are increasingly frozen out of entry-level jobs while corporate entities accumulate massive wealth."
-        },
-        {
-          "phrase": "stalled over",
-          "type": "Phrasal Verb / Collocation",
-          "meaning_en": "Delayed or stopped making progress because of a disagreement",
-          "meaning_tr": "Anlaşmazlık nedeniyle durma noktasına gelmek",
-          "in_context": "Broader peace negotiations remain stalled over fundamental disagreements between the conflicting parties."
-        },
-        {
-          "phrase": "outpace regulatory frameworks",
-          "type": "Collocation",
-          "meaning_en": "To grow or develop faster than the laws and rules designed to govern them",
-          "meaning_tr": "Düzenleyici çerçevelerin gerisinde bırakmak / yasal düzenlemelerden daha hızlı ilerlemek",
-          "in_context": "Authors argue that new technologies often outpace regulatory frameworks before governments can respond."
-        },
-        {
-          "phrase": "bear the brunt of",
-          "type": "Idiom",
-          "meaning_en": "To suffer the worst part of an unpleasant or damaging force",
-          "meaning_tr": "En büyük yükü veya zararı göğüslemek",
-          "in_context": "Citizens often bear the brunt of sudden economic shifts and unexpected inflation spikes."
-        },
-        {
-          "phrase": "at breakneck speed",
-          "type": "Collocation",
-          "meaning_en": "Extremely fast, often dangerously so",
-          "meaning_tr": "Deli bile / son derece hızlı bir şekilde",
-          "in_context": "As artificial intelligence advances at breakneck speed, policy experts are looking for ways to manage risks."
-        },
-        {
-          "phrase": "turn a blind eye",
-          "type": "Idiom",
-          "meaning_en": "To pretend you do not notice something, usually something bad",
-          "meaning_tr": "Görmezden gelmek, göz yumak",
-          "in_context": "Authorities cannot simply turn a blind eye to systemic failures in critical sectors."
         }
       ]
     }
