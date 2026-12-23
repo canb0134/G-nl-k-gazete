@@ -1,5 +1,227 @@
 [
   {
+    "date": "2026-12-23",
+    "content": {
+      "headline": "Günün Manşeti / Hollywood Efsanesi Clint Eastwood 96 Yaşında Hayatını Kaybetti",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Cumhurbaşkanı Erdoğan'dan önemli açıklamalar",
+            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Cumhurbaşkanlığı Külliyesi'nde düzenlenen 17. Büyükelçiler Konferansı'nda önemli değerlendirmelerde bulundu. Türkiye'nin dış politikadaki önceliklerini ve küresel gelişmeler karşısındaki duruşunu anlatan Erdoğan, diplomatik misyonlara kritik talimatlar verdi. Konuşmada, bölgesel barışın ve istikrarın korunması için atılacak adımlar kapsamlı bir şekilde ele alındı. Bu tür konferanslar, Türkiye'nin dış ilişkilerini yönlendirmede stratejik bir rol oynamaktadır.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "The electoral weakness Buttigieg is working to shore up",
+            "summary": "Former Transportation Secretary Pete Buttigieg is actively working to strengthen his political appeal among Black voters as speculation grows about a potential future presidential run. During recent strategic trips, he focused heavily on engaging diverse communities and listening to their core concerns. Analysts note that solidifying support among minority demographics is essential for any Democrat eyeing national leadership. This grassroots effort highlights his long-term preparation for the upcoming electoral cycles.",
+            "tr_note": "Eski Ulaştırma Bakanı Pete Buttigieg, olası bir başkanlık yarışına hazırlanırken siyasi tabanını güçlendirmek için Siyahi seçmenlerle ilişkilerini artırmaya çalışıyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+            "summary": "Heavy Russian missile and drone attacks have tragically killed at least ten people across Ukraine just before a planned holiday ceasefire. The strikes heavily targeted civilian infrastructure, including residential areas in Zaporizhzhia and energy grids in Kyiv, cutting power to thousands of homes. International leaders strongly condemned the renewed violence, emphasizing the ongoing humanitarian crisis. Despite diplomatic efforts, peace remains fragile as military operations continue unabated.",
+            "tr_note": "Noel ateşkesi öncesinde Ukrayna'ya düzenlenen Rus saldırılarında en az 10 kişi hayatını kaybetti, sivil altyapı büyük zarar gördü."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Russian Court Jails Ex-Radio Free Europe Journalist for 13 Years in Ukraine-Related Treason Case",
+            "summary": "A Russian court has handed down a severe 13-year prison sentence to a former journalist associated with Radio Free Europe on charges related to treason and Ukraine. Legal representatives and human rights organizations have criticized the verdict as politically motivated and disproportionate. The case underscores the tightening restrictions on independent media and dissenting voices within the country. Authorities, however, maintain that the judicial process strictly followed national security laws.",
+            "tr_note": "Rus mahkemesi, eski bir gazeteciyi Ukrayna bağlantılı vatan hainliği suçlamasıyla 13 yıl hapis cezasına çarptırdı."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+            "summary": "Beijing has levied substantial financial penalties against two Japanese corporate affiliates for unauthorized exports of strictly controlled critical minerals. This regulatory crackdown is part of China's broader effort to tighten oversight over valuable natural resources amid escalating global trade tensions. Industry experts view these strategic minerals as crucial leverage in international economic negotiations. The penalized companies were found to have circumvented established export control protocols.",
+            "tr_note": "Pekin yönetimi, kritik madenlerin izinsiz ihracatı nedeniyle iki Japon şirketine ağır para cezaları kesti."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "We’re Shaming Celebrities for the Wrong Things",
+            "summary": "The author argues that public outrage often focuses superficially on celebrity mishaps while ignoring systemic corporate greed. Instead of criticizing individual stars for trivial matters, society should examine the powerful executives and institutions operating behind the scenes. This misdirected anger allows massive corporations to escape public accountability for unethical practices. Ultimately, a shift in cultural critique is necessary to address the true sources of economic and social inequality.",
+            "tr_note": "Yazar, halkın öfkesinin ünlülere yönelirken perde arkasındaki şirket yöneticilerini ve sistemsel sorunları göz ardı ettiğini savunuyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising",
+            "summary": "Justice Malala critically examines the devastating real-world consequences of Elon Musk's sweeping budget cuts to international aid programs. The article argues that dismantling organizations like USAID was a reckless and cynical decision directly linked to unnecessary loss of life globally. The author stresses that powerful billionaires must be held morally and politically accountable for their destructive policies. Ignoring these humanitarian crises is portrayed as a profound failure of modern global leadership.",
+            "tr_note": "Makale, Elon Musk'ın dış yardım bütçelerinde yaptığı kesintilerin küresel ölçekte insani krizlere ve ölümlere yol açtığını eleştiriyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Have you heard the one about the terrible Christmas cracker gag – and how it’s just what we all need?",
+            "summary": "Robin Ince celebrates the quirky British tradition of Christmas crackers and their notoriously terrible jokes. Despite the inevitable disappointment of cheap plastic toys and paper hats that tear too easily, the author argues that these moments foster genuine human connection. Bad jokes serve as a universal icebreaker that brings joy and warmth during the festive season. Therefore, people should treasure these simple holiday rituals rather than cynically dismissing them.",
+            "tr_note": "Yazar, yılbaşı patlangaçlarındaki kötü esprilerin ve ucuz oyuncakların insanları neşeyle bir araya getiren samimi bir gelenek olduğunu savunuyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "26 yıllık İngiliz ortaklığı sona eriyor: Koç Holding Koçtaş'ın tamamını alıyor",
+            "summary": "Koç Holding, ev geliştirme perakendeciliğinde Türkiye'nin öncülerinden olan Koçtaş'taki İngiliz ortağı Kingfisher plc ile yollarını ayırma kararı aldı. Yapılan anlaşmaya göre Koç Holding, Kingfisher'ın elindeki yüzde 50 hissenin tamamını devralarak şirketin tek sahibi olacak. 26 yıldır süren bu başarılı ortaklığın ardından Koçtaş'ın yeni dönemde nasıl bir büyüme stratejisi izleyeceği iş dünyasında merakla bekleniyor. Bu hamle, yerli sermayenin perakende sektöründeki gücünü artırması açısından önemli bir kilometre taşı olarak değerlendiriliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Global stocks rise ahead of US inflation data as AI doubts linger, but oil prices slip",
+            "summary": "Global stock markets experienced an upward trend as investors eagerly awaited critical upcoming inflation data from the United States. Meanwhile, volatility continues to affect artificial intelligence-related stocks due to ongoing debates over massive industry investments and valuations. Conversely, crude oil prices slipped slightly as traders weighed future demand against global economic forecasts. Financial analysts suggest cautious optimism across major markets while monitoring these shifting indicators.",
+            "tr_note": "Küresel hisse senetleri ABD enflasyon verileri öncesinde yükselirken, petrol fiyatları geriledi ve yapay zeka yatırımları konusundaki endişeler sürdü."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Why new US chip controls will be all but impossible to enforce",
+            "summary": "Industry experts have raised serious concerns regarding the effectiveness of newly proposed United States semiconductor export restrictions. Analysts point out that existing loopholes and complex international customs challenges will severely undermine efforts to limit advanced chip sales to China. Despite aggressive regulatory frameworks, enforcement remains a monumental logistical hurdle for authorities. Technology companies continue to find alternative pathways to navigate these tightening geopolitical trade barriers.",
+            "tr_note": "Uzmanlar, yeni ABD çip ihracat kısıtlamalarının mevcut yasal boşluklar ve gümrük zorlukları nedeniyle uygulanmasının neredeyse imkansız olduğunu belirtiyor."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Japan eyes record $1.22 trillion budget, limits borrowing on strong tax revenue",
+            "summary": "The Japanese government is preparing a historic budget proposal totaling approximately $1.22 trillion to stimulate domestic economic growth. Thanks to surprisingly robust tax revenues, authorities plan to limit new government borrowing compared to previous fiscal years. Prime Minister Takaichi's administration emphasizes fiscal responsibility while funding essential social security and technological initiatives. This balanced financial approach aims to reassure international markets regarding Japan's long-term fiscal health.",
+            "tr_note": "Japonya, güçlü vergi gelirleri sayesinde borçlanmayı sınırlandırarak rekor düzeyde 1.22 trilyon dolarlık bir bütçe hedefliyor."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Fenerbahçe'de Kerem Aktürkoğlu ve Dorgeles Nene’nin performansı Portekiz basınında: 'Gollerine geri döndü!'",
+            "summary": "Fenerbahçe'nin Ziraat Türkiye Kupası'nda Erzincanspor'u 6-1 mağlup ettiği karşılaşmada sergilenen futbol geniş yankı uyandırdı. Maçta hat-trick yaparak yıldızlaşan Dorgeles Nene ile 1 gol ve 1 asistle oynayan Kerem Aktürkoğlu, uluslararası spor medyasının da dikkatini çekti. Özellikle Portekiz basınında, eski takımındaki günlerine gönderme yapılarak oyuncuların form grafiğindeki yükselişe dikkat çekildi. Bu galibiyet, sarı-lacivertli takımın gelecek haftalardaki maçları öncesinde moral depolamasını sağladı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "English players top Test rankings for first time in 67 years",
+            "summary": "For the first time in 67 years, English cricketers have claimed the number-one spots in both the Test batting and bowling rankings simultaneously. Joe Root leads the batting charts with his consistent brilliance, while Ollie Robinson dominates the bowling standings. This historic milestone marks a golden era for English red-ball cricket and rewards years of tactical evolution. Fans and pundits are celebrating this rare achievement as a testament to the team's resilience.",
+            "tr_note": "İngiliz oyuncular, 67 yıl sonra ilk kez Test kriket sıralamasında hem vuruş hem de bowling kategorilerinde zirveye yerleşti."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Alison dos Santos: ‘I’m glad I have the scar – it shows I’ve been fighting since I was a baby’",
+            "summary": "World-record holder 400m hurdler Alison dos Santos opened up about his inspiring life story and the distinctive facial scar he carries from childhood. The injury, sustained from a kitchen accident when he was just ten months old, serves as a lifelong reminder of his fighting spirit. Dos Santos discussed growing up in Brazil, overcoming early hardships, and his fierce athletic rivalry with international competitors. His positive outlook on adversity has made him a beloved figure both on and off the track.",
+            "tr_note": "Engelli koşu dünya rekortmeni Alison dos Santos, çocukluğunda geçirdiği kazadan kalan yara izinin kendisine bebekliğinden beri savaşçı bir ruh verdiğini söyledi."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "500 yıllık İznik çinileri ait olduğu topraklara dönüyor",
+            "summary": "Kültür ve Turizm Bakanlığı'nın yürüttüğü başarılı kültür varlığı kaçakçılığıyla mücadele operasyonları meyvesini vermeye devam ediyor. Yıllar önce yasa dışı yollarla yurt dışına kaçırılan 500 yıllık eşsiz İznik çinileri, Amerika Birleşik Devletleri'nden alınarak Türkiye'ye geri getirildi. Bu tarihi eserlerin kendi topraklarına dönmesi sanat çevrelerinde büyük bir sevinçle karşılandı. Uzmanlar, tarihi ve kültürel mirasın korunması adına yürütülen bu tür uluslararası iade çalışmalarının hayati önem taşıdığını vurguluyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+            "summary": "Legendary Hollywood actor, director, and cultural icon Clint Eastwood has passed away peacefully at the age of 96 at his ranch in California. Spanning an incredible eight-decade career, Eastwood defined cinematic machismo in classic Westerns before earning critical acclaim and Academy Awards as a visionary director. Tributes immediately poured in from global movie stars, directors, and politicians praising his monumental contributions to the film industry. His timeless masterpieces will continue to inspire generations of filmmakers.",
+            "tr_note": "Sinema dünyasının efsanevi ismi Clint Eastwood, 96 yaşında Kaliforniya'daki çiftliğinde hayatını kaybetti."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Who Decides What A.I. Music Is?",
+            "summary": "The rapid proliferation of artificial intelligence-generated music has sparked intense ethical and legal debates across the entertainment industry. Record labels, independent artists, and digital streaming platforms currently lack a standardized consensus on how to properly categorize and label AI tracks. This ambiguity threatens traditional copyright laws and raises questions about artistic authenticity and compensation. Stakeholders are urgently racing to establish regulatory frameworks before the technology outpaces legislation.",
+            "tr_note": "Yapay zeka müziklerinin hızla yayılması, plak şirketleri ve sanatçılar arasında bu eserlerin nasıl etiketleneceği konusunda büyük tartışmalara yol açıyor."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "The new Pride And Prejudice has a Darcy problem",
+            "summary": "Netflix's modern television adaptation of Jane Austen's classic novel 'Pride and Prejudice' has drawn mixed reviews from critics, particularly regarding the portrayal of Mr. Darcy. While traditionally written as a complex character balancing reserve with deep warmth, Jack Lowden's interpretation has been criticized as somewhat flat and emotionally distant. Fans of the literary masterpiece have engaged in passionate online debates concerning this creative choice. Adaptation directors often face significant challenges when reimagining beloved historical figures.",
+            "tr_note": "Netflix'in yeni 'Aşk ve Gurur' uyarlaması, Mr. Darcy karakterinin duygusuz ve mesafeli betimlenmesi nedeniyle eleştirmenlerden olumsuz eleştiriler aldı."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "to shore up",
+          "type": "Phrasal Verb",
+          "meaning_en": "To support or strengthen something that is weak or at risk of failing",
+          "meaning_tr": "Desteklemek, sağlamlaştırmak",
+          "in_context": "The politician is working hard to shore up his support among young voters."
+        },
+        {
+          "phrase": "to hand down",
+          "type": "Phrasal Verb",
+          "meaning_en": "To officially announce a decision, especially a legal sentence or judgment",
+          "meaning_tr": "Karar vermek, hüküm giydirmek",
+          "in_context": "The court decided to hand down a lengthy prison sentence to the criminal."
+        },
+        {
+          "phrase": "fiscal responsibility",
+          "type": "Collocation",
+          "meaning_en": "Careful management of government revenue, spending, and debt",
+          "meaning_tr": "Mali sorumluluk, bütçe disiplini",
+          "in_context": "The new government promised fiscal responsibility to reduce the national deficit."
+        },
+        {
+          "phrase": "to bear fruit",
+          "type": "Idiom",
+          "meaning_en": "To produce successful and positive results after a period of effort",
+          "meaning_tr": "Meyvesini vermek, olumlu sonuç doğurmak",
+          "in_context": "All the long hours of studying finally began to bear fruit during the final exams."
+        },
+        {
+          "phrase": "form guide",
+          "type": "Collocation",
+          "meaning_en": "A record or measurement of how well a sports team or athlete has been performing recently",
+          "meaning_tr": "Form grafiği, performans durumu",
+          "in_context": "Looking at their recent form guide, the team is expected to win the championship."
+        },
+        {
+          "phrase": "to pave the way",
+          "type": "Idiom",
+          "meaning_en": "To create the circumstances or conditions for something to happen or develop more easily",
+          "meaning_tr": "Zemin hazırlamak, önünü açmak",
+          "in_context": "The new trade agreement will pave the way for stronger economic cooperation."
+        },
+        {
+          "phrase": "to pour in",
+          "type": "Phrasal Verb",
+          "meaning_en": "To arrive or be sent in large numbers or quantities continuously",
+          "meaning_tr": "Akın etmek, ardı arkası kesilmemek",
+          "in_context": "Condolences started to pour in from all over the world after the actor's death."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-22",
     "content": {
       "headline": "Günün Manşeti / Today's Front Page Headline",
@@ -1113,38 +1335,6 @@
           "meaning_en": "To make something old-fashioned or no longer useful",
           "meaning_tr": "Modasını geçirmek / işlevsiz hale getirmek",
           "in_context": "A new breed of sex bots may render human performers like her obsolete."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-16",
-    "content": {
-      "headline": "Günlük Gazete — Sunucu Yoğunluğu (Yedek Baskı)",
-      "read_time": "2 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Sistem",
-            "source": "Günlük Gazete",
-            "lang": "tr",
-            "title": "Model tarafında anlık yoğunluk yaşandı",
-            "summary": "Yapay zeka servisi bu çalıştırmada geçici yoğunluk nedeniyle yanıt veremedi. Birkaç dakika sonra GitHub Actions üzerinden tekrar çalıştırdığında seçtiğin 11 gazetenin güncel baskısı hazırlanacaktır.",
-            "tr_note": ""
-          }
-        ],
-        "opinion": [],
-        "economy": [],
-        "sports": [],
-        "culture": []
-      },
-      "expressions": [
-        {
-          "phrase": "shed light on",
-          "type": "Collocation",
-          "meaning_en": "to clarify or explain something",
-          "meaning_tr": "aydınlatmak, ışık tutmak",
-          "in_context": "Analysts shed light on the recent market shift."
         }
       ]
     }
