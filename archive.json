@@ -1,5 +1,211 @@
 [
   {
+    "date": "2026-12-26",
+    "content": {
+      "headline": "Günün Manşeti / Ukraine Conflict Resumes and Turkey Prepares for New Regulations",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Uludağ’da telesiyej arızası: Mahsur kalanlar var! Kurtarma çalışması başlatıldı",
+            "summary": "Uludağ'da meydana gelen teknik bir arıza nedeniyle telesiyejde mahsur kalan 76 tatilciyi kurtarmak için geniş çaplı bir operasyon başlatıldı. İçişleri Bakanlığı koordinasyonunda yürütülen çalışmalar sonucunda şu ana kadar çok sayıda vatandaş güvenli bir şekilde tahliye edildi. Ekipler, mahsur kalan diğer vatandaşların kurtarılması için havadan ve karadan çalışmalarını aralıksız sürdürüyor. Yaşanan olay, kış turizm merkezlerindeki güvenlik ve denetim önlemlerinin önemini bir kez daha gözler önüne serdi.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "5 gün sonra başlıyor: 81 ilde yemek ve market siparişleri tehlikede",
+            "summary": "Türkiye genelinde yemek ve market teslimatları yapan yüz binlerce motokuryeyi ilgilendiren kritik bir dönemece girildi. Yeni düzenlemeler ve artan maliyetler nedeniyle kurye sektörü büyük bir ekonomik baskı altında kalmaya hazırlanıyor. Sektör temsilcileri, 81 ilde verilecek hizmetlerin aksayabileceği konusunda yetkilileri ve tüketicileri uyarıyor. Önümüzdeki günlerde alınacak önlemler, hem çalışanların haklarını hem de lojistik sektörü dengelerini yakından etkileyecek.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+            "summary": "Following the conclusion of a temporary ceasefire agreement, Russian military forces have resumed widespread missile strikes across multiple Ukrainian cities. Officials in Kyiv reported casualties and significant infrastructure damage, emphasizing the fragile nature of regional security. Attacks were similarly documented in key strategic locations including Zaporizhzhia and Odessa. International observers warn that the breakdown of talks will likely lead to an escalation in winter hostilities.",
+            "tr_note": "Ateşkesin sona ermesinin ardından Rusya'nın Ukrayna genelinde yeniden hava saldırılarına başlaması küresel endişeleri artırdı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+            "summary": "Russian authorities have officially announced plans to draft nearly 286,000 new military recruits throughout the upcoming year. This figure represents a notable numerical increase compared to the previous year's conscription targets. Government officials continue to maintain that the expanding military draft is part of routine defense administration rather than linked to ongoing conflicts. Meanwhile, regional analysts closely monitor the domestic and geopolitical implications of these large-scale recruitment drives.",
+            "tr_note": "Rusya Devlet Başkanı Putin'in 2027 yılı için 286 binden fazla yeni askeri alım emri vermesi dikkat çekti."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "Hong Kong’s Muslims call for more mosques as small but significant population grows",
+            "summary": "The expanding Muslim community in Hong Kong is increasingly advocating for the establishment of new places of worship and religious schools. Current facilities, often tucked away in discreet industrial buildings, struggle to accommodate the growing number of faithful residents. Community leaders emphasize that better infrastructure is essential to support cultural integration and religious freedom. Local authorities are facing mounting calls to address these spatial shortages in densely populated urban districts.",
+            "tr_note": "Hong Kong'daki Müslüman nüfusun artmasıyla birlikte yeni camiler ve ibadet alanları için çağrılar yükseliyor."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage",
+            "summary": "Recent demographic and statistical data suggest that the traditional seven-year itch in long-term relationships has been superseded by a twenty-year glitch. Relationship experts analyze how evolving societal pressures, changing family dynamics, and mid-life transitions impact marital longevity. The author offers practical advice on navigating these prolonged phases of psychological distance and rediscovering connection. Ultimately, the essay highlights that resilience and open communication remain vital for sustaining decades-long partnerships.",
+            "tr_note": "Yazar, evliliklerdeki kriz döneminin artık 7 yıldan 20 yıla kaydığını istatistiksel verilerle inceliyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Socialism Is Bad. Young Americans Need to Be Told Why.",
+            "summary": "This opinion piece explores the significant generational shift in how younger Americans perceive capitalist economic systems versus socialist models. The author argues that educational institutions and cultural leaders have failed to adequately articulate the historical pitfalls of centralized economies. Without a clear understanding of past economic failures, younger demographics increasingly view alternative ideologies with uncritical optimism. The commentary calls for renewed public discourse on the fundamental merits of free-market principles.",
+            "tr_note": "Yazar, genç Amerikalıların kapitalizme bakış açısındaki değişimi ele alarak ekonomik sistemlerin daha iyi anlatılması gerektiğini savunuyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI",
+            "summary": "Leading newspaper cartoonists reflect upon a tumultuous year dominated by political turbulence, shifting prime ministers, and emerging technological threats. Through satirical imagery and sharp artistic commentary, they capture the public mood regarding artificial intelligence and controversial political figures. The essay underscores the essential role of political satire in holding power to account during uncertain times. Readers are treated to a visual retrospective of the most memorable artistic takes on global events.",
+            "tr_note": "Gazete çizerleri, yapay zeka ve siyasi çalkantılarla dolu geçen bir yılı mizahi bir perspektifle değerlendiriyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Cumhuriyet tarihinin en kapsamlı tarım sayımı tamamlandı: Sonuçlar ne zaman açıklanacak?",
+            "summary": "Türkiye İstatistik Kurumu (TÜİK) ve Tarım ve Orman Bakanlığı iş birliğiyle yürütülen Cumhuriyet tarihinin en büyük tarım sayımı başarıyla tamamlandı. Ülke genelindeki tarımsal potansiyeli, üretici profillerini ve arazi kullanım yapılarını güncelleyen bu çalışmanın sonuçları büyük bir merakla bekleniyor. Elde edilen verilerin, gelecekteki tarım politikalarının şekillenmesinde stratejik bir rol oynaması öngörülüyor. Bakanlık yetkilileri, kapsamlı raporun yak kamuoyu ile paylaşılacağını duyurdu.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "China warns of global economic chaos over US chip law",
+            "summary": "Chinese officials have issued stern economic warnings regarding proposed United States semiconductor legislation, predicting severe disruptions to global supply chains. Trade representatives argue that protectionist chip laws will stifle technological cooperation and trigger large-scale market retaliation. International financial markets are closely monitoring the diplomatic friction between the two superpowers. Analysts fear that escalating trade tensions could jeopardize post-pandemic economic recovery worldwide.",
+            "tr_note": "Çin, ABD'nin yarı iletken yasasının küresel ekonomik kaosa yol açabileceği konusunda küresel piyasaları uyardı."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Which is better for retirement: Rental income or high CPF LIFE payouts",
+            "summary": "Financial planners in Singapore are actively debating the long-term viability of relying on property rental income versus government-backed annuity schemes for retirement. While rental properties offer potential capital appreciation, they also expose landlords to market downturns and vacancy risks. Conversely, structured national savings plans provide predictable monthly payouts with minimal management hassle. Experts advise citizens to diversify their retirement portfolios based on personal risk tolerance.",
+            "tr_note": "Emeklilik için gayrimenkul kira geliri ile devlet destekli tasarruf planları arasındaki finansal avantajlar masaya yatırıldı."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası oldu",
+            "summary": "Süper Lig'de devre arasına 22 puanla 10. sırada giren Göztepe'de teknik direktör Stanimir Stoilov gösterdiği performansla dikkat çekiyor. Kulübün başında istikrarlı bir grafik çizen deneyimli teknik adam, ligin en istikrarlı ikinci teknik direktörü unvanını elde etti. Taraftarların sevgilisi haline gelen Stoilov, takımın ikinci yarıdaki hedefleri için hazırlıklarını sürdürüyor. Yönetim ise kadro derinliğini artırmak için transfer çalışmalarına hız kazandırdı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Fenerbahçe'den Galatasaray'a gidiyor: Milli oyuncu yeşil ışık yaktı",
+            "summary": "Süper Lig'de ara transfer dönemi yaklaşırken kulüpler kadrolarını güçlendirmek için stratejik hamleler yapmaya başladı. Özellikle savunma hattına takviye yapmayı hedefleyen sarı-kırmızılı yönetim, ezeli rakip Fenerbahçe'den Mert Müldür ile ilgileniyor. Milli futbolcunun olası transfer için olumlu sinyaller verdiği iddia edilirken, kulüpler arasındaki görüşmelerin önümüzdeki günlerde hız kazanması bekleniyor. Bu hamle, transfer piyasasında geniş yankı uyandırdı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Why Donnarumma is struggling - and what Man City should do",
+            "summary": "Football pundits are analyzing the recent string of defensive errors made by Manchester City's star goalkeeper Gianluigi Donnarumma. Tactical experts have dissected his positioning and decision-making during high-pressure matches this season. Coaching staff face difficult choices regarding whether to rest the player or implement specific training drills to restore his confidence. The ongoing debate highlights the immense mental pressures placed on elite athletes in top European leagues.",
+            "tr_note": "Manchester City'nin kalecisi Donnarumma'nın yaşadığı form düşüklüğü ve yaptığı hatalar futbol dünyasında tartışılıyor."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "500 yıllık İznik çinileri ait olduğu topraklara dönüyor",
+            "summary": "Kültür ve Turizm Bakanlığının yürüttüğü uluslararası kaçakçılıkla mücadele operasyonları meyvelerini vermeye devam ediyor. Yıllar önce yurt dışına kaçırılan tarihi değere sahip 500 yıllık İznik çinileri, ABD'deki müzelerden ve koleksiyonlardan alınarak Türkiye'ye geri getiriliyor. Uzmanlar, bu nadide eserlerin kendi topraklarında sergilenecek olmasının kültürel mirasa sahip çıkmak adına büyük bir zafer olduğunu belirtiyor. Eserlerin sergilenmesi için müze yetkilileri özel güvenlik ve koruma önlemleri aldı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
+            "summary": "Television presenter AJ Odudu has opened up about her emotionally challenging experience participating in a popular reality survival show. During her time in the jungle camp, she faced intense social friction and public scrutiny that sparked national conversations about institutional prejudice. Despite the psychological toll of the competition, she reflects on the resilience required to navigate high-profile media environments. Her candid interviews have resonated widely with viewers across the UK.",
+            "tr_note": "Ünlü sunucu AJ Odudu, katıldığı bir hayatta kalma yarışmasında yaşadığı psikolojik baskı ve zorlukları anlattı."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead",
+            "summary": "Streaming giant HBO is moving forward with an ambitious television adaptation of the beloved Harry Potter book series. While studio executives are banking heavily on millennial nostalgia to drive subscriber growth, some longtime fans express franchise fatigue. Critics debate whether reimagining the magical universe so soon is commercially viable or creatively necessary. Production teams face high expectations to honor the original source material while offering a fresh cinematic vision.",
+            "tr_note": "HBO'nun yeni Harry Potter dizi projesi, izleyiciler arasında nostalji heyecanı yaratırken bazı hayranlarda yorgunluğa yol açtı."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "resumes strikes",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to start fighting or attacking again after a pause",
+          "meaning_tr": "saldırıları yeniden başlatmak",
+          "in_context": "Following the ceasefire, Russia resumes strikes across Ukraine."
+        },
+        {
+          "phrase": "crack down on",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to enforce rules more strictly or deal severely with something",
+          "meaning_tr": "sıkı denetim getirmek, üzerine gitmek",
+          "in_context": "Authorities decided to crack down on illegal immigration."
+        },
+        {
+          "phrase": "face financial pressure",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to experience economic difficulties or monetary strain",
+          "meaning_tr": "maddi baskıyla karşı karşıya kalmak",
+          "in_context": "Couriers face financial pressure due to rising operational costs."
+        },
+        {
+          "phrase": "spark a debate",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to cause a discussion or argument to begin",
+          "meaning_tr": "tartışma başlatmak, kıvılcım ateşlemek",
+          "in_context": "The new policy sparked a debate among economic experts."
+        },
+        {
+          "phrase": "keep a close eye on",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to watch someone or something carefully",
+          "meaning_tr": "yakından takip etmek, göz hapsinde tutmak",
+          "in_context": "Investors keep a close eye on changing interest rates."
+        },
+        {
+          "phrase": "bear the brunt",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to suffer the worst part of an unpleasant situation",
+          "meaning_tr": "en büyük zararı veya yükü göğüslemek",
+          "in_context": "Local residents bear the brunt of severe winter storms."
+        },
+        {
+          "phrase": "pave the way",
+          "type": "Phrasal Verb / Collocation / Idiom",
+          "meaning_en": "to create the circumstances for something to happen",
+          "meaning_tr": "zemin hazırlamak, yol açmak",
+          "in_context": "New technological investments pave the way for future growth."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-25",
     "content": {
       "headline": "Günün Manşeti / Holiday Travel Chaos and Global Political Tensions",
@@ -1295,204 +1501,6 @@
           "meaning_en": "Being formally examined, evaluated, or reassessed by authorities",
           "meaning_tr": "İnceleme altında, gözden geçirilme aşamasında",
           "in_context": "The city's public transport budget is currently under review by the council."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-19",
-    "content": {
-      "headline": "Günün Manşeti / Global Developments and Local Updates",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Bahçeli açıkladı: MHP Kongresi 7 Şubat'ta yapılacak",
-            "summary": "MHP Genel Başkanı Devlet Bahçeli, partisinin 15'inci Olağan Kurultay sürecine ilişkin yazılı bir açıklama yaptı. Açıklamada, kurultayın 7 Şubat'ta gerçekleştirileceği duyuruldu. Bahçeli, partisinin Türkiye'nin huzur ve refahına katkı sunmaya devam edeceğini vurguladı. 'Terörsüz Türkiye ve Terörsüz Bölge' hedeflerinin altı çizildi.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "Politico",
-            "lang": "en",
-            "title": "Greg Casar is prepared to push his party to the left",
-            "summary": "Progressive lawmakers in the United States are preparing new legislative strategies to challenge moderate consensus within the democratic establishment. Representative Greg Casar has emerged as a vocal advocate for expanding social programs and reforming labor laws. Supporters argue that a bold, left-leaning platform is essential for energizing the working-class electorate ahead of upcoming midterms. Meanwhile, party leadership remains cautious about alienating suburban voters who prefer a more moderate legislative approach.",
-            "tr_note": "ABD'li ilerlemeci siyasetçi Greg Casar'ın partisinin politikalarını daha sol bir çizgiye taşımaya hazırlandığı ve yeni yasama stratejileri geliştirdiği belirtiliyor."
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "Three ships hit by drones off Romania’s Black Sea coast",
-            "summary": "Maritime security in the Black Sea region faced a new escalation after three commercial vessels were struck by unidentified drones off the coast of Romania. Romanian President Nicuşor Dan convened an emergency security briefing early Saturday morning to evaluate the threat. Defense analysts are investigating the origin of the drone attacks, which threaten critical shipping lanes. Regional authorities have heightened naval patrols to prevent further disruptions to international trade.",
-            "tr_note": "Romanya'nın Karadeniz açıklarında üç ticari geminin insansız hava araçlarıyla vurulmasının ardından Romanya Cumhurbaşkanı acil güvenlik toplantısı düzenledi."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Russia to Tighten Rules for Online SIM Purchases – Kommersant",
-            "summary": "Russian authorities are preparing stricter regulations for online purchases of mobile SIM cards to enhance national security and combat digital fraud. According to reports from Kommersant, telecommunications companies will face new verification mandates when registering customers digitally. Industry analysts have warned that these tighter rules could slow down online sales growth. Additionally, virtual mobile operators are expected to bear higher customer acquisition costs under the new framework.",
-            "tr_note": "Rusya, dolandırıcılığı önlemek ve güvenliği artırmak amacıyla çevrim içi SIM kart satışlarında kuralları sıkılaştırmaya hazırlanıyor."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Deprem tehlikesi ve bilimsel hazırlıklar",
-            "summary": "Yazar, Türkiye'nin deprem kuşağında yer alması gerçeğiyle yüzleşirken yerel yönetimlerin ve merkezi hükümetin daha proaktif adımlar atması gerekti savunuyor. Bilim insanlarının yıllardır uyardığı fay hatları üzerindeki araştırmaların hayati önem taşıdığı vurgulanıyor. Sadece kriz anında müdahale etmenin yetersiz olduğu, önleyici kentsel dönüşüm projelerinin hızlandırılması gerektiği belirtiliyor. Toplumsal farkındalığın artırılmasının yanı sıra yapı denetim mekanizmalarının da titizlikle işletilmesi gerektiği ifade ediliyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "What Israel’s Election Was Actually About",
-            "summary": "Political analyst Dahlia Scheindlin breaks down the complex dynamics behind recent Israeli elections on a prominent podcast. The discussion highlights how accountability for the events of October 7 dominated the national political discourse. Rather than traditional ideological divides, voters focused heavily on governance failures and leadership trust. This shift led to the formation of an unlikely political coalition that ultimately reshaped the country's legislative balance.",
-            "tr_note": "İsrail'deki son seçimlerde geleneksel ideolojilerden ziyade 7 Ekim olaylarının sorumluluğu ve hesap verebilirlik konularının belirleyici olduğu analiz ediliyor."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous",
-            "summary": "Columnist Gaby Hinsliff examines the volatile relationship between global leaders Donald Trump and Vladimir Putin. Describing them as unpredictable autocrats, the piece argues that their current political postures create a highly dangerous international environment. Leaked diplomatic cables suggest foreign capitals are increasingly anxious about potential miscalculations. The author warns that a single diplomatic misstep could escalate geopolitical tensions into widespread global conflict.",
-            "tr_note": "Yazar Gaby Hinsliff, ABD ve Rusya liderlerinin öngörülemez tavırlarının küresel barış için büyük bir risk oluşturduğunu ve en küçük bir hatanın büyük çatışmalara yol açabileceğini savunuyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Kredi kartı borcunu yapılandırırken dikkat edilmesi gerekenler",
-            "summary": "BDDK'nın getirdiği 48 aya kadar borç yapılandırma imkânı milyonlarca vatandaşa rahat bir nefes aldırdı. Ancak uzmanlar, sözleşme imza aşamasında yapılan bazı teknik hataların borç yükünü iki katına çıkarabileceği konusunda uyarıyor. Tüketicilerin faiz oranlarını ve vade farklarını dikkatlice incelemesi gerekiyor. Bilinçsiz yapılan yapılandırmalar uzun vadede büyük finansal riskler barındırıyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Malaysia’s November exports rise 75.4% on year, largest monthly gain in decades",
-            "summary": "Malaysia announced a massive surge in international trade, with November exports jumping by over seventy-five percent compared to the previous year. This remarkable growth marks the largest monthly increase recorded in decades, driven primarily by strong global demand for electronics and petroleum products. Machinery parts and palm-based goods also contributed significantly to the positive trade balance. Economists view this robust performance as a strong indicator of regional supply chain recovery.",
-            "tr_note": "Malezya'nın kasım ayı ihracatı, elektronik ve petrol ürünleri öncülüğünde yıllık bazda rekor bir artış kaydetti."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-            "summary": "The Competition and Markets Authority has uncovered an illegal cartel operating within the construction sector. Major building firms were found to have systematically rigged bids for critical public infrastructure projects, including schools and hospitals. Regulators stated that taxpayers were severely overcharged due to this anti-competitive behavior. Legal actions and substantial financial penalties are now being pursued against the implicated companies.",
-            "tr_note": "Rekabet kurumu, inşaat sektöründeki bazı büyük firmaların okul ve hastane projelerinde haksız fiyat artışı ve ihale danışıklığı yaptığını ortaya çıkardı."
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Beşiktaş'ın borcu açıklandı: Dudak uçuklatan rakam",
-            "summary": "Beşiktaş Kulübü'nün mali durumu gerçekleştirilen divan kurulu toplantısında paylaşıldı. 31 Ağustos 2026 itibarıyla kulübün toplam borcunun yaklaşık 33 milyar liraya ulaştığı duyuruldu. Başkan Serdal Adalı, transfer ve kadro yapılandırması hakkındaki eleştirilere yanıt verdi. Yönetim, mevcut oyuncu kadrosunu koruyarak sportif başarıyı yakalamayı hedeflediklerini belirtti.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-            "summary": "Veteran German forward Thomas Muller played a pivotal role in leading the Vancouver Whitecaps to their first-ever MLS Cup victory. Vancouver secured a hard-fought 1-0 win against the New England Revolution in the championship match. Muller's experience and tactical intelligence on the pitch proved decisive throughout the postseason. Fans and teammates celebrated the historic milestone for the club.",
-            "tr_note": "Deneyimli Alman futbolcu Thomas Muller, Vancouver Whitecaps takımının tarihindeki ilk MLS Kupası'nı kazanmasında kilit rol oynadı."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "South Africa v England: first men’s cricket Test, day three – live",
-            "summary": "The high-stakes cricket Test match between South Africa and England reached an intense phase on the third day in Johannesburg. Bowlers from both sides exploited the morning pitch conditions effectively to trouble the batters. England's middle order attempted to stabilize the innings after losing early wickets. Live updates captured the tactical battles and psychological pressure experienced by players on the field.",
-            "tr_note": "Güney Afrika ile İngiltere arasında oynanan kriket test maçının üçüncü gününde büyük bir taktiksel çekişme yaşandı."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Denizli'de toprak altından 2 bin yıllık sürpriz çıktı",
-            "summary": "Denizli'deki tarihi Kolossai Antik Kenti'nde sürdürülen arkeolojik kazılarda önemli bir buluntuya ulaşıldı. Uzmanlar, yaklaşık 2 bin yıl öncesine ait antik bir koku şişesi keşfetti. Bu bulgu, dönemin sosyal yaşamı ve ticaret ağları hakkında yeni ipuçları sunuyor. Kazı ekibi, bölgedeki tarihi zenginlikleri gün yüzüne çıkarmaya devam ediyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Tinashe on making the album of the year: ‘Pop is about sticky, fun songs, not this dumbed-down thing’",
-            "summary": "Pop star Tinashe opened up about her creative journey and the ambition behind her critically acclaimed latest album. Rejecting overly simplistic formulas, she aimed to craft a sophisticated blend of electronic and R&B sounds. Her dedication to artistic independence finally earned her widespread mainstream recognition. Critics and fans alike praised the record for revitalizing contemporary pop music.",
-            "tr_note": "Pop şarkıcısı Tinashe, son albümünde elektronik ve R&B tarzlarını harmanlayarak müzik eleştirmenlerinden tam not aldığını ve pop müziğe yeni bir soluk getirdiğini anlatıyor."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "A new generation of actors take on the iconic world of Harry Potter for HBO series",
-            "summary": "HBO's highly anticipated television adaptation of the beloved Harry Potter books is set to premiere globally. A fresh generation of young actors has been cast to portray the iconic characters in the multi-season series. Producers promise a faithful yet visually modernized interpretation of the magical universe. Fans around the world eagerly await the holiday release of the first two episodes.",
-            "tr_note": "HBO'nun Harry Potter serisinin yeni dizi uyarlaması için kamera karşısına geçen genç oyuncu kadrosu izleyicilerle buluşmaya hazırlanıyor."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "crack down on",
-          "type": "Phrasal Verb",
-          "meaning_en": "To take severe measures against something illegal or unwanted",
-          "meaning_tr": "Sıkı önlem almak, üzerine gitmek",
-          "in_context": "The government decided to crack down on online fraud to protect consumers."
-        },
-        {
-          "phrase": "pivotal role",
-          "type": "Collocation",
-          "meaning_en": "Of crucial importance in relation to the development or success of something else",
-          "meaning_tr": "Kilit rol, hayati önem taşıyan görev",
-          "in_context": "Experienced players often play a pivotal role in winning championship matches."
-        },
-        {
-          "phrase": "raise concerns",
-          "type": "Collocation",
-          "meaning_en": "To cause people to worry about something",
-          "meaning_tr": "Endişelere yol açmak",
-          "in_context": "The sudden increase in inflation has raised concerns among financial analysts."
-        },
-        {
-          "phrase": "bear the brunt",
-          "type": "Idiom",
-          "meaning_en": "To suffer the main part of something unpleasant",
-          "meaning_tr": "Olumsuz etkileri en çok hissetmek, yükü sırtlamak",
-          "in_context": "Virtual mobile operators are likely to bear the brunt of the new regulatory costs."
-        },
-        {
-          "phrase": "pave the way",
-          "type": "Idiom",
-          "meaning_en": "To create a situation that makes it possible for something else to happen",
-          "meaning_tr": "Zemin hazırlamak, önünü açmak",
-          "in_context": "Recent technological breakthroughs will pave the way for faster digital expansion."
-        },
-        {
-          "phrase": "fall short",
-          "type": "Phrasal Verb",
-          "meaning_en": "To fail to reach a target or standard",
-          "meaning_tr": "Yetersiz kalmak, beklentinin altında kalmak",
-          "in_context": "Their quarterly profits fell short of market expectations."
-        },
-        {
-          "phrase": "shed light on",
-          "type": "Idiom",
-          "meaning_en": "To help to explain something by providing new information",
-          "meaning_tr": "Işık tutmak, açıklığa kavuşturmak",
-          "in_context": "Recent archaeological excavations shed light on ancient trade networks."
         }
       ]
     }
