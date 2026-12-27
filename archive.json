@@ -1,5 +1,227 @@
 [
   {
+    "date": "2026-12-27",
+    "content": {
+      "headline": "Günün Manşeti / Global Tensions and Regional Developments Dominate Headlines",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Kocasını kızgın yağ ile öldüren kadına haksız tahrik indirimi! Savunmasında bunları anlattı...",
+            "summary": "Üsküdar’da eşinin üzerine kızgın yağ dökerek ölümüne neden olan sanık yargılandığı davada ağırlaştırılmış müebbet hapis cezasına çarptırıldı. Mahkeme heyeti, sanığın savunmasındaki iddiaları ve maruz kaldığı durumları dikkate alarak haksız tahrik indirimi uyguladı. Bu indirim sonucunda sanığın cezası 16 yıl 8 aya düşürüldü, karar kamuoyunda geniş yankı uyandırdı ve hukuki tartışmaları beraberinde getirdi.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Poll: Americans are all over the place on who should run in 2028",
+            "summary": "A recent political survey indicates that voters hold widely divergent views regarding potential candidates for the upcoming presidential election. While prominent figures maintain strong support within their specific bases, deep divisions persist among the electorate. Citizens are increasingly torn between prioritizing candidates who guarantee electoral victory and those who adhere strictly to ideological purity tests. These shifting preferences highlight the ongoing volatility and complex dynamics shaping the future of the nation's political landscape.",
+            "tr_note": "Yeni bir kamuoyu araştırması, ABD'li seçmenlerin 2028 seçimleri için henüz net bir aday üzerinde uzlaşamadığını ve tercihlerde büyük bölünmeler olduğunu gösteriyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "summary": "A high-ranking military commander associated with Hezbollah has been killed in a targeted Israeli air strike in the region. This significant military escalation marks one of the most severe attacks since the new administration took office earlier this month. Regional analysts warn that this development could trigger retaliatory actions and further destabilize an already volatile security environment. International diplomatic channels are actively working to prevent a wider regional conflict from erupting.",
+            "tr_note": "İsrail'in düzenlediği hava saldırısında Hizbullah'ın üst düzey bir askeri komutanının öldürülmesi bölgedeki gerginliği tırmandırdı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Polish Army Says Airspace Breached by Russian Drone",
+            "summary": "The armed forces of Poland announced that their national airspace was unlawfully breached by an unmanned aerial vehicle originating from Russia. Emergency search teams were immediately dispatched to locate the fallen object, which authorities believe crashed into a rural area in the southeastern part of the country. This incident has raised serious security concerns among neighboring NATO member states regarding border integrity. Military officials are currently conducting a thorough investigation to determine the exact trajectory and purpose of the drone.",
+            "tr_note": "Polonya ordusu, Rus yapımı bir insansız hava aracının ülkenin hava sahasını ihlal ettiğini ve güneydoğuya düştüğünü açıkladı."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "AI hacks target Chinese corporate payment links to banks, causing millions in losses",
+            "summary": "Sophisticated cybercriminals utilizing advanced artificial intelligence tools have successfully targeted corporate payment systems across the region. These malicious hacks specifically compromised software interfaces that link businesses directly with major Chinese financial institutions, resulting in multi-million-yuan losses for affected enterprises. Cybersecurity experts have expressed grave concern over the vulnerabilities exposed in automated enterprise-banking connections. Consequently, regulatory bodies and tech firms are rushing to reinforce digital defenses to protect commercial transactions.",
+            "tr_note": "Yapay zeka destekli siber saldırganların Çin'deki kurumsal ödeme sistemlerini hedef alarak milyonlarca yuan zarara yol açtığı bildirildi."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Palamudu soran kalmadı: En ucuzu 100, en pahalısı 500 liradan kapış kapış gidiyor",
+            "summary": "Yazar köşe yazısında, halkın temel gıda maddelerine erişiminde yaşadığı ekonomik zorlukları balık pazarındaki fiyat değişimleri üzerinden ele alıyor. Palamut sezonunun sönük geçmesi ve hamsinin tezgahlarda hakimiyet kurması, vatandaşın alım gücündeki daralmayı gözler önüne seriyor. Artan maliyetler nedeniyle ucuz balık arayışına giren halkın yaşadığı çaresizlik, ekonomik tablonun sosyal hayattaki yansımalarını açıkça özetliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Social Security Showers Money on Our Wealthiest Generation",
+            "summary": "The author critically examines the structural flaws within the national social security framework, arguing that current policies disproportionately benefit affluent retirees. Instead of providing a targeted safety net for impoverished seniors, the system frequently distributes substantial tax revenues to wealthy citizens who do not require financial assistance. The piece advocates for urgent legislative reforms to ensure long-term fiscal sustainability and equitable wealth distribution. Without these necessary adjustments, generational inequality will continue to widen significantly in the coming decades.",
+            "tr_note": "Köşe yazısında, mevcut sosyal güvenlik sisteminin yoksul yaşlıları desteklemek yerine ülkenin en zengin kesimine vergi geliri aktardığı eleştiriliyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "All the evidence says it's bad for me, so why can’t I get off social media?",
+            "summary": "The writer explores the psychological paradox of compulsive social media usage despite overwhelming evidence linking it to anxiety and poor mental health. While the original intention behind digital platforms was to foster global human connection, modern algorithms are meticulously designed to maximize profit at the expense of user well-being. The commentary calls for a fundamental redesign of digital spaces that prioritizes human empathy over corporate engagement metrics. Ultimately, readers are urged to reflect on their own screen time habits and reclaim their attention.",
+            "tr_note": "Yazar, sosyal medyanın ruh sağlığına zararlı olduğunu bilmesine rağmen insanların bu platformlardan neden kopamadığını ve algoritmaların rolünü sorguluyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Proforma Fatura Nedir Ve Nasıl Kesilir? Proforma Fatura Nasıl Düzenlenir",
+            "summary": "Ticari hayatta büyük miktarlı alışverişlerin sağlıklı bir şekilde yürütülebilmesi için proforma faturaların rolü büyük önem taşımaktadır. Şirketler, müşterilerine mal teslimatı veya ödeme öncesinde koşulları netleştirmek amacıyla bu belgeyi düzenlemektedir. Haberde, proforma faturanın yasal statüsü, kesim kuralları ve işletmeler arası ticarette taraflara sağladığı güvenceler ayrıntılı bir şekilde ele alınmaktadır.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+            "summary": "Technology giant SK Hynix has officially commenced the manufacturing of advanced HBM4E semiconductor components, escalating its fierce competition with industry rival Samsung. These cutting-edge memory chips serve as critical hardware components required to power high-performance artificial intelligence data centers worldwide. Industry analysts note that both corporations are racing to capture a larger market share amid unprecedented global demand for generative AI infrastructure. This technological race is expected to heavily influence the future supply chain of the global electronics market.",
+            "tr_note": "SK Hynix, yapay zeka veri merkezleri için hayati önem taşıyan yeni nesil HBM4E çip üretimine başlayarak Samsung ile rekabetini artırdı."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "China warns of global economic chaos over US chip law",
+            "summary": "Beijing has issued a stern warning that stringent American semiconductor legislation could provoke widespread disruption across international markets. High-ranking officials noted that protectionist trade policies risk triggering a massive global trade war that would severely damage supply chains. Even American political figures have privately acknowledged the potential for severe economic fallout resulting from these unilateral export controls. The brewing conflict underscores the deep fragility of the interconnected global technology economy.",
+            "tr_note": "Çin, ABD'nin çip yasasının küresel çapta büyük bir ticaret savaşına ve ekonomik kaosa yol açabileceği konusunda uyardı."
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Türkiye'de tarım alanında 2026 böyle geçti",
+            "summary": "Son 66 yılın en yüksek yağış seviyelerinin kaydedildiği 2026 yılı, Türkiye tarım sektörü açısından hem üretim rekorları hem de iklimsel zorluklarla geride kaldı. Tarımsal üretim ve ihracat rakamlarında yaşanan artışlar ekonomiye can suyu olurken, iklim krizinin tarım üzerindeki olumsuz etkileri de raporda yer aldı. Uzmanlar, önümüzdeki dönemde su yönetimi ve sürdürülebilir tarım politikalarının hayati önem taşıyacağını vurguluyor.",
+            "tr_note": ""
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Olympiakos, Anadolu Efes'ten Jordan Loyd'u kadrosuna kattı",
+            "summary": "Yunanistan'ın köklü basketbol kulübü Olympiakos, Anadolu Efes'ten ayrılan Amerikalı skorer oyuncu Jordan Loyd ile resmi sözleşme imzaladı. Transfer piyasasının en hareketli hamlelerinden biri olarak değerlendirilen bu anlaşma, EuroLeague'deki güç dengelerini etkileyecek nitelikte. Tecrübeli basketbolcunun yeni takımında nasıl bir performans sergileyeceği spor camiasında merakla bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+            "summary": "Manchester City manager Enzo Maresca publicly admitted that star goalkeeper Gianluigi Donnarumma is showing signs of fatigue following another costly blunder against Newcastle. The Italian shot-stopper has faced mounting criticism from pundits and supporters after a series of uncharacteristic defensive errors in recent matches. Club coaching staff are now seriously considering giving the player a temporary break to recover his physical and mental sharpness. Navigating this delicate situation will be crucial for the team's championship aspirations.",
+            "tr_note": "Manchester City teknik direktörü Maresca, üst üste yaptığı hatalar nedeniyle kaleci Donnarumma'nın dinlenmeye ihtiyacı olabileceğini kabul etti."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Australia’s bowlers fight back against New Zealand to leave Boxing Day Test up for grabs",
+            "summary": "A thrilling day of test cricket at the Melbourne Cricket Ground saw the Australian bowling attack stage a resilient comeback against New Zealand's batsmen. After being dismissed for a modest first-innings total, the home team managed to turn the momentum through disciplined bowling and a brave half-century by captain Pat Cummins. New Zealand's disciplined squad fought back fiercely, leaving the traditional Boxing Day fixture finely balanced heading into the third day. Fans witnessed a classic display of traditional red-ball grit and competitive sportsmanship.",
+            "tr_note": "Melbourne'deki geleneksel Test maçında Avustralyalı bowling oyuncuları Yeni Zelanda karşısında harika bir geri dönüş yaparak maçı çekişmeli bir noktaya taşıdı."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Türkiye'de arkeoloji seferberliği: 2026'da 795 kazı yapıldı, 11 bin 300 eser müzelere kazandırıldı",
+            "summary": "Kültür ve Turizm Bakanlığı öncülüğünde yürütülen çalışmalar kapsamında, 2026 yılında Türkiye genelinde toplam 795 arkeolojik kazı ve bilimsel araştırma gerçekleştirildi. Bu çalışmalar sonucunda gün yüzüne çıkarılan 11 bin 300 tarihi eser, titizlikle restore edilerek müzelerde sergilenmeye başlandı. Ülke genelindeki bu kültürel miras hamlesi, dünya arkeoloji camiasında büyük takdir toplarken turizme de önemli katkılar sunuyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "‘There’s nothing wrong with jazz – I’m just not clever enough to understand it’: Jodie Whittaker’s honest playlist",
+            "summary": "Popular actress Jodie Whittaker shared her eclectic musical tastes in a recent candid interview, featuring everything from nostalgic 90s pop classics to thoughtful karaoke anthems. The former sci-fi star humorously admitted her personal limitations regarding complex musical genres like jazz while celebrating the joyous energy of upbeat pop tracks. Her relatable playlist resonated strongly with fans who appreciated her down-to-earth personality and eclectic artistic preferences. The feature offers a delightful glimpse into the personal life and cultural influences of a beloved British performer.",
+            "tr_note": "Ünlü oyuncu Jodie Whittaker, samimi müzik zevkini ve 90'lar popuna olan sevgisini paylaştığı eğlenceli bir röportaj verdi."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead.",
+            "summary": "Entertainment network HBO is making a massive financial investment in a television series adaptation of the beloved 'Harry Potter' books, banking heavily on millennial nostalgia. However, this corporate strategy has also triggered feelings of franchise fatigue among segments of the audience who feel the magical universe has already been excessively milked. Critics and fans alike are divided over whether a new retelling can offer anything genuinely fresh or innovative. Only time will tell if this high-stakes television gamble pays off for the studio.",
+            "tr_note": "HBO'nun yeni Harry Potter dizisi milenyum kuşağının nostaljisine yatırım yaparken, bazı izleyicilerde ise sürekli uyarlama görmekten doğan bir yorgunluk yaratıyor."
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "TDK'dan yılın kelimesi anketi: 2026'yı hangi kelime anlatacak?",
+            "summary": "Türk Dil Kurumu tarafından her yıl geleneksel olarak düzenlenen 'yılın kelimesi' anketi bu yıl da halk oylamasına sunuldu. 2026 yılının toplumsal ruhunu, kültürel atmosferini ve gündemini en iyi yansıttığı düşünülen beş aday kelime belirlendi. Vatandaşlar, internet üzerinden katıldıkları oylamayla yılın kelimesini seçmek için yarışıyor ve sonuçlar dilimizdeki değişimleri gözler önüne seriyor.",
+            "tr_note": ""
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "crack down on",
+          "type": "Phrasal Verb",
+          "meaning_en": "To enforce laws or rules more strictly to stop illegal or bad behavior",
+          "meaning_tr": "Sıkı önlem almak, baskı uygulamak",
+          "in_context": "The government decided to crack down on illegal petrol stations operating in industrial areas."
+        },
+        {
+          "phrase": "all over the place",
+          "type": "Collocation",
+          "meaning_en": "Disorganized, chaotic, or lacking a clear direction or consensus",
+          "meaning_tr": "Ne yapacağı belirsiz, dağınık, kararsız",
+          "in_context": "Public opinion polls are all over the place regarding the upcoming political elections."
+        },
+        {
+          "phrase": "up for grabs",
+          "type": "Idiom",
+          "meaning_en": "Available for anyone to win, take, or claim; undecided",
+          "meaning_tr": "Ortada olan, kazanılmayı bekleyen, henüz kesinleşmemiş",
+          "in_context": "After a dramatic second day of play, the championship title is still up for grabs."
+        },
+        {
+          "phrase": "bear the brunt of",
+          "type": "Idiom",
+          "meaning_en": "To suffer the main part or worst part of an unpleasant situation",
+          "meaning_tr": "Bir durumun en ağır yükünü veya zararını çekmek",
+          "in_context": "Ordinary citizens often bear the brunt of sudden economic inflation and food price hikes."
+        },
+        {
+          "phrase": "catch sight of",
+          "type": "Phrasal Verb",
+          "meaning_en": "To manage to see something or someone briefly",
+          "meaning_tr": "Gözüne ilişmek, kısa süreliğine görmek",
+          "in_context": "The rescue team managed to catch sight of the missing hiker near the snowy ridge."
+        },
+        {
+          "phrase": "bank on",
+          "type": "Phrasal Verb",
+          "meaning_en": "To base your hopes on something or someone; to rely heavily on",
+          "meaning_tr": "Güvenmek, um bağlamak, bel bağlamak",
+          "in_context": "The studio is banking on nostalgic fans to ensure the success of their new television series."
+        },
+        {
+          "phrase": "bring to light",
+          "type": "Collocation",
+          "meaning_en": "To reveal or make something known publicly after it was hidden",
+          "meaning_tr": "Ortaya çıkarmak, gün yüzüne çıkarmak",
+          "in_context": "Recent investigative journalism reports brought to light serious security flaws in digital banking."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-26",
     "content": {
       "headline": "Günün Manşeti / Ukraine Conflict Resumes and Turkey Prepares for New Regulations",
@@ -1279,228 +1501,6 @@
           "meaning_en": "A new beginning or an opportunity to start over with better conditions",
           "meaning_tr": "Yeni bir başlangıç, tıkandığı yerden temiz bir sayfa açmak",
           "in_context": "The move offers the striker a fresh start in the Turkish Süper Lig after a mixed spell in London."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-20",
-    "content": {
-      "headline": "Günün Manşeti / Today's Front Page Headline: Küresel Siyaset ve Yerel Gündemler",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Diyarbakır'da Korkunç Cinayet: Evlilik Teklif Ettiği Kadını Öldürdü",
-            "summary": "Diyarbakır'da Özgür Aktaş isimli şahıs, 22 gün önce evlilik teklif ettiği sevgilisi İrem Beyaz'ı silahla vurarak hayattan kopardı. Emniyetteki sorgusunun ardından adliyeye sevk edilen zanlı, mahkeme tarafından tutuklanarak cezaevine gönderildi. Kadına yönelik şiddet vakalarındaki artış toplumda büyük bir infial yaratırken, yetkililer bu tür trajedilerin önlenmesi için daha sert yasal önlemler alınması gerektiğini vurguluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "Politico",
-            "lang": "en",
-            "title": "JD Vance booed and heckled at Turning Point conference",
-            "summary": "US Vice President JD Vance faced unexpected hostility and heckling from conservative activists during his speech at the AmericaFest conference. The intense pushback from portions of the crowd highlights growing ideological fractures within the right-wing movement as Vance positions himself for a potential presidential run in 2028. Observers note that maintaining the backing of the core MAGA base will require careful navigation of these emerging internal disputes.",
-            "tr_note": "ABD Başkan Yardımcısı JD Vance'in bir konferansta protesto edilmesi, Cumhuriyetçi parti içindeki derin fikir ayrılıklarını gözler önüne serdi."
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "Three ships hit by drones off Romania’s Black Sea coast",
-            "summary": "Maritime authorities held an urgent security briefing following reports that three commercial ships were struck by drones near Romania's Black Sea coastline. Regional tensions continue to escalate as the ongoing conflict in Ukraine increasingly spills over into neighboring NATO territories. President Nicuşor Dan and military officials are closely monitoring the situation to determine the exact origin of the aerial attacks and to secure vital shipping lanes.",
-            "tr_note": "Romanya'nın Karadeniz kıyılarında üç ticari geminin dronlarla vurulması, bölgedeki güvenlik endişelerini ve NATO'nun alarm durumunu artırdı."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Ukraine Says It Hit Oil Refinery in Southern Russia’s Krasnodar Region",
-            "summary": "Ukrainian military forces successfully targeted and struck the Ilsky oil refinery located in Russia's southern Krasnodar region, according to official statements. The precise strike triggered multiple powerful explosions and extensive fires across the industrial facility. Moscow has frequently accused Kyiv of launching long-range drone assaults aimed at crippling critical energy infrastructure within Russian borders.",
-            "tr_note": "Ukrayna'nın Rusya'nın Krasnodar bölgesindeki bir petrol rafinerisini vurduğunu açıklaması, iki ülke arasındaki enerji altyapısı savaşını hızlandırdı."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "Hong Kong plans stricter safety rules for workers after 24 industrial deaths",
-            "summary": "The Hong Kong government announced plans to drastically tighten license renewal regulations for professionals operating in high-risk industrial environments. This decisive policy shift follows a grim milestone of 24 fatal workplace incidents recorded throughout the current year. While overall occupational safety standards have shown marginal improvements, authorities admit that tougher penalties and stricter oversight are urgently required.",
-            "tr_note": "Hong Kong, 24 iş cinayetinin ardından yüksek riskli sektörlerde çalışanlar için daha katı güvenlik kuralları getirmeye hazırlanıyor."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Ekonomik Krizin Gölgesinde Asgari Ücret Pazarlığı",
-            "summary": "Yazar, milyonlarca çalışanı doğrudan ilgilendiren yeni yıl asgari ücret görüşmelerinin son aşamasına girildiğini ve enflasyon karşısında eriyen maaşların çalışanları zor duruma soktuğunu ele alıyor. Yapılması beklenen artış oranlarının temel gıda ve konut maliyetlerini karşılamaktan uzak olduğunu belirten köşe yazarı, hükümetin ve işverenlerin sosyal dengeyi gözeten gerçekçi rakamlar belirlemesi gerektiğini savunuyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous",
-            "summary": "Gaby Hinsliff explores the volatile dynamic between Donald Trump and Vladimir Putin, describing them as unpredictable autocrats whose interactions could trigger global instability. The piece analyzes leaked diplomatic cables and political behavior to argue that both leaders are currently operating under immense pressure. The author warns that international diplomacy faces unprecedented risks in an increasingly chaotic geopolitical landscape.",
-            "tr_note": "Yazar, Donald Trump ve Vladimir Putin'in öngörülemez tavırlarının küresel barış için büyük bir tehlike oluşturduğunu ve uluslararası diplomasinin zor bir döneme girdiğini savunuyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
-            "summary": "The opinion piece examines the paradox of rapid technological advancements in artificial intelligence contrasted with the slow pace of tangible improvements in everyday human life. The author highlights the jagged and uneven societal consequences of generative AI integration across different industries. Rather than revolutionary utopias, society is currently experiencing disruptive teething problems that require thoughtful regulatory frameworks.",
-            "tr_note": "Makale, yapay zeka teknolojisindeki devasa hızın günlük yaşamda neden aynı hızda köklü bir değişim yaratmadığını ele alıyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Güneydoğu Anadolu'nun Hububat İhracatı 3,3 Milyar Dolara Ulaştı",
-            "summary": "Güneydoğu Anadolu Bölgesi, hububat, bakliyat ve yağlı tohumlar sektöründe yılın ilk 11 ayında 3,3 milyar dolarlık ihracat hacmine ulaştı. Bölge üreticileri küresel pazardaki rekabet güçlerini artırırken, yapılan yeni ticaret anlaşmaları sayesinde alternatif pazar paylarını da genişletmeyi başardı. Tarımsal üretimin desteklenmesi ve lojistik maliyetlerin optimize edilmesi önümüzdeki dönem için büyük önem taşıyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Once shunned, Chinese brands become prized tenants at Shanghai’s luxury malls",
-            "summary": "Domestic Chinese consumer brands are experiencing a remarkable resurgence, transitioning from low-cost alternatives to coveted anchor tenants in Shanghai's premier luxury shopping malls. Driven by growing national pride and sophisticated marketing strategies among younger generations, homegrown labels are successfully competing with traditional Western luxury houses. Real estate developers are actively adjusting their leasing strategies to accommodate this shifting retail preference.",
-            "tr_note": "Yerli Çin markalarının Şanghay'ın lüks alışveriş merkezlerinde en çok aranan kiracılar haline gelmesi, tüketici tercihlerindeki büyük dönüşümü gösteriyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-            "summary": "The Competition and Markets Authority revealed that an illegal cartel of major construction companies systematically rigged bids for public infrastructure projects, including schools and hospitals. The fraudulent collusion artificially inflated construction costs, resulting in substantial financial losses for public funds. Regulators have announced plans to impose severe financial penalties and pursue strict legal actions against the responsible corporate entities.",
-            "tr_note": "Rekabet düzenleyicisinin, inşaat firmalarından oluşan gizli bir kartelin okul ve hastane projelerinde kamuoyunu zarara uğrattığını açıklaması büyük yankı uyandırdı."
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "E-Vergi Levhası Sorgulama Süreçleri ve Yasal Düzenlemeler",
-            "summary": "İşletmelerin vergiye tabi kazançlarını ve ilgili tutarları gösteren e-vergi levhası, dijitalleşme süreçleriyle birlikte iş dünyasının merkezi bir parçası haline geldi. 2011 yılında yapılan yasa değişikliğiyle fiziksel asma zorunluluğu kaldırılan belge, artık Gelir İdaresi Başkanlığı'nın dijital sistemleri üzerinden kolayca sorgulanabiliyor. Şirketler ticari faaliyetlerinin sorunsuz yürütülmesi için bu belgeleri güncel tutmakla yükümlüdür.",
-            "tr_note": ""
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Ömer Faruk Yurtseven'den NBA G-League'de Muhteşem Performans",
-            "summary": "Amerikan Basketbol Ligi'nin alt organizasyonu G-League'de forma giyen milli basketbolcu Ömer Faruk Yurtseven, sergilediği üstün performansla göz doldurmaya devam ediyor. Takımı Rio Grande Valley Vipers'ın rakibine mağlup olduğu karşılaşmada 31 sayı üreten milli sporcu, sahanın en skorer isimlerinden biri oldu. Bu istikrarlı grafik, oyuncunun NBA'e yeniden dönme ihtimalini güçlendiriyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "South Africa v England: first men’s cricket Test, day four – live",
-            "summary": "The opening Test match between South Africa and England reached a thrilling stage on day four in Johannesburg, with the hosts chasing a demanding target of 551 runs. English bowlers pushed hard to break solid partnerships, while South African batters displayed remarkable resilience under pressure. Cricket enthusiasts around the world tuned in for the dramatic finish.",
-            "tr_note": "Güney Afrika ile İngiltere arasındaki kriket test maçının dördüncü gününde yaşanan büyük çekişme canlı olarak sporseverlere aktarıldı."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-            "summary": "Football pundit Tony Pulis analyzed Manchester United's strategic needs ahead of the upcoming January transfer window, asserting that the squad requires players equipped with immense mental toughness. Following inconsistent performances under manager Mauricio Pochettino, Pulis argued that tactical adjustments alone will not suffice to rescue the club's struggling campaign. The team must overhaul its competitive mindset to climb back up the Premier League standings.",
-            "tr_note": "Eski teknik direktör Tony Pulis, Manchester United'ın ara transfer döneminde kadroya katacağı oyuncuların çok güçlü bir mental yapıya sahip olması gerektiğini belirtti."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Kolossai Antik Kenti'nde 2 Bin Yıllık Tarihi Koku Şişesi Bulundu",
-            "summary": "Denizli'deki tarihi Kolossai Antik Kenti'nde devam eden arkeolojik kazı çalışmaları sırasında yaklaşık 2 bin yıl öncesine ait zarif bir koku şişesi gün yüzüne çıkarıldı. Antik dönemin yaşam tarzı, ticareti ve sosyal alışkanlıkları hakkında önemli ipuçları barındıran bu keşif, bilim dünyasında heyecan yarattı. Uzmanlar, bölgedeki kazıların antik kentin bilinmeyen yönlerini aydınlatacağını belirtiyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
-            "summary": "Universal Pictures and local distributors pulled the upcoming release of 'Dune: Part Three' in China following online controversy regarding the film's costume designer. The backlash erupted after remarks surfaced indicating that a specific cinematic ensemble was inspired by the Dalai Lama, whom Beijing views as a separatist figure. This incident underscores the delicate and restrictive nature of foreign film distribution within the Chinese media market.",
-            "tr_note": "Çinli yetkililerin, kostüm tasarımcısının Tibet'in ruhani liderine atıfta bulunması nedeniyle 'Dune' filminin vizyona girmesini iptal etmesi sinema dünyasında şaşkınlık yarattı."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "No pets for animal abusers: What changes in South Korea for pets in 2027",
-            "summary": "South Korea is implementing comprehensive animal welfare legislative reforms set for 2027, introducing strict adoption bans for individuals convicted of animal abuse. Furthermore, owners of designated aggressive dog breeds will be legally mandated to renew their special permits regularly. These progressive regulations aim to foster a safer environment and curb rising instances of pet neglect nationwide.",
-            "tr_note": "Güney Kore'de hayvan haklarını korumak amacıyla getirilen yeni yasalar, suçlulara evcil hayvan sahiplenme yasağı getiriyor."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar",
-            "summary": "Actor Hammed Animashaun has achieved overnight superstardom following his viral comedy sketches and breakout roles in major British television productions. Reflecting on his journey from unorthodox auditions to being recognized on the street, Animashaun embraces his new cultural prominence. His comedic performances have brought refreshing energy and diverse representation to British holiday television programming.",
-            "tr_note": "Oyuncu Hammed Animashaun, viral olan komedi skeçleri sayesinde kısa sürede büyük bir popülarite yakalayarak İngiltere ekranlarının aranan yüzü haline geldi."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "face unexpected hostility",
-          "type": "Collocation",
-          "meaning_en": "To experience sudden and surprising opposition or unfriendliness from others",
-          "meaning_tr": "Beklenmeyen bir düşmanlıkla veya tepkiyle karşılaşmak",
-          "in_context": "The politician had to face unexpected hostility when he visited his hometown."
-        },
-        {
-          "phrase": "spill over",
-          "type": "Phrasal Verb",
-          "meaning_en": "To extend or spread into another area, situation, or territory",
-          "meaning_tr": "Başka bir alana sıçramak, taşmak",
-          "in_context": "Conflicts in the region can easily spill over into neighboring countries."
-        },
-        {
-          "phrase": "rise to the challenge",
-          "type": "Idiom",
-          "meaning_en": "To show that you can deal with a difficult situation successfully",
-          "meaning_tr": "Zorlu bir durumun üstesinden başarıyla gelmek",
-          "in_context": "The young team had to rise to the challenge against experienced opponents."
-        },
-        {
-          "phrase": "under immense pressure",
-          "type": "Collocation",
-          "meaning_en": "Experiencing a high level of stress, strain, or demands",
-          "meaning_tr": "Yoğun baskı altında",
-          "in_context": "The company executives were working under immense pressure to meet the annual targets."
-        },
-        {
-          "phrase": "bring to light",
-          "type": "Idiom",
-          "meaning_en": "To make something previously hidden or unknown clearly visible to others",
-          "meaning_tr": "Ortaya çıkarmak, gün yüzüne çıkarmak",
-          "in_context": "Recent archaeological excavations brought several ancient artifacts to light."
-        },
-        {
-          "phrase": "curb rising instances",
-          "type": "Collocation",
-          "meaning_en": "To control, restrain, or reduce the increasing frequency of something",
-          "meaning_tr": "Artan vakaları ve olayları frenlemek / kontrol altına almak",
-          "in_context": "New local regulations were introduced to curb rising instances of traffic violations."
-        },
-        {
-          "phrase": "under review",
-          "type": "Collocation",
-          "meaning_en": "Being formally examined, evaluated, or reassessed by authorities",
-          "meaning_tr": "İnceleme altında, gözden geçirilme aşamasında",
-          "in_context": "The city's public transport budget is currently under review by the council."
         }
       ]
     }
