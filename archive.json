@@ -1,5 +1,203 @@
 [
   {
+    "date": "2026-12-29",
+    "content": {
+      "headline": "Günün Manşeti / Today's Front Page Headline: Küresel Diplomasi ve Yerel Gelişmeler Gündemde",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "TIR'ın altında yakalanıp tutuklanmıştı: Arif Kocabıyık'a tahliye kararı",
+            "summary": "Edirne Kapıkule Sınır Kapısı'nda TIR dorsesinin altında gizlenirken yakalanan Arif Kocabıyık'ın Antalya'da yargılandığı davada yeni bir aşamaya geçildi. Yargıtay'ın bozma kararının ardından yeniden görülen davada mahkeme, sanığın yurt dışına çıkış yasağı şartıyla tahliyesine karar verdi. Olay kamuoyunda geniş yankı uyandırırken, hukuki süreç titizlikle takip edilmeye devam ediyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+            "summary": "With the first Democratic presidential campaign launches potentially just weeks away, Donald Trump’s recent military strikes on Cuba give possible candidates an opening to stake out a strong anti-war position. Analysts note this could reshape the upcoming primary debates as contenders try to appeal to progressive voters. Meanwhile, the administration is facing mounting pressure from Capitol Hill to provide clearer justifications for the sudden military action. Critics argue that such escalations risk destabilizing the entire Caribbean region without a clear long-term strategy.",
+            "tr_note": "ABD'nin Küba'ya yönelik askeri operasyonları, 2008 başkanlık seçimleri için hazırlanan Demokrat aday adaylarına Trump'ın dış politikasını eleştirme fırsatı verdi."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Putin admits Russian cruise missile entered Finnish airspace",
+            "summary": "Russian President Vladimir Putin acknowledged that a Russian cruise missile briefly entered Finnish airspace during a recent military exercise. Putin claimed during a phone call with Finnish President Alexander Stubb that a technical error was responsible for the unintended incursion. Helsinki responded cautiously, emphasizing the need for thorough investigations to prevent future border violations. The incident has heightened security concerns across Nordic nations amid ongoing tensions in Europe.",
+            "tr_note": "Rusya Devlet Başkanı Putin, bir Rus seyir füzesinin Finlandiya hava sahasını ihlal ettiğini belirterek bunun teknik bir hatadan kaynaklandığını açıkladı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "Ex-Deputy Defense Minister Timur Ivanov Jailed 13.5 Years in Second Corruption Trial",
+            "summary": "A Moscow court has sentenced former Deputy Defense Minister Timur Ivanov to an additional 13.5 years in prison following a second high-profile corruption trial. This ruling marks another severe penalty handed to Ivanov after a previous embezzlement conviction in 2025. Anti-corruption investigators claim the disgraced official accumulated vast illegal assets through fraudulent military contracting. The case highlights ongoing efforts within state apparatuses to project accountability amid broader political shifts.",
+            "tr_note": "Eski Rusya Savunma Bakan Yardımcısı Timur Ivanov, yolsuzluk suçlamalarıyla yargılandığı ikinci davasında 13.5 yıl hapis cezasına çarptırıldı."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Aralık ayı enflasyon beklentisi ve ekonomik yansımalar",
+            "summary": "Ekonomi yazarları, aralık ayı enflasyon beklentilerinin piyasalar üzerindeki olası etkilerini kapsamlı bir şekilde değerlendiriyor. Tüketici Fiyat Endeksi'ndeki aylık seyir, dar gelirli vatandaşların alım gücünü doğrudan etkilemeye devam ediyor. Yazıda, parasal sıkılaştırma politikalarının sürdürülebilirliği ve yıl sonu hedeflerine ulaşmada atılması gereken adımlar ele alınıyor. Uzmanlar, ekonomik istikrarın sağlanması için mali disiplinin tavizsiz uygulanması gerektiğinin altını çiziyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Ukraine has paid a heavy price to adapt to modern warfare. My message to other nations: learn from us",
+            "summary": "Valerii Zaluzhnyi argues that modern combat has undergone an irreversible transformation driven by drones and advanced digital technology. Drawing on his extensive experience leading Ukraine's armed forces, he stresses that traditional military doctrines are no longer sufficient against asymmetric threats. The author urges global defense strategists to closely study the battlefield lessons learned by Ukrainian forces over years of intense conflict. He concludes that national security now relies heavily on rapid technological adaptation and resilience.",
+            "tr_note": "Ukrayna'nın eski Genelkurmay Başkanı Zaluzhnyi, modern savaş teknolojilerinin önemini vurgulayarak diğer ülkelere Ukrayna'nın tecrübelerinden ders çıkarma çağrısı yapıyor."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "What Havana’s Empty Skyscrapers Tell Us About the Path to War",
+            "summary": "This opinion piece explores the symbolic and economic weight of unfinished or empty skyscrapers in Havana as indicators of broader geopolitical instability. The author reflects on how historical ambition often clashes with harsh economic realities in nations caught in superpower rivalries. By examining the architectural remnants of past eras, the essay provides a poignant commentary on the creeping footsteps toward conflict. It warns that ignoring these local distress signals can lead to catastrophic miscalculations on the international stage.",
+            "tr_note": "Havana'daki boş gökdelenler üzerinden yapılan bu analiz, yerel ekonomik krizlerin küresel savaş riskleriyle nasıl bağdaştığını ele alıyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Bankacılığın aktif büyüklüğü 57,9 trilyon lirayı aştı",
+            "summary": "Türkiye bankacılık sektörünün finansal göstergeleri, yıl sonuna yaklaşırken güçlü bir büyüme trendi sergilemeye devam ediyor. Sektörün toplam aktif büyüklüğü 57 trilyon 900 milyar lirayı aşarken, net kâr rakamları da dikkat çekici bir seviyeye ulaştı. Bankacılık eksperleri, bu büyümenin enflasyonist etkiler ve kredi hacmindeki değişimlerle yakından ilişkili olduğunu belirtiyor. Sektör temsilcileri önümüzdeki dönemde risk yönetimi ve likidite oranlarına odaklanmayı sürdürüyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
+            "summary": "Singapore-based marine engineering giant Seatrium has bagged a massive $3 billion contract to construct a floating production facility for the Amigo LNG project in Mexico. This milestone agreement marks a significant expansion for the company in the high-demand liquefied natural gas sector. Industry analysts point out that floating LNG infrastructure is becoming increasingly vital for energy exporters seeking flexible deployment options. The project is expected to boost local employment while cementing Seatrium's position as a global maritime leader.",
+            "tr_note": "Seatrium firması, Meksika'daki Amigo sıvılaştırılmış doğalgaz (LNG) projesi için 3 milyar dolarlık dev bir sözleşme imzaladı."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+            "summary": "US President Donald Trump announced that he will withhold his signature from a newly proposed legislative bill designed to impose strict limits on artificial intelligence chip exports. Trump argued that overly restrictive export controls would severely damage American technological partnerships with key Asian economies, including China. Despite his refusal to sign, the bill may still advance through Congress, setting up a potential constitutional clash over trade authority. Technology sector leaders have expressed mixed reactions to the unfolding legislative stalemate.",
+            "tr_note": "ABD Başkanı Trump, yapay zeka çip ihracatına sıkı kısıtlamalar getiren tasarıyı imzalamayacağını, bunun uluslararası ticarete zarar vereceğini belirtti."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Trabzon'da Mısırlı yıldız Mohamed Salah'ın ismi caddeye verildi",
+            "summary": "Trabzonspor forması giyen dünyaca ünlü futbolcu Mohamed Salah'ın Trabzon'un Yomra ilçesinde yaşadığı sokak, belediye meclisinin aldığı kararla resmen caddeye dönüştürüldü. Alınan karar doğrultusunda sokağın adı 'Mohamed Salah Caddesi' olarak değiştirildi. Bu anlamlı ve sürpriz gelişme, hem yerel futbolseverler hem de ulusal medyada büyük ilgi gördü. Kulüp yönetimi ve oyuncu bu vefalı davranıştan ötürü memnuniyetlerini dile getirdiler.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+            "summary": "Former Manchester United midfielder Paul Pogba has publicly urged club legends turned pundits to stop relentlessly criticizing the current squad in the media. Pogba argued that the constant negativity from former players creates an extremely toxic environment that hampers the team's recovery on the pitch. Manchester United has been struggling with inconsistent performances throughout the current season, putting immense pressure on both the coaching staff and players. Pogba emphasized that true club supporters should offer constructive backing rather than destructive commentary.",
+            "tr_note": "Eski Manchester United futbolcusu Paul Pogba, kulübün efsane isimlerinin medyada mevcut kadroyu eleştirmeyi bırakması gerektiğini söyledi."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "South Africa beat England by 191 runs in second men’s cricket Test",
+            "summary": "South Africa secured a dominant 191-run victory over England on the fourth day of the second men's Test match at Centurion Park. The English top-order completely collapsed under a fierce bowling attack, failing to chase down the challenging target set by the hosts. Extreme heat and difficult pitch conditions compounded England's woes as their batsmen struggled to build meaningful partnerships. This crushing defeat leaves the visiting team with massive tactical questions to answer ahead of the next fixture.",
+            "tr_note": "Güney Afrika kriket takımı, ikinci test maçında İngiltere'yi 191 koşu farkla mağlup ederek seride üstünlük kurdu."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "TDK'dan yılın kelimesi anketi: 2026'yı hangi kelime anlatacak?",
+            "summary": "Türk Dil Kurumu (TDK) tarafından her yıl geleneksel olarak düzenlenen 'yılın kelimesi' anketi bu yıl da geniş bir katılımla başladı. 2026 yılının toplumsal ve kültürel atmosferini en iyi yansıttığı düşünülen beş farklı kelime ve kavram halk oylamasına sunuldu. Vatandaşlar internet üzerinden oylarını kullanarak yılın ruhunu özetleyen kelimeyi belirlemede rol alıyor. Sonuçların önümüzdeki günlerde kamuoyu ile paylaşılması bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+            "summary": "Film critics have released an exciting preview of thirty anticipated movies slated for theatrical release throughout 2027. The upcoming cinematic lineup features a fascinating mix of blockbuster monster battles, satirical tech industry dramas, and gripping horror features. Directors are increasingly experimenting with bold storytelling methods to attract post-pandemic audiences back to traditional cinemas. Cinephiles are already buzzing with speculation about which projects will dominate both the box office and upcoming award seasons.",
+            "tr_note": "Sinema eleştirmenleri, 2027 yılında vizyona girmesi beklenen ve dev canavar filmlerinden teknoloji dramalarına kadar uzanan otuz yapımı değerlendirdi."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "K-pop star Rain faces backlash over Myanmar show",
+            "summary": "Renowned South Korean pop star Rain is facing intense online backlash from international human rights advocates regarding his planned performance in Myanmar. Critics argue that holding a high-profile concert in the military-ruled nation serves to legitimize and whitewash the junta's ongoing human rights abuses. Activists have called on the artist to cancel the event immediately and stand in solidarity with local democracy movements. Representatives for Rain have not yet issued a formal statement addressing the growing controversy.",
+            "tr_note": "K-pop yıldızı Rain, askeri yönetim altındaki Myanmar'da vereceği konser nedeniyle insan hakları savunucularından sert eleştiriler alıyor."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "stake out",
+          "type": "Phrasal Verb",
+          "meaning_en": "To clearly state one's opinion, position, or intentions on a particular issue",
+          "meaning_tr": "Bir konudaki görüş veya pozisyonunu açıkça belirtmek",
+          "in_context": "The new candidates used the debate to stake out their positions on foreign policy."
+        },
+        {
+          "phrase": "bag a contract",
+          "type": "Collocation",
+          "meaning_en": "To successfully win or secure a business agreement or deal",
+          "meaning_tr": "Bir sözleşme veya ihale kazanmak",
+          "in_context": "The local engineering firm managed to bag a massive infrastructure contract."
+        },
+        {
+          "phrase": "stand in solidarity",
+          "type": "Collocation",
+          "meaning_en": "To show support and unity with a group facing difficulties",
+          "meaning_tr": "Dayanışma içinde durmak, destek göstermek",
+          "in_context": "Citizens gathered in the square to stand in solidarity with the workers."
+        },
+        {
+          "phrase": "put immense pressure on",
+          "type": "Collocation",
+          "meaning_en": "To exert a very strong force or stress upon someone or something",
+          "meaning_tr": "Üzerinde büyük bir baskı oluşturmak",
+          "in_context": "Recent economic setbacks put immense pressure on the central bank."
+        },
+        {
+          "phrase": "raise concerns",
+          "type": "Collocation",
+          "meaning_en": "To cause people to feel worried about something",
+          "meaning_tr": "Endişelere yol açmak, endişe uyandırmak",
+          "in_context": "The sudden border violation incident raised serious concerns across the region."
+        },
+        {
+          "phrase": "undergo a transformation",
+          "type": "Collocation",
+          "meaning_en": "To experience a thorough or dramatic change in form or character",
+          "meaning_tr": "Kapsamlı bir dönüşüm geçirmek",
+          "in_context": "Modern military strategies continue to undergo a rapid transformation."
+        },
+        {
+          "phrase": "fall short of",
+          "type": "Phrasal Verb",
+          "meaning_en": "To fail to reach a desired standard, target, or expectation",
+          "meaning_tr": "Beklentinin veya hedefin altında kalmak",
+          "in_context": "Their quarterly financial results fell short of market expectations."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-28",
     "content": {
       "headline": "Günün Manşeti / Global Tech Curbs and Regional Developments Shape the Agenda",
@@ -1279,228 +1477,6 @@
           "meaning_en": "To arrive or be sent in large numbers or quantities continuously",
           "meaning_tr": "Akın etmek, ardı arkası kesilmemek",
           "in_context": "Condolences started to pour in from all over the world after the actor's death."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-22",
-    "content": {
-      "headline": "Günün Manşeti / Today's Front Page Headline",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Bilal Erdoğan: Gönül istiyor ki 81 ilimizle ilgili birer vakıf olsun",
-            "summary": "İlim Yayma Vakfı Mütevelli Heyeti Başkanı Necmeddin Bilal Erdoğan, Rize Araştırmaları Vakfı'nın yeni merkezinin açılış töreninde önemli açıklamalarda bulundu. Konuşmasında her ilin kendine has birikiminin korunması gerektiğine vurgu yapan Erdoğan, 81 ilin tamamı için ayrı vakıflar kurulmasını temenni etti. Yerel kültürlerin ve tarihin yeni nesillere aktarılmasının büyük bir sorumluluk olduğunu belirten Erdoğan, bu mirasın kitaplar ve filmler aracılığıyla yaşatılması gerektiğini ifade etti. Açılış programı yerel protokolün ve vatandaşların geniş katılımıyla gerçekleşti.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "Politico",
-            "lang": "en",
-            "title": "Far-right allies push McEntee toward a 2028 presidential bid",
-            "summary": "Far-right figures James Fishback and Nick Fuentes are actively encouraging John McEntee to launch a presidential campaign for the 2028 election. This sudden push follows McEntee's high-profile speech at Turning Point USA's AmericaFest event, which energized conservative youth groups. Observers note this movement reflects ongoing political realignments and internal power struggles within the broader Republican coalition as future leadership paths take shape. Analysts are closely watching whether this fringe momentum will translate into mainstream political traction over the coming years.",
-            "tr_note": "Aşırı sağcı müttefikler, John McEntee'yi 2028 başkanlık yarışına girmesi için teşvik ediyor; bu hamle Cumhuriyetçi Parti içindeki güç mücadelelerini yansıtıyor."
-          },
-          {
-            "origin": "Avrupa",
-            "source": "Politico Europe",
-            "lang": "en",
-            "title": "Preventing the preventable: Tackling Catheter-Associated UTIs",
-            "summary": "The newly launched European CAUTI-On Alliance at the European Parliament is urging member states to take coordinated action against catheter-associated urinary tract infections. Experts emphasize that improving basic clinical protocols can drastically reduce patient suffering and simultaneously tackle growing antimicrobial resistance across hospitals. Lawmakers and healthcare professionals discussed regulatory frameworks needed to enforce stricter hygiene standards in clinical settings. The alliance aims to raise awareness among policymakers to prioritize funding for preventative healthcare measures.",
-            "tr_note": "Avrupa Parlamentosu'nda kurulan yeni bir ittifak, hastane kaynaklı idrar yolu enfeksiyonlarını önlemek ve antimikrobiyal dirençle mücadele etmek için ortak eylem çağrısında bulundu."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "summary": "The United States Congress has officially passed stringent export restrictions on advanced artificial intelligence chips following recent controversies involving major tech firms like Nvidia. Both Beijing and the European Commission strongly criticized the legislation, arguing that it disrupts international supply chains and hampers technological collaboration. China's Commerce Ministry has already issued a stern warning, stating that the nation is fully prepared to take countermeasures if Washington moves forward with enforcement. This escalation marks another tense chapter in the ongoing technological rivalry between global economic superpowers.",
-            "tr_note": "ABD Kongresi, yapay zeka çip ihracatına katı kısıtlamalar getirdi; Pekin yönetimi ise bu adıma karşı önlemler alacağı konusunda Washington'ı uyardı."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Kremlin Denies Role in Serbia Explosives Blast as Death Toll Rises to 20",
-            "summary": "The Kremlin has formally rejected allegations linking Moscow to a devastating explosives blast in Serbia that has tragically claimed at least 20 lives. Presidential spokesman Dmitry Peskov dismissed the accusations during a press briefing, labeling them as completely empty and detached from reality. Serbian authorities are continuing their independent forensic investigations to determine the exact cause and potential perpetrators behind the industrial disaster. Meanwhile, international diplomatic circles are monitoring the situation closely to prevent any regional escalation.",
-            "tr_note": "Kremlin, Sırbistan'daki patlamayla ilgili suçlamaları reddetti ve iddiaların gerçeği yansıtmadığını açıkladı."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Yıl sonu ekonomik beklentiler ve asgari ücret tartışmaları",
-            "summary": "Yazar, yıl sonuna yaklaştığımız bu günlerde milyonlarca çalışanın gözünün kulağının yeni asgari ücret rakamlarında olduğunu belirtiyor. Enflasyonun alım gücünü her geçen gün erittiğini vurgulayan köşe yazarı, geçmiş yıllardaki zam oranları ile bugünkü ekonomik gerçeklikler arasında bir kıyaslama yapıyor. Sosyal devlet anlayışının gereği olarak dar gelirli vatandaşların desteklenmesi gerektiğinin altını çizen yazar, ekonomik politikaların halkın refahını önceleyecek şekilde yeniden şekillendirilmesini talep ediyor. Hükümetin atacağı adımların toplumsal huzur açısından kritik önem taşıdığı ifade ediliyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "A Fifth-Century Monk’s Warning About Social Media",
-            "summary": "In this reflective essay, the author explores how modern social media platforms mirror ancient philosophical warnings regarding human vanity and perception. Drawing connections to historical figures like a fifth-century monk, the piece argues that algorithmic feeds construct an artificial, distorted version of our identities. This endless digital reflection makes it increasingly difficult for individuals to connect with objective reality and authentic human experiences. Ultimately, the column challenges readers to step away from constant digital validation and reclaim genuine inner quiet.",
-            "tr_note": "Yazar, sosyal medya algoritmalarının insan psikolojisi üzerindeki olumsuz etkilerini 5. yüzyıldan bir keşişin uyarılarıyla bağdaştırarak ele alıyor."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Poultry farms keep offering me a tour and then chickening out. We know why, don’t we?",
-            "summary": "George Monbiot sharply critiques the lack of transparency within the British mass poultry farming industry. The columnist explains how major agricultural groups repeatedly invite journalists for facility tours only to cancel or back out at the last moment. According to Monbiot, this defensive secrecy points directly to unsustainable and inhumane practices that the industry desperately wants to hide from consumers. He concludes that the public motto regarding mass-produced meat should be 'what you can't see, don't eat.'",
-            "tr_note": "George Monbiot, büyük kümes hayvanı çiftliklerinin gazetecilere kapılarını kapatmasını eleştirerek sektörün gizlemeye çalıştığı şüpheli uygulamalara dikkat çekiyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "E-Vergi Levhası Nedir ve Nasıl Sorgulanır?",
-            "summary": "İşletmelerin ticari faaliyetlerini yasal olarak sürdürebilmeleri için zorunlu olan vergi levhası uygulaması, dijitalleşme süreciyle birlikte tamamen elektronik ortama taşındı. Eski dönemlerde iş yerlerinin duvarlarında sergilenmesi zorunlu olan bu belge, 2011 yılındaki yasal düzenlemeyle birlikte e-Vergi levhası haline getirildi. Şirketler, Gelir İdaresi Başkanlığı'nın internet sistemleri üzerinden vergi levhalarını kolaylıkla sorgulayabilir ve çıktısını alabilirler. Bu pratik sistem, hem bürokratik işlemleri hızlandırmakta hem de denetimleri daha şeffaf kılmaktadır.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Firm uses AI to enhance diamond photo in legal dispute, but court gives image no weight",
-            "summary": "A civil court in Singapore recently dismissed an artificial intelligence-enhanced photograph submitted by a commercial firm in a high-stakes diamond dispute. The presiding judge ruled firmly that advanced AI tools cannot be utilized to fabricate or digitally plug gaps in evidentiary material during legal trials. Legal experts note this ruling establishes a vital precedent regarding the strict limits of generative technology within formal judicial proceedings. The decision underscores the judiciary's caution against relying on manipulated visual data for factual verification.",
-            "tr_note": "Mahkeme, bir ticari davada delil olarak sunulan yapay zeka ile iyileştirilmiş fotoğrafın geçerli olmadığını ve yapay zekanın kanıt eksiklerini kapatamayacağını kararlaştırdı."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "UK government borrows less than expected in November",
-            "summary": "Newly released official figures indicate that the United Kingdom government borrowed £8.7 billion last month, which is notably lower than initial economic forecasts. Despite this positive borrowing data, independent economists warn that overall national economic growth has been revised downward. Analysts suggest these mixed financial indicators reflect persistent structural sluggishness within the broader British economy. The Treasury is now facing increased pressure to stimulate private investment while maintaining fiscal discipline in upcoming budgets.",
-            "tr_note": "İngiltere hükümeti kasım ayında beklenenden daha az borçlanırken, ekonomik büyüme tahminleri aşağı yönlü revize edildi."
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
-            "summary": "Türkiye'de dijital ödeme yöntemlerinin kullanımı hız kesmeden artmaya devam ediyor. Banka kartları, kredi kartları ve ön ödemeli kartlar aracılığıyla kasım ayında gerçekleştirilen toplam harcama tutarı rekor kırarak 3 trilyon liranın üzerine çıktı. Enflasyonist baskılar ve temel ihtiyaçlardaki fiyat artışlarının bu rekor rakamda büyük pay sahibi olduğu belirtiliyor. Uzmanlar, vatandaşların nakit para yerine kart kullanımına yönelmesinin temel nedenleri arasında taksit imkanları ve dijital cüzdanların yaygınlaşmasını gösteriyor.",
-            "tr_note": ""
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Trabzonspor'da Richarlison heyecanı! Geliş saati belli oldu",
-            "summary": "Süper Lig ekiplerinden Trabzonspor, transfer piyasasında adeta bomba patlatmaya hazırlanıyor. Brezilyalı dünyaca ünlü futbolcu Richarlison ile yürütülen görüşmelerde büyük ölçüde anlaşma sağlandığı bildirildi. Yıldız oyuncuyu taşıyan özel uçağın akşam saatlerinde Trabzon Havalimanı'na inmesi bekleniyor. Bordo-mavili taraftarlar, havalimanında büyük bir karşılama töreni organize etmek için hazırlıklara başladı. Bu transferin kulübün sportif hedeflerine büyük katkı sağlaması umuluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
-            "summary": "Australian explosive batter Jake Fraser-McGurk has rewritten cricket history by smashing the fastest century in the Big Bash League. Requiring just 32 balls to reach the three-figure mark, his remarkable innings thrilled spectators at the stadium. He finished with a sensational 136 runs off 50 balls, comfortably guiding the Melbourne Renegades to a decisive victory against the Sydney Sixers. Sports commentators have hailed the performance as one of the most remarkable displays of modern T20 power-hitting.",
-            "tr_note": "Avustralyalı kriketçi Jake Fraser-McGurk, Big Bash Ligi'nde sadece 32 topta yüzyıl yaparak turnuva tarihinin en hızlı yüzlük rekorunu kırdı."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Irish Olympian ‘heartbroken’ after medals stolen from her car in Cambridge",
-            "summary": "Irish Olympic cyclist Alice Sharpe has expressed deep devastation after her prestigious sports medals were stolen directly from her vehicle in Cambridge. The theft occurred when an opportunistic thief broke into her car and took her Olympic backpack containing two silver world championship medals and several European awards. Sharpe immediately launched an emotional public appeal across social media platforms, pleading for the safe return of her irreplaceable career tokens. Local police have initiated a formal investigation and are appealing for CCTV footage from witnesses.",
-            "tr_note": "İrlandalı Olimpiyat bisikletçisi Alice Sharpe, Cambridge'de arabasından dünya ve Avrupa madalyalarının çalınmasının ardından büyük bir üzüntü yaşadığını duyurdu."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Mısır müziğinin Kral'ı Muhammed Münir hayatını kaybetti",
-            "summary": "Arap müziğinin efsanevi isimlerinden ve 'Kral' lakabıyla tanınan Muhammed Münir, 72 yaşında hayata gözlerini yumdu. Yaşamı boyunca özgün tarzı ve güçlü sesiyle milyonların sevgisini kazanan sanatçı, daha önce yaptığı bir röportajda 'Şarkı söylemeden yaşayamam' ifadelerini kullanmıştı. Ölüm haberinin ardından sanat dünyasından pek çok isim derin üzüntülerini dile getiren taziye mesajları yayımladı. Münir'in cenaze törenine binlerce hayranının ve müzik otoritelerinin katılması bekleniyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "My Christmas ritual at this little London jazz shop has brought so much to my life",
-            "summary": "The author shares a heartwarming personal essay detailing a cherished holiday tradition of visiting a small independent jazz shop in central London. For more than three decades, meeting her aunt at Ray's Jazz Shop inside Foyles bookstore has served as an essential anchor during the hectic winter season. Riffing through vinyl records and discussing classic reissues like McCoy Tyner's early albums creates an intimate bond that transcends mere shopping. The narrative beautifully highlights how small local spaces preserve cultural heritage and foster lasting human connections.",
-            "tr_note": "Yazar, Londra'daki küçük bir caz dükkanını teyzesiyle birlikte ziyaret etme geleneğinin hayatına kattığı anlamı ve nostaljik atmosferi anlatıyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
-            "summary": "The New York Times film critics have released their highly anticipated annual selection of the most notable cinematic works. The list spans major Hollywood blockbusters such as 'The Odyssey' and 'Spider-Man: Brand New Day' alongside unexpected indie gems like 'The Invite.' These selections reflect the diverse artistic trends and shifting audience preferences that defined the global film industry over the past year. Industry experts note that visionary storytelling and technical innovation were the primary criteria for making the final cut.",
-            "tr_note": "New York Times eleştirmenleri, 2026 yılının en dikkat çekici gişe filmlerini ve bağımsız yapımlarını içeren yıllık film listesini yayımladı."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Au revoir, Emily In Paris: Cast wraps final season with more than just memories",
-            "summary": "As the popular Netflix series 'Emily In Paris' concludes its final season, members of the cast have revealed that they took home some unique physical souvenirs. Lead actress Lily Collins kept an iconic apartment doorknob, while her co-stars collected set office decor, keys, and bespoke bags crafted specifically for the show. These lighthearted keepsakes symbolize the deep emotional bonds formed among the production crew throughout years of filming across scenic European locations. Fans have flooded social media with farewell messages as the beloved romantic comedy comes to a definitive close.",
-            "tr_note": "'Emily in Paris' dizisinin oyuncuları final sezonunun çekimlerini tamamlarken setten hatıra olarak çeşitli eşyalar ve dekor parçaları aldıklarını açıkladı."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "take center stage",
-          "type": "Collocation",
-          "meaning_en": "To be the main focus of attention or interest",
-          "meaning_tr": "İlgi odağı olmak, ön plana çıkmak",
-          "in_context": "New economic reforms will take center stage during the upcoming parliamentary session."
-        },
-        {
-          "phrase": "back down",
-          "type": "Phrasal Verb",
-          "meaning_en": "To withdraw from a commitment, claim, or argument",
-          "meaning_tr": "Geri adım atmak, iddiadan vazgeçmek",
-          "in_context": "The government refused to back down despite mounting pressure from international trade unions."
-        },
-        {
-          "phrase": "downward spiral",
-          "type": "Collocation",
-          "meaning_en": "A continuous and worsening decrease or deterioration",
-          "meaning_tr": "Kötüye giden sarmal, sürekli düşüş eğilimi",
-          "in_context": "Experts warned that failing to address supply chain issues could push the regional market into a downward spiral."
-        },
-        {
-          "phrase": "break the ice",
-          "type": "Idiom",
-          "meaning_en": "To make people feel more relaxed and comfortable in a social setting",
-          "meaning_tr": "Buzu eritmek, ortamı yumuşatmak",
-          "in_context": "The team manager told a funny anecdote at the start of the meeting to break the ice."
-        },
-        {
-          "phrase": "raise eyebrows",
-          "type": "Idiom",
-          "meaning_en": "To cause surprise, doubt, or mild disapproval",
-          "meaning_tr": "Şaşkınlık yaratmak, dikkat çekmek",
-          "in_context": "The sudden policy shift by the central bank raised eyebrows among foreign investors."
-        },
-        {
-          "phrase": "close the gap",
-          "type": "Collocation",
-          "meaning_en": "To reduce the distance or difference between two competitors or things",
-          "meaning_tr": "Arayı kapatmak, farkı azaltmak",
-          "in_context": "The local tech startup worked tirelessly all year to close the gap with industry leaders."
-        },
-        {
-          "phrase": "shed light on",
-          "type": "Phrasal Verb",
-          "meaning_en": "To help to explain a situation by providing new information",
-          "meaning_tr": "Işık tutmak, açıklığa kavuşturmak",
-          "in_context": "Recent forensic reports shed light on the mysterious circumstances surrounding the industrial accident."
         }
       ]
     }
