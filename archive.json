@@ -1,5 +1,219 @@
 [
   {
+    "date": "2027-01-01",
+    "content": {
+      "headline": "Günün Manşeti / Today's Front Page Headline",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Cumhurbaşkanı Erdoğan, MHP lideri Bahçeli'nin doğum gününü kutladı",
+            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ile MHP Genel Başkanı Devlet Bahçeli yeni yıl vesilesiyle bir telefon görüşmesi gerçekleştirerek gündemdeki konuları değerlendirdi. Görüşmenin yanı sıra Cumhurbaşkanı Erdoğan, MHP lideri Bahçeli'nin 79. doğum günü dolayısıyla anlamlı bir jest yaparak 79 kırmızı gülden oluşan özel bir buket gönderdi. İki lider arasındaki bu samimi diyalog, siyasi kulislerde ve kamuoyunda ittifakın güçlü bağlarının bir göstergesi olarak geniş yankı uyandırdı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+            "summary": "Recent polling data published by Politico highlights a striking contrast between Democratic and Republican primary voters regarding their candidate preferences. Democratic voters maintain an extensive and diverse list of strict deal-breakers on crucial policy issues, making consensus harder to reach. Meanwhile, Republican voters appear more unified and flexible, presenting fewer absolute conditions for their chosen candidates. This dynamic poses a significant strategic challenge for Democratic contenders trying to stand out in crowded primary races.",
+            "tr_note": "Demokrat seçmenlerin adaylar konusunda çok katı şartları olduğu, Cumhuriyetçilerin ise daha esnek davrandığı belirtiliyor."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "In New Year’s Address, Putin Thanks Russians for ‘Nationwide Support’ of War",
+            "summary": "In his traditional New Year's Eve televised address, Russian President Vladimir Putin expressed profound gratitude to citizens across the country for their unwavering support of the ongoing military campaign in Ukraine. He directed special praise toward Russian soldiers stationed at the front lines, hailing them as the true and courageous sons and daughters of the Fatherland. The speech served to reinforce official state narratives while rallying public morale amid prolonged international sanctions and conflict.",
+            "tr_note": "Putin, yeni yıl konuşmasında Rus halkına Ukrayna'daki savaşa verdikleri destekten ötürü teşekkür etti."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "Ukraine to get first Swedish combat jets in February",
+            "summary": "Ukrainian President Volodymyr Zelensky announced during his New Year's address that his country is scheduled to receive its first batch of advanced Swedish Gripen fighter jets in February. These multirole combat aircraft are specifically equipped to counter Russian glide bombs, which have caused massive destruction near front-line regions. Additionally, Kyiv is currently engaged in high-level diplomatic talks with the United States regarding the potential delivery of 100 new F-16 fighter jets.",
+            "tr_note": "Ukrayna'nın Şubat ayında İsveç'ten ilk Gripen savaş uçaklarını alacağı duyuruldu."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "How Democrats Win in 2028",
+            "summary": "The author argues that the Democratic Party's path to electoral success in future presidential cycles relies heavily on embracing economic populism combined with cultural moderation. By focusing on working-class financial concerns and stepping back from polarizing culture wars, Democrats can rebuild a broad, sustainable coalition. The essay contends that modern progressive politics must reconnect with everyday economic struggles to secure lasting political power.",
+            "tr_note": "Yazar, Demokratların gelecekteki seçimleri kazanması için ekonomik popülizme ve kültürel ölçülülüğe odaklanması gerektiğini savunuyor."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Britain’s pubs and churches could thrum with life again – if only the government let them",
+            "summary": "Columnist Simon Jenkins laments the continuous decline and closure of traditional British pubs and historic churches, which serve as vital community anchors. He argues that government neglect and heavy taxation are allowing these sacred and social spaces to remain dormant, effectively fueling loneliness across disparate populations. Reinvigorating these institutions, he suggests, is essential for binding communities together and preserving the social fabric of the UK.",
+            "tr_note": "Yazar Simon Jenkins, İngiltere'deki kilise ve pub'ların kapanmasının toplumsal yalnızlığı artırdığını belirtiyor."
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Ekonomik dengeler ve halkın alım gücü üzerine değerlendirmeler",
+            "summary": "Yazar, son dönemde artan enflasyon ve hayat pahalılığının dar gelirli vatandaşlar üzerindeki yıkıcı etkilerini ele alıyor. Ekonomik istikrarın sadece büyük şirketlerin karlarıyla değil, halkın günlük yaşamındaki refahla ölçülmesi gerektiği vurgulanıyor. Hükümetin atacağı adımların şeffaf ve kapsayıcı olması, sosyal adaletin sağlanması açısından kritik önem taşıdığı ifade ediliyor.",
+            "tr_note": ""
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Bakan Bayraktar: Petrol ve doğal gaz aramaları sürecek",
+            "summary": "Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, Türkiye'nin enerji bağımsızlığını artırmak amacıyla yurt içi ve yurt dışındaki petrol ve doğal gaz arama faaliyetlerinin hız kesmeden devam edeceğini açıkladı. Karadeniz ve Gabar'daki üretim projelerinin ülke ekonomisine katkısına değinen Bakan Bayraktar, yeni sondaj rotalarının da yakında netleşeceğini belirtti. Enerji maliyetlerini düşürmeyi hedefleyen bu stratejik hamleler, uzun vadeli cari açığın azaltılmasında kilit rol oynamaktadır.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "China court declares Evergrande’s main property unit bankrupt",
+            "summary": "A mainland Chinese court officially declared the primary property development subsidiary of China Evergrande bankrupt, marking a critical milestone in the nation's ongoing real estate crisis. This long-anticipated ruling follows years of debt defaults and financial restructuring efforts that ultimately failed to rescue the beleaguered developer. The legal bankruptcy process is expected to provide more clarity for creditors while severely impacting market confidence in China's broader property sector.",
+            "tr_note": "Çinli mahkemenin Evergrande'nin ana emlak birimini iflas ilan etmesi ülkenin emlak krizinde dönüm noktası oldu."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "summary": "In a sudden escalation of North American trade tensions, US President Donald Trump announced higher tariffs on automobile imports originating from Canada. Economic experts warn that these new levies threaten to severely disrupt the highly integrated automotive manufacturing supply chain across North America, which ranks as the second-largest in the world. Industry leaders fear increased production costs and potential job losses as retaliatory measures loom on the horizon.",
+            "tr_note": "Trump'ın Kanada'dan gelen otomobil tarifelerini artırması Kuzey Amerika'daki ticaret gerilimini tırmandırdı."
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Proforma Fatura Nedir Ve Nasıl Kesilir? Proforma Fatura Nasıl Düzenlenir",
+            "summary": "Ticari işlemlerde taraflar arasında güven sağlamak ve satış şartlarını önceden belirlemek amacıyla kullanılan proforma faturaların önemi her geçen gün artıyor. Şirketlerin büyük miktarlardaki mal alım satımlarında resmi fatura yerine düzenledikleri bu belge, fiyat teklifi ve mutabakat aracı olarak işlev görüyor. Uzmanlar, proforma faturanın hukuki bağlayıcılığı olmasa da ticari süreçlerin sağlıklı yürütülmesi için doğru düzenlenmesi gerektiğini vurguluyor.",
+            "tr_note": ""
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Trabzonspor Türk futbol tarihine geçecek dev teklifi reddetti!",
+            "summary": "Süper Lig'in iddialı ekiplerinden Trabzonspor, parmak ısırtan bir transfer gelişmesiyle gündeme geldi. Bordo-mavili kulüp, yükselen formuyla dikkat çeken yıldız futbolcusu Chibuike Nwaiwu için gelen astronomik transfer teklifini reddettiğini açıkladı. Yönetim, takımın sportif hedefleri doğrultusunda oyuncuyu kadroda tutma kararı alırken, bu hamle taraftarlar tarafından büyük takdirle karşılandı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Sergej Jakirovic açıkladı! Hull City'de Robinio Vaz kayıplara karıştı",
+            "summary": "Championship'te mücadele eden Hull City'de teknik direktör Sergej Jakirovic, genç forvet Robinio Vaz'ın uzun süredir antrenmanlara katılmadığını ve izini kaybettirdiğini duyurdu. 19 Aralık'tan bu yana kendisinden haber alınamadığını belirten tecrübeli çalıştırıcı, bu durumun takım içi disiplini olumsuz etkilediğini ifade etti. Kulüp yönetimi, Fransız futbolcunun absürt durumu hakkında yasal inceleme başlattı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+            "summary": "The highly anticipated New Year's Day horse racing meeting at Cheltenham, which boasted a completely sold-out crowd of 46,000 spectators, was abruptly cancelled. Organizers confirmed that heavy rain followed by sudden snow left the track severely waterlogged and unsafe for competition. This unfortunate weather-related abandonment represents a massive financial blow to the premier National Hunt racing venue.",
+            "tr_note": "Cheltenham'daki geleneksel yeni yıl yarışları yoğun yağış ve kar nedeniyle iptal edildi."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Bu filmler artık 'kamu malı' oldu: 2027'ye girince hepsinin telifi doldu",
+            "summary": "Telif hakları yasaları gereği, sinema tarihinin unutulmaz bazı klasikleri 1 Ocak 2027 itibarıyla kamu malı statüsüne geçti. Bu kapsamda Dracula, Frankenstein ve Charlie Chaplin'in başyapıtı Şehir Işıkları gibi eserler artık telifsiz olarak yeniden uyarlanabilecek ve izleyiciyle buluşabilecek. Sinema severler ve bağımsız yapımcılar, bu klasik hikayelerin modern yorumlarını yapmak için şimdiden hazırlıklara başladı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "The 52 must-see TV shows for 2027",
+            "summary": "The Guardian released its comprehensive annual preview highlighting the most anticipated television series scheduled to air throughout 2027. The curated list features returning global mega-hits, innovative experimental dramas, and exciting projects from celebrated creators like Michaela Coel and Charlie Brooker. Critics emphasize that the upcoming television landscape will heavily blend gripping narrative depth with daring visual experimentation to captivate audiences worldwide.",
+            "tr_note": "The Guardian gazetesi, 2027 yılında mutlaka izlenmesi gereken en iyi 52 televizyon dizisini sıraladı."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "Photography: An Obituary",
+            "summary": "In a provocative culture essay, critic Jason Farago examines how the rapid rise of artificial intelligence-generated images marks the greatest rupture in visual culture over the past two centuries. While dismissing many AI pictures as trite and dubious, he warns readers not to underestimate their transformative societal impact. The article reflects deeply on how technological automation is fundamentally redefining human creativity and the very definition of authentic photography.",
+            "tr_note": "Yazar Jason Farago, yapay zeka üretimi görsellerin görsel kültürde son 200 yılın en büyük kırılmasına yol açtığını savunuyor."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Twice’s Tzuyu announces departure from JYP Entertainment",
+            "summary": "K-pop sensation Tzuyu, a prominent member of the globally renowned girl group Twice, officially announced her departure from agency JYP Entertainment. Despite leaving her long-time management label, she reassured anxious fans worldwide that she remains fully committed to participating in future group activities. Industry analysts view this contractual shift as a common evolution for mature K-pop idols seeking greater personal autonomy.",
+            "tr_note": "K-pop grubu Twice'ın üyelerinden Tzuyu, JYP Entertainment'tan ayrıldığını ancak grup etkinliklerine devam edeceğini açıkladı."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "stand out",
+          "type": "Phrasal Verb",
+          "meaning_en": "To be easily noticed or superior to others",
+          "meaning_tr": "Öne çıkmak, dikkati çekmek",
+          "in_context": "Democratic candidates are trying to stand out in a crowded primary race."
+        },
+        {
+          "phrase": "deal-breaker",
+          "type": "Collocation",
+          "meaning_en": "A factor or issue that prevents an agreement or choice from being made",
+          "meaning_tr": "Kabul edilemez durum, vazgeçilmez şart",
+          "in_context": "Democratic voters have a long list of deal-breakers when choosing a candidate."
+        },
+        {
+          "phrase": "all options remain on the table",
+          "type": "Idiom",
+          "meaning_en": "Every possible course of action is still being considered",
+          "meaning_tr": "Tüm seçenekler masada durmakta",
+          "in_context": "Leaders stated that all options remain on the table regarding international security."
+        },
+        {
+          "phrase": "pull ahead",
+          "type": "Phrasal Verb",
+          "meaning_en": "To take the lead or move in front of competitors",
+          "meaning_tr": "Öne geçmek, farkı kapatmak",
+          "in_context": "US artificial intelligence models are starting to pull ahead of their global rivals."
+        },
+        {
+          "phrase": "elinin tersiyle itmek",
+          "type": "Idiom",
+          "meaning_en": "To reject something valuable or important carelessly",
+          "meaning_tr": "Gelen büyük bir teklifi veya şansı reddetmek",
+          "in_context": "Trabzonspor, yıldız oyuncusu için gelen dev teklifi elinin tersiyle itti."
+        },
+        {
+          "phrase": "waterlogged",
+          "type": "Collocation",
+          "meaning_en": "Saturated with water and unable to absorb any more",
+          "meaning_tr": "Suyla dolmuş, sular altında kalmış",
+          "in_context": "The racing track became completely waterlogged after heavy rain and snow."
+        },
+        {
+          "phrase": "public morale",
+          "type": "Collocation",
+          "meaning_en": "The overall emotional and mental condition of a population",
+          "meaning_tr": "Halkın genel moral durumu",
+          "in_context": "The presidential speech aimed to boost public morale during challenging times."
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-31",
     "content": {
       "headline": "Günün Manşeti / Global Conflicts, New Year Ceasefires, and Tech Transformation Shape the Agenda",
@@ -1247,204 +1461,6 @@
           "meaning_en": "to create the circumstances for something to happen",
           "meaning_tr": "zemin hazırlamak, yol açmak",
           "in_context": "New technological investments pave the way for future growth."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-25",
-    "content": {
-      "headline": "Günün Manşeti / Holiday Travel Chaos and Global Political Tensions",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Torunu 'Cuma günü ne yapıyorsun?' diye sordu! 87 yaşındaki dedenin unutamayacağı yolculuk",
-            "summary": "Bursa'da yaşayan 30 yaşındaki pilot Enis Arslanoğlu, 87 yaşındaki dedesi Şükrü Ar'a unutulmaz bir sürpriz yaparak onu uçakla Bursa'dan Konya'ya götürdü. İlk kez küçük bir uçakla seyahat eden 87 yaşındaki Şükrü Ar'ın heyecanı ve torunuyla yaşadığı gurur dolu anlar sosyal medyada büyük ilgi gördü. Hava trafik kontrol kulesi ile yapılan samimi ve duygusal konuşmalar izleyenlerin yüreğine dokundu. Bu anlamlı ve neşeli yolculuk, aile bağlarının gücünü bir kez daha gözler önüne serdi.",
-            "tr_note": ""
-          },
-          {
-            "origin": "ABD",
-            "source": "Politico",
-            "lang": "en",
-            "title": "Poll: Americans are all over the place on who should run in 2028",
-            "summary": "A brand new POLITICO poll reveals that American voters are heavily divided regarding their preferred candidates for the upcoming 2028 presidential election. Figures like JD Vance and Kamala Harris currently top their respective fields, reflecting existing party lines. However, significant internal splits emerge among voters based on whether they prioritize winning elections or maintaining strict ideological purity. These findings suggest that both major political parties face complicated nomination battles ahead as they try to bridge internal ideological gaps.",
-            "tr_note": "ABD'de 2028 başkanlık seçimleri için yapılan yeni bir anket, seçmenlerin aday tercihleri konusunda büyük ölçüde bölünmüş durumda olduğunu gösteriyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-            "summary": "Pope Francis has publicly prayed for the 'peace of Christmas' as a temporary 48-hour ceasefire agreed between Russia and Ukraine appears to be largely holding across the front lines. The pontiff's encouraging comments come during a fragile holiday pause in hostilities that has offered brief relief to weary troops and civilians alike. Despite the ongoing diplomatic tensions, both sides have generally respected the short-term truce. Observers remain cautious about whether this brief humanitarian window could potentially lead to longer-lasting peace talks.",
-            "tr_note": "Papa Franciscus, Rusya ve Ukrayna arasındaki geçici ateşkesin büyük ölçüde sürmesi üzerine Noel barışı için dua etti."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Putin Slams Regional Officials Over Heat, Water Outage in Freezing Arctic Town",
-            "summary": "Russian President Vladimir Putin harshly criticized regional government officials following a severe emergency utilities outage in the freezing Arctic town of Dudinka. With winter temperatures consistently plunging well below minus 20 degrees Celsius, residents were left without proper heating and running water. Putin strongly suggested that the crisis was caused by sheer administrative negligence and poor infrastructure management. The federal government has since stepped in to demand immediate corrective actions and accountability from local leaders.",
-            "tr_note": "Rusya Devlet Başkanı Putin, donar soğuktaki Arktik kasabası Dudinka'da yaşanan altyapı arızası ve kesintiler nedeniyle yerel yetkilileri sert bir şekilde eleştirdi."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Yılın son günlerinde ekonomik beklentiler ve piyasa gerçekleri",
-            "summary": "Yazar, yılın son çeyreğinde yaşanan ekonomik dalgalanmaları ve enflasyonun vatandaşın cebindeki etkilerini kapsamlı bir şekilde ele alıyor. Piyasardaki belirsizliklerin orta sınıfı nasıl zor durumda bıraktığını rakamlarla açıklayan köşe yazısı, ekonomik istikrar için kalıcı reformların şart olduğunu vurguluyor. Özellikle küçük esnafın ve emeklilerin artan yaşam maliyetleri karşısında yalnız bırakıldığına dikkat çekiliyor. Yazının sonunda, yeni yılda uygulanacak mali politikaların halkın refahını doğrudan etkileyeceği belirtiliyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope",
-            "summary": "Jonathan Freedland reflects on a tumultuous year where several major populist figures and controversial leaders faced unexpected electoral defeats around the globe. The author argues that despite numerous geopolitical crises, democratic resilience managed to surprise many pessimistic observers. Populist movements suffered noticeable setbacks in places like Serbia and Brazil, proving that political accountability still exists. Ultimately, the column offers a cautiously optimistic perspective on the future of international democracy as the festive season approaches.",
-            "tr_note": "Yazar Jonathan Freedland, 2026 yılının popülist liderler için bir hesaplaşma yılı olduğunu ve demokrasinin umut vadettiğini savunuyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "Trump Is Helping Exactly One Type of Struggling American",
-            "summary": "This opinion piece critiques current agricultural subsidy policies and argues that federal safety nets disproportionately benefit massive corporate farms rather than genuinely struggling independent smallholders. The author explains how farm subsidies have evolved into a bottomless resource pool that rewards scale over sustainability. By analyzing recent legislative trends, the essay highlights the urgent need for a complete overhaul of rural economic support systems. Without targeted reform, taxpayer money will continue flowing primarily to major agricultural conglomerates.",
-            "tr_note": "Bu köşe yazısı, mevcut tarımsal destek politikalarının küçük çiftçilerden ziyade büyük tarım şirketlerine yarar sağladığını eleştiriyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Şirket Adres Değişikliği Nasıl Ve Nereden Yapılır? Gerekli Belgeler",
-            "summary": "Ticari işletmelerin çeşitli nedenlerle iş yerlerini farklı il veya bölgelere taşıması durumunda yerine getirmesi gereken yasal yükümlülükler detaylıca anlatılıyor. Mersis sistemi üzerinden yapılması zorunlu olan bildirimlerin zamanında yapılmaması, şirketlerin ciddi idari yaptırımlarla karşılaşmasına yol açabilir. Özellikle il dışı taşınma süreçlerinde hazırlanması gereken evraklar ve izlenmesi gereken idari adımlar rehber niteliğinde derlendi. İş dünyasının hukuki süreçlerde sorun yaşamaması için bu bildirimlerin titizlikle takip edilmesi öneriliyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Core inflation in Japan’s capital accelerates, cements case for more BOJ hikes",
-            "summary": "Core consumer price inflation in Tokyo has accelerated faster than expected in December, putting further pressure on the central bank. Financial analysts note that this sustained inflationary trend firmly cements the case for additional interest rate hikes by the Bank of Japan in the near future. As wages and corporate pricing behaviors shift, Japan is slowly moving away from decades of deflationary stagnation. Investors are closely monitoring these economic indicators to anticipate upcoming monetary policy adjustments.",
-            "tr_note": "Tokyo'da temel enflasyonun hızlanması, Japonya Merkez Bankası'nın yeni faiz artışları yapma ihtimalini güçlendiriyor."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "US and China agree to extend trade truce by six months",
-            "summary": "The United States and China have officially agreed to extend their ongoing trade truce for another six months, avoiding an immediate escalation of tariffs. This diplomatic extension provides a temporary breathing room for global supply chains and international stock markets. However, the agreement comes amid rising concerns as Washington contemplates introducing stricter semiconductor export restrictions. Beijing has openly criticized these potential chip controls, keeping underlying economic tensions alive between the two superpowers.",
-            "tr_note": "ABD ve Çin, tarifelerin artmasını önlemek amacıyla ticaret ateşkesini altı ay süreyle uzatma konusunda anlaşmaya vardılar."
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Dünya şampiyonu judocunun hedefi Los Angeles’ta altın madalya",
-            "summary": "Zonguldak’ta yaşayan milli judocu Tuana Gülenay, Özbekistan'da düzenlenen Dünya Gençler Judo Şampiyonası'nda altın madalya kazanarak büyük bir başarıya imza attı. Final müsabakasında Rus rakibi Kristina Konovalova'yı mağlup eden genç sporcu, ülkemize dünya şampiyonluğu getirdi. Elde ettiği bu önemli derecenin ardından büyük bir gurur yaşadığını belirten Gülenay, asıl büyük hedefinin 2028 Los Angeles Olimpiyatları'nda da altın madalya kazanmak olduğunu ifade etti. Antrenörleri ve spor camiası genç yeteneğin başarısını kutluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
-            "summary": "YouTuber-turned-boxer Jake Paul suffered a devastating, brutal knockout defeat against Cédric Doumbé during a high-profile boxing event in Dubai. The spectacular sixth-round knockout has left Paul's professional boxing career at a major crossroads, questioning his ability to compete against elite fighters. Several prominent sports figures, including legendary boxer Anthony Joshua, watched the dramatic finish live from ringside. Critics and fans alike are now intensely debating the future trajectory and seriousness of celebrity boxing matches.",
-            "tr_note": "YouTuber'dan boksöre dönüşen Jake Paul, Dubai'deki maçta Cédric Doumbé karşısında aldığı ağır nakavt sonrasında kariyerinin dönüm noktasına geldi."
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Tribe out of tour after Christmas Eve eye surgery",
-            "summary": "English cricketer Asa Tribe has been officially ruled out of the remaining Test matches on the South Africa tour. The talented batter had to undergo emergency eye surgery on Christmas Eve following a non-contagious medical condition. Medical staff confirmed that while the procedure was successful, he must remain hospitalized in Johannesburg for proper monitoring and recovery. This unfortunate sudden absence is a significant tactical blow to England's batting lineup for the remainder of the series.",
-            "tr_note": "İngiliz kriketçi Asa Tribe, Noel arifesinde geçirdiği göz ameliyatı sebebiyle Güney Afrika turunun kalan kısmından çıkarıldı."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "500 yıllık İznik çinileri ait olduğu topraklara dönüyor",
-            "summary": "Kültür ve Turizm Bakanlığının yürüttüğü uluslararası kaçakçılıkla mücadele operasyonları meyvelerini vermeye devam ediyor. Yıllar önce yasa dışı yollarla yurt dışına kaçırılan 500 yıllık tarihi İznik çinileri, ABD'deki müzelerden ve koleksiyonlardan teslim alınarak Türkiye'ye getiriliyor. Ülke tarihinin en önemli sanat eserlerinden biri olan bu çiniler, kendi topraklarında sergilenmek üzere müzelere yerleştirilecek. Uzmanlar, kültürel mirasın korunması ve iadesi adına bu gelişmenin çok büyük bir diplomatik ve kültürel başarı olduğunu vurguluyor.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-            "summary": "The highly anticipated, big-budget television adaptation of Harry Potter and the Philosopher's Stone has officially premiered to widespread critical acclaim. With massive production values and extensive auditions taking years to complete, the new series delivers a deeply magical experience that surpasses the original films for many viewers. Critics have praised its faithful storytelling, stunning visual effects, and stellar young cast that successfully brings J.K. Rowling's universe back to life. Fans worldwide are already celebrating this ambitious television milestone.",
-            "tr_note": "Harry Potter'ın yeni televizyon uyarlaması, büyük bütçesi ve büyüleyici atmosferiyle izleyicilerden ve eleştirmenlerden tam not aldı."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Cinema revival: 2026 was box office’s best year of the decade",
-            "summary": "The global movie theater industry experienced a remarkable cultural renaissance, with box office revenues for 2026 marking the highest figures of the decade. According to official data released by Cinema United, enthusiastic Gen Z audiences played a massive role in driving this cinematic revival. Diverse film lineups, improved theatrical experiences, and community-driven moviegoing trends successfully lured younger generations away from streaming platforms. Industry executives are celebrating this unexpected return to communal cinema culture.",
-            "tr_note": "2026 yılı, özellikle Z kuşağının sinemalara akın etmesiyle sinema sektörü için son on yılın en iyi gişe yılı oldu."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "all over the place",
-          "type": "Idiom",
-          "meaning_en": "Disorganized, confused, or wildly varying",
-          "meaning_tr": "Dağınık, kafası karışık veya çok farklı görüşlere sahip",
-          "in_context": "Voters are all over the place on who should run in the next election."
-        },
-        {
-          "phrase": "largely holding",
-          "type": "Collocation",
-          "meaning_en": "Remaining mostly effective or stable despite minor issues",
-          "meaning_tr": "Büyük ölçüde yürürlükte kalmak / sürmek",
-          "in_context": "The temporary ceasefire between the two countries is largely holding."
-        },
-        {
-          "phrase": "at a crossroads",
-          "type": "Idiom",
-          "meaning_en": "At a critical point where a vital decision must be made",
-          "meaning_tr": "Kritik bir dönemeçte olmak",
-          "in_context": "His professional sports career is now at a major crossroads."
-        },
-        {
-          "phrase": "bottomless cookie jar",
-          "type": "Idiom",
-          "meaning_en": "An endless source of money or resources that can be taken from",
-          "meaning_tr": "Tükenmek bilmeyen kaynak / para havuzu",
-          "in_context": "Agricultural subsidies have unfortunately become a bottomless cookie jar."
-        },
-        {
-          "phrase": "breathing room",
-          "type": "Collocation",
-          "meaning_en": "A period of time allowing someone to recover or prepare",
-          "meaning_tr": "Nefes alacak alan / rahatlama fırsatı",
-          "in_context": "The trade truce extension provides temporary breathing room for markets."
-        },
-        {
-          "phrase": "ruled out",
-          "type": "Phrasal Verb",
-          "meaning_en": "To eliminate, exclude, or declare someone unable to participate",
-          "meaning_tr": "Hariç tutmak / listeden çıkarmak / oynamasına imkan kalmamak",
-          "in_context": "The talented batter was ruled out of the remaining Test series."
-        },
-        {
-          "phrase": "brought to life",
-          "type": "Collocation",
-          "meaning_en": "To make something vivid, real, or active",
-          "meaning_tr": "Canlandırmak / hayat vermek",
-          "in_context": "The new television series successfully brought the magical universe to life."
         }
       ]
     }
