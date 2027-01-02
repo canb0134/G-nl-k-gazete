@@ -1,5 +1,227 @@
 [
   {
+    "date": "2027-01-02",
+    "content": {
+      "headline": "Küresel Gelişmeler ve Yeni Yılın İlk Gündemi / Global Developments and the First Agenda of the New Year",
+      "read_time": "5 min read",
+      "sections": {
+        "politics": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Türkiye'den İran'daki vatandaşlara güvenlik uyarısı: Askeri alanlardan uzak durun",
+            "summary": "Türkiye'nin Tahran Büyükelçiliği, İran'daki güvenlik durumunun ardından ülkede bulunan Türk vatandaşları için kapsamlı bir uyarı yayımladı. Yapılan resmi açıklamada vatandaşların güvenli bölgelerde kalmaları, askeri tesisler ve kritik alanlardan kesinlikle uzak durmaları istendi. Ayrıca zorunlu olmadıkça seyahat edilmemesi ve ev dışına çıkılmaması gerektiği vurgulandı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "Politico",
+            "lang": "en",
+            "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+            "summary": "Recent polling data indicates a significant strategic difference between the two major American political parties regarding primary voters. Democratic voters tend to hold numerous strict policy conditions that can disqualify a candidate in their eyes. Meanwhile, Republican voters demonstrate more flexibility and unity behind their standard-bearers without such rigid demands. This dynamic creates unique challenges for Democratic candidates aiming to build a broad coalition during primary elections.",
+            "tr_note": "ABD'deki yeni anket sonuçları, Demokrat seçmenlerin adaylar konusunda çok daha katı şartları olduğunu, Cumhuriyetçilerin ise daha esnek davrandığını ortaya koyuyor."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "What we know about US and Israel's latest strikes on Iran",
+            "summary": "United States and Israeli military forces launched coordinated missile and drone strikes against multiple targets inside Iran. American officials confirmed deploying powerful non-nuclear munitions, escalating regional tensions dramatically. Analysts warn that this aggressive military action could trigger retaliatory measures across the Middle East. Lawmakers in various countries have expressed deep concern over the sudden intensification of hostilities.",
+            "tr_note": "ABD ve İsrail'in İran'a yönelik düzenlediği ortak hava saldırıları ve kullanılan güçlü mühimmatlar, Orta Doğu'daki gerilimi doruk noktasına çıkardı."
+          },
+          {
+            "origin": "Rusya",
+            "source": "The Moscow Times",
+            "lang": "en",
+            "title": "In New Year’s Address, Putin Thanks Russians for ‘Nationwide Support’ of War",
+            "summary": "Russian President Vladimir Putin delivered his traditional New Year address, focusing heavily on the ongoing military conflict in Ukraine. He expressed deep gratitude to the Russian population for their steadfast nationwide support of the armed forces. Special praise was directed at soldiers fighting on the front lines, whom he described as the true heroes of the fatherland. The speech aimed to rally domestic morale as the prolonged military campaign enters another year.",
+            "tr_note": "Rusya Devlet Başkanı Putin, yeni yıl konuşmasında Ukrayna'daki savaşa verilen ulusal desteğe teşekkür ederek cephedeki askerleri övdü."
+          },
+          {
+            "origin": "Çin & Asya",
+            "source": "South China Morning Post (SCMP)",
+            "lang": "en",
+            "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
+            "summary": "Facing strategic challenges in the Indo-Pacific region, the United States is actively collaborating with Asian allies to resolve manufacturing bottlenecks. Washington aims to integrate regional industrial networks to boost weapons and munitions production capabilities. By deepening supply chain cooperation with partners near China, the US military hopes to ensure long-term operational readiness. This industrial integration represents a major shift in American defense planning across Asia.",
+            "tr_note": "ABD, Çin'e karşı stratejik üstünlük sağlamak ve silah üretimindeki açıklarını kapatmak için Asya-Pasifik'teki müttefikleriyle endüstriyel iş birliğini artırıyor."
+          }
+        ],
+        "opinion": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Yılın İlk Günlerinde Ekonomik Beklentiler ve Zam Fırtınası",
+            "summary": "Yazar, yeni yılın ilk günleriyle birlikte ardı ardına gelen zamların vatandaşın bütçesini nasıl sarstığını ele alıyor. Enflasyon baskısının sadece dar gelirliyi değil, tüm toplumsal kesimleri etkilediğini vurgulayan köşe yazısı, ekonomik istikrar için kalıcı reformların şart olduğunu savunuyor. Hükümetin mali politikalarının yakından izlenmesi gerektiği belirtiliyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "How Democrats Can Win in 2028",
+            "summary": "The editorial board writer argues that the future electoral success of the Democratic Party relies on a strategic shift toward economic populism. Rather than focusing solely on niche cultural debates, Democrats must connect directly with working-class voters' financial concerns. The essay emphasizes that pairing strong economic policies with cultural moderation will help rebuild a winning national coalition. Learning from recent defeats is presented as an essential step for future political viability.",
+            "tr_note": "Yazara göre Demokrat Parti'nin 2028'de kazanması için kültürel tartışmalardan ziyade halkın ekonomik sorunlarına odaklanması şart."
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "There’s a 70% likelihood of a global pandemic in the next 25 years. Are we prepared for it?",
+            "summary": "Public health expert Devi Sridhar warns that the international community remains inadequately prepared for future health crises. Citing recent alarming cases of infectious diseases like MERS, the author stresses that lessons from the COVID-19 pandemic must be applied immediately. Governments are urged to invest heavily in global surveillance networks and vaccine research. Complacency among world leaders could lead to catastrophic consequences within the next few decades.",
+            "tr_note": "Uzmanlar, önümüzdeki 25 yıl içinde yeni bir küresel salgın riskinin oldukça yüksek olduğunu belirterek ülkelerin şimdiden hazırlık yapması gerektiğini vurguluyor."
+          }
+        ],
+        "economy": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Aralık ayı zam ve indirim şampiyonları belli oldu",
+            "summary": "İstanbul Ticaret Odası (İTO), aralık ayında İstanbul genelinde perakende fiyatı en çok artan ve azalan maddeleri kamuoyuyla paylaştı. Açıklanan verilere göre özellikle gıda ve kış giyim kalemlerindeki artışlar dikkat çekti. Vatandaşların alım gücünün, yıl sonu fiyat ayarlamalarıyla birlikte nasıl etkilendiği raporun detaylarında yer aldı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "Energy bills rise for millions as price cap jumps by 26%",
+            "summary": "Millions of households face a significant increase in their monthly utility expenses as the national energy price cap rises sharply by 26 percent. While colder weather drives up heating demands across the country, government officials announced a modest financial support payment for vulnerable homes. Consumer advocacy groups warn that these surging costs will severely strain household budgets during the winter months. Energy companies are under pressure to offer flexible payment plans to struggling customers.",
+            "tr_note": "Enerji tavan fiyatlarındaki yüzde 26'lık artış milyonlarca hanenin faturalarını kabartırken, uzmanlar kış aylarında bütçelerin zorlanacağı konusunda uyarıyor."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Retail investors pour $7.7b into Singapore stocks in 2026",
+            "summary": "Individual retail investors showed remarkable confidence in the local financial market by injecting a substantial 7.7 billion dollars into Singapore stocks. This represents the highest investment volume since 2020 and nearly triples the figures recorded in the previous year. Market analysts attribute this surge to stable economic growth and attractive dividend yields offered by major local corporations. Such robust retail participation strengthens the overall liquidity of the exchange.",
+            "tr_note": "Küresel ekonomik belirsizliklere rağmen Singapurlu bireysel yatırımcılar geçen yıl yerel borsaya milyarlarca dolarlık yatırım yaptı."
+          },
+          {
+            "origin": "Avrupa",
+            "source": "Politico Europe",
+            "lang": "en",
+            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+            "summary": "The United States administration decided to implement higher tariffs on Canadian automotive imports, marking a notable escalation in regional trade tensions. Industry experts caution that these levies will severely disrupt the highly integrated North American supply chain. Automakers on both sides of the border are scrambling to adjust their manufacturing and logistical strategies to mitigate financial losses. Political leaders in Ottawa have strongly condemned the trade barrier measures.",
+            "tr_note": "ABD'nin Kanada'dan gelen otomotiv ürünlerine ek vergiler getirmesi, iki ülke arasındaki ticari ilişkileri ve tedarik zincirini olumsuz etkiliyor."
+          }
+        ],
+        "sports": [
+          {
+            "origin": "Türkiye",
+            "source": "Hürriyet",
+            "lang": "tr",
+            "title": "Hakan Çalhanoğlu imzalıyor! İndirimi kabul etti",
+            "summary": "A Milli Futbol Takımı'nın başarılı kaptanı ve Inter forması giyen Hakan Çalhanoğlu, İtalyan kulübüyle olan sözleşmesini yenilemeye hazırlanıyor. Yıldız futbolcunun kulüpte kalabilmek adına maaşında belirli bir indirimi kabul ettiği ifade edildi. Taraftarlar arasında memnuniyet yaratan bu anlaşmanın kısa süre içinde resmi olarak duyurulması bekleniyor.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "Rafael Benítez makes shock return as Ipswich manager",
+            "summary": "Experienced manager Rafael Benítez has made a surprise return to football management by taking charge of Ipswich Town. He signed a long-term contract that will keep him at the club until the summer of 2029. The board hopes his tactical expertise and proven track record will help steer the team away from relegation trouble. Supporters have expressed cautious optimism about this high-profile managerial appointment.",
+            "tr_note": "Deneyimli teknik direktör Rafael Benítez, sürpriz bir karar alarak Ipswich Town'ın yeni menajeri oldu."
+          },
+          {
+            "origin": "Küresel",
+            "source": "BBC News",
+            "lang": "en",
+            "title": "My family received death threats - Calvert-Lewin",
+            "summary": "Striker Dominic Calvert-Lewin opened up about the severe abuse he and his family endured following his departure from Everton. He revealed that angry supporters crossed ethical boundaries by sending alarming death threats during the turbulent transfer period. The player stressed the urgent need for better online and physical security measures to protect athletes from hostile fans. Football authorities have reiterated their zero-tolerance policy toward harassment and abuse.",
+            "tr_note": "Futbolcu Dominic Calvert-Lewin, eski kulübünden ayrıldıktan sonra ailesinin ölüm tehditleri aldığını belirterek güvenlik önlemlerinin artırılmasını istedi."
+          }
+        ],
+        "culture": [
+          {
+            "origin": "Türkiye",
+            "source": "Sözcü",
+            "lang": "tr",
+            "title": "Ajda Pekkan yeni yıla hızlı başladı: 2027'nin ilk gününde yeni şarkısını yayınladı",
+            "summary": "Türk pop müziğinin Süperstar'ı Ajda Pekkan, müzikseverlere yeni yılın ilk gününde sürpriz yaparak yeni şarkısını dinleyicilerle buluşturdu. Sosyal medyada büyük yankı uyandıran parça kısa sürede müzik listelerinde üst sıralara tırmandı. Sanatçının enerjisi ve sahne performansları hayranları tarafından yine tam not aldı.",
+            "tr_note": ""
+          },
+          {
+            "origin": "Birleşik Krallık",
+            "source": "The Guardian",
+            "lang": "en",
+            "title": "The Traitors review – the nation’s favourite bloodsport is back",
+            "summary": "The popular reality television show 'The Traitors' returned to television screens, captivating millions of viewers across the nation. Hosted by Claudia Winkleman, the psychological game features a fresh batch of contestants facing intense challenges in a Scottish castle. Critics praised the engaging blend of strategy, deception, and dramatic suspense that makes the show a cultural phenomenon. Audiences have quickly started discussing every twist and turn on social media.",
+            "tr_note": "Ünlü yarışma programı 'The Traitors', yeni sezonuyla izleyicilerden büyük ilgi görürken psikolojik gerilim dolu anlarıyla yine gündem yarattı."
+          },
+          {
+            "origin": "ABD",
+            "source": "The New York Times",
+            "lang": "en",
+            "title": "8 Things Our Critics Are Looking Forward to in 2027",
+            "summary": "Cultural critics from the prominent newspaper highlighted the most anticipated artistic events and projects for the upcoming year. The curated list includes major theatrical adaptations, innovative museum gallery openings, and experimental stage performances. These cultural highlights aim to guide art enthusiasts through a diverse schedule of creative exhibitions. The preview underscores a vibrant recovery and evolution within the global arts sector.",
+            "tr_note": "New York Times eleştirmenleri, önümüzdeki yıl sanat dünyasında merakla beklenen sekiz önemli kültürel etkinliği ve projeyi seçti."
+          },
+          {
+            "origin": "Asya-Pasifik",
+            "source": "The Straits Times",
+            "lang": "en",
+            "title": "Like The Sun In Your Hand drenches colonial Singapore in radiant sexuality",
+            "summary": "Singaporean author O Thiam Chin's latest literary work explores complex themes of queer desire and identity within the historical context of 1915 colonial Singapore. The novel offers readers a vivid window into marginalized lives during a rigidly structured era. Literary critics have commended the book for its evocative prose and courageous storytelling. It has quickly become a notable title in contemporary Southeast Asian literature.",
+            "tr_note": "Singapurlu yazar O Thiam Chin'in yeni romanı, 1915 dönemi Singapur'unda eşcinsel arzuları ve sömürge yaşamını edebi bir dille ele alıyor."
+          }
+        ]
+      },
+      "expressions": [
+        {
+          "phrase": "crack down on",
+          "type": "Phrasal Verb",
+          "meaning_en": "To take severe measures against something or someone",
+          "meaning_tr": "Sıkı önlem almak, üzerine gitmek",
+          "in_context": "Governments need to crack down on illegal activities to maintain public safety."
+        },
+        {
+          "phrase": "stem from",
+          "type": "Phrasal Verb",
+          "meaning_en": "To originate from or be caused by something",
+          "meaning_tr": "Kaynaklanmak, -den ileri gelmek",
+          "in_context": "Most modern economic challenges stem from global supply chain disruptions."
+        },
+        {
+          "phrase": "bring about",
+          "type": "Phrasal Verb",
+          "meaning_en": "To cause something to happen",
+          "meaning_tr": "Sebep olmak, meydana getirmek",
+          "in_context": "The new policies aim to bring about positive changes in the education system."
+        },
+        {
+          "phrase": "economic populism",
+          "type": "Collocation",
+          "meaning_en": "Political approach that appeals to the economic interests of ordinary people",
+          "meaning_tr": "Ekonomik popülizm",
+          "in_context": "Many political parties are adopting economic populism to attract working-class voters."
+        },
+        {
+          "phrase": "public health crisis",
+          "type": "Collocation",
+          "meaning_en": "An event that seriously threatens the health of a population",
+          "meaning_tr": "Halk sağlığı kriz",
+          "in_context": "Experts warn that poor sanitation can easily trigger a public health crisis."
+        },
+        {
+          "phrase": "sharp increase",
+          "type": "Collocation",
+          "meaning_en": "A sudden and significant rise in amount or level",
+          "meaning_tr": "Keskin artış, ani yükseliş",
+          "in_context": "Consumers experienced a sharp increase in electricity and gas bills this winter."
+        },
+        {
+          "phrase": "tip of the iceberg",
+          "type": "Idiom",
+          "meaning_en": "A small visible part of a much larger problem or situation",
+          "meaning_tr": "Buz dağının görünen yüzü",
+          "in_context": "These recent scandals are just the tip of the iceberg regarding corporate corruption."
+        }
+      ]
+    }
+  },
+  {
     "date": "2027-01-01",
     "content": {
       "headline": "Günün Manşeti / Today's Front Page Headline",
@@ -1255,212 +1477,6 @@
           "meaning_en": "To reveal or make something known publicly after it was hidden",
           "meaning_tr": "Ortaya çıkarmak, gün yüzüne çıkarmak",
           "in_context": "Recent investigative journalism reports brought to light serious security flaws in digital banking."
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-26",
-    "content": {
-      "headline": "Günün Manşeti / Ukraine Conflict Resumes and Turkey Prepares for New Regulations",
-      "read_time": "5 min read",
-      "sections": {
-        "politics": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Uludağ’da telesiyej arızası: Mahsur kalanlar var! Kurtarma çalışması başlatıldı",
-            "summary": "Uludağ'da meydana gelen teknik bir arıza nedeniyle telesiyejde mahsur kalan 76 tatilciyi kurtarmak için geniş çaplı bir operasyon başlatıldı. İçişleri Bakanlığı koordinasyonunda yürütülen çalışmalar sonucunda şu ana kadar çok sayıda vatandaş güvenli bir şekilde tahliye edildi. Ekipler, mahsur kalan diğer vatandaşların kurtarılması için havadan ve karadan çalışmalarını aralıksız sürdürüyor. Yaşanan olay, kış turizm merkezlerindeki güvenlik ve denetim önlemlerinin önemini bir kez daha gözler önüne serdi.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "5 gün sonra başlıyor: 81 ilde yemek ve market siparişleri tehlikede",
-            "summary": "Türkiye genelinde yemek ve market teslimatları yapan yüz binlerce motokuryeyi ilgilendiren kritik bir dönemece girildi. Yeni düzenlemeler ve artan maliyetler nedeniyle kurye sektörü büyük bir ekonomik baskı altında kalmaya hazırlanıyor. Sektör temsilcileri, 81 ilde verilecek hizmetlerin aksayabileceği konusunda yetkilileri ve tüketicileri uyarıyor. Önümüzdeki günlerde alınacak önlemler, hem çalışanların haklarını hem de lojistik sektörü dengelerini yakından etkileyecek.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-            "summary": "Following the conclusion of a temporary ceasefire agreement, Russian military forces have resumed widespread missile strikes across multiple Ukrainian cities. Officials in Kyiv reported casualties and significant infrastructure damage, emphasizing the fragile nature of regional security. Attacks were similarly documented in key strategic locations including Zaporizhzhia and Odessa. International observers warn that the breakdown of talks will likely lead to an escalation in winter hostilities.",
-            "tr_note": "Ateşkesin sona ermesinin ardından Rusya'nın Ukrayna genelinde yeniden hava saldırılarına başlaması küresel endişeleri artırdı."
-          },
-          {
-            "origin": "Rusya",
-            "source": "The Moscow Times",
-            "lang": "en",
-            "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
-            "summary": "Russian authorities have officially announced plans to draft nearly 286,000 new military recruits throughout the upcoming year. This figure represents a notable numerical increase compared to the previous year's conscription targets. Government officials continue to maintain that the expanding military draft is part of routine defense administration rather than linked to ongoing conflicts. Meanwhile, regional analysts closely monitor the domestic and geopolitical implications of these large-scale recruitment drives.",
-            "tr_note": "Rusya Devlet Başkanı Putin'in 2027 yılı için 286 binden fazla yeni askeri alım emri vermesi dikkat çekti."
-          },
-          {
-            "origin": "Çin & Asya",
-            "source": "South China Morning Post (SCMP)",
-            "lang": "en",
-            "title": "Hong Kong’s Muslims call for more mosques as small but significant population grows",
-            "summary": "The expanding Muslim community in Hong Kong is increasingly advocating for the establishment of new places of worship and religious schools. Current facilities, often tucked away in discreet industrial buildings, struggle to accommodate the growing number of faithful residents. Community leaders emphasize that better infrastructure is essential to support cultural integration and religious freedom. Local authorities are facing mounting calls to address these spatial shortages in densely populated urban districts.",
-            "tr_note": "Hong Kong'daki Müslüman nüfusun artmasıyla birlikte yeni camiler ve ibadet alanları için çağrılar yükseliyor."
-          }
-        ],
-        "opinion": [
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "Forget the seven-year itch: 20 years is the real danger zone for a marriage",
-            "summary": "Recent demographic and statistical data suggest that the traditional seven-year itch in long-term relationships has been superseded by a twenty-year glitch. Relationship experts analyze how evolving societal pressures, changing family dynamics, and mid-life transitions impact marital longevity. The author offers practical advice on navigating these prolonged phases of psychological distance and rediscovering connection. Ultimately, the essay highlights that resilience and open communication remain vital for sustaining decades-long partnerships.",
-            "tr_note": "Yazar, evliliklerdeki kriz döneminin artık 7 yıldan 20 yıla kaydığını istatistiksel verilerle inceliyor."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "Socialism Is Bad. Young Americans Need to Be Told Why.",
-            "summary": "This opinion piece explores the significant generational shift in how younger Americans perceive capitalist economic systems versus socialist models. The author argues that educational institutions and cultural leaders have failed to adequately articulate the historical pitfalls of centralized economies. Without a clear understanding of past economic failures, younger demographics increasingly view alternative ideologies with uncritical optimism. The commentary calls for renewed public discourse on the fundamental merits of free-market principles.",
-            "tr_note": "Yazar, genç Amerikalıların kapitalizme bakış açısındaki değişimi ele alarak ekonomik sistemlerin daha iyi anlatılması gerektiğini savunuyor."
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI",
-            "summary": "Leading newspaper cartoonists reflect upon a tumultuous year dominated by political turbulence, shifting prime ministers, and emerging technological threats. Through satirical imagery and sharp artistic commentary, they capture the public mood regarding artificial intelligence and controversial political figures. The essay underscores the essential role of political satire in holding power to account during uncertain times. Readers are treated to a visual retrospective of the most memorable artistic takes on global events.",
-            "tr_note": "Gazete çizerleri, yapay zeka ve siyasi çalkantılarla dolu geçen bir yılı mizahi bir perspektifle değerlendiriyor."
-          }
-        ],
-        "economy": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Cumhuriyet tarihinin en kapsamlı tarım sayımı tamamlandı: Sonuçlar ne zaman açıklanacak?",
-            "summary": "Türkiye İstatistik Kurumu (TÜİK) ve Tarım ve Orman Bakanlığı iş birliğiyle yürütülen Cumhuriyet tarihinin en büyük tarım sayımı başarıyla tamamlandı. Ülke genelindeki tarımsal potansiyeli, üretici profillerini ve arazi kullanım yapılarını güncelleyen bu çalışmanın sonuçları büyük bir merakla bekleniyor. Elde edilen verilerin, gelecekteki tarım politikalarının şekillenmesinde stratejik bir rol oynaması öngörülüyor. Bakanlık yetkilileri, kapsamlı raporun yak kamuoyu ile paylaşılacağını duyurdu.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "China warns of global economic chaos over US chip law",
-            "summary": "Chinese officials have issued stern economic warnings regarding proposed United States semiconductor legislation, predicting severe disruptions to global supply chains. Trade representatives argue that protectionist chip laws will stifle technological cooperation and trigger large-scale market retaliation. International financial markets are closely monitoring the diplomatic friction between the two superpowers. Analysts fear that escalating trade tensions could jeopardize post-pandemic economic recovery worldwide.",
-            "tr_note": "Çin, ABD'nin yarı iletken yasasının küresel ekonomik kaosa yol açabileceği konusunda küresel piyasaları uyardı."
-          },
-          {
-            "origin": "Asya-Pasifik",
-            "source": "The Straits Times",
-            "lang": "en",
-            "title": "Which is better for retirement: Rental income or high CPF LIFE payouts",
-            "summary": "Financial planners in Singapore are actively debating the long-term viability of relying on property rental income versus government-backed annuity schemes for retirement. While rental properties offer potential capital appreciation, they also expose landlords to market downturns and vacancy risks. Conversely, structured national savings plans provide predictable monthly payouts with minimal management hassle. Experts advise citizens to diversify their retirement portfolios based on personal risk tolerance.",
-            "tr_note": "Emeklilik için gayrimenkul kira geliri ile devlet destekli tasarruf planları arasındaki finansal avantajlar masaya yatırıldı."
-          }
-        ],
-        "sports": [
-          {
-            "origin": "Türkiye",
-            "source": "Hürriyet",
-            "lang": "tr",
-            "title": "Göztepe’de Stanimir Stoilov Süper Lig’in en istikrarlı ikinci hocası oldu",
-            "summary": "Süper Lig'de devre arasına 22 puanla 10. sırada giren Göztepe'de teknik direktör Stanimir Stoilov gösterdiği performansla dikkat çekiyor. Kulübün başında istikrarlı bir grafik çizen deneyimli teknik adam, ligin en istikrarlı ikinci teknik direktörü unvanını elde etti. Taraftarların sevgilisi haline gelen Stoilov, takımın ikinci yarıdaki hedefleri için hazırlıklarını sürdürüyor. Yönetim ise kadro derinliğini artırmak için transfer çalışmalarına hız kazandırdı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "Fenerbahçe'den Galatasaray'a gidiyor: Milli oyuncu yeşil ışık yaktı",
-            "summary": "Süper Lig'de ara transfer dönemi yaklaşırken kulüpler kadrolarını güçlendirmek için stratejik hamleler yapmaya başladı. Özellikle savunma hattına takviye yapmayı hedefleyen sarı-kırmızılı yönetim, ezeli rakip Fenerbahçe'den Mert Müldür ile ilgileniyor. Milli futbolcunun olası transfer için olumlu sinyaller verdiği iddia edilirken, kulüpler arasındaki görüşmelerin önümüzdeki günlerde hız kazanması bekleniyor. Bu hamle, transfer piyasasında geniş yankı uyandırdı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Küresel",
-            "source": "BBC News",
-            "lang": "en",
-            "title": "Why Donnarumma is struggling - and what Man City should do",
-            "summary": "Football pundits are analyzing the recent string of defensive errors made by Manchester City's star goalkeeper Gianluigi Donnarumma. Tactical experts have dissected his positioning and decision-making during high-pressure matches this season. Coaching staff face difficult choices regarding whether to rest the player or implement specific training drills to restore his confidence. The ongoing debate highlights the immense mental pressures placed on elite athletes in top European leagues.",
-            "tr_note": "Manchester City'nin kalecisi Donnarumma'nın yaşadığı form düşüklüğü ve yaptığı hatalar futbol dünyasında tartışılıyor."
-          }
-        ],
-        "culture": [
-          {
-            "origin": "Türkiye",
-            "source": "Sözcü",
-            "lang": "tr",
-            "title": "500 yıllık İznik çinileri ait olduğu topraklara dönüyor",
-            "summary": "Kültür ve Turizm Bakanlığının yürüttüğü uluslararası kaçakçılıkla mücadele operasyonları meyvelerini vermeye devam ediyor. Yıllar önce yurt dışına kaçırılan tarihi değere sahip 500 yıllık İznik çinileri, ABD'deki müzelerden ve koleksiyonlardan alınarak Türkiye'ye geri getiriliyor. Uzmanlar, bu nadide eserlerin kendi topraklarında sergilenecek olmasının kültürel mirasa sahip çıkmak adına büyük bir zafer olduğunu belirtiyor. Eserlerin sergilenmesi için müze yetkilileri özel güvenlik ve koruma önlemleri aldı.",
-            "tr_note": ""
-          },
-          {
-            "origin": "Birleşik Krallık",
-            "source": "The Guardian",
-            "lang": "en",
-            "title": "‘It was psychological warfare’: AJ Odudu on her I’m a Celebrity jungle nightmare",
-            "summary": "Television presenter AJ Odudu has opened up about her emotionally challenging experience participating in a popular reality survival show. During her time in the jungle camp, she faced intense social friction and public scrutiny that sparked national conversations about institutional prejudice. Despite the psychological toll of the competition, she reflects on the resilience required to navigate high-profile media environments. Her candid interviews have resonated widely with viewers across the UK.",
-            "tr_note": "Ünlü sunucu AJ Odudu, katıldığı bir hayatta kalma yarışmasında yaşadığı psikolojik baskı ve zorlukları anlattı."
-          },
-          {
-            "origin": "ABD",
-            "source": "The New York Times",
-            "lang": "en",
-            "title": "HBO’s ‘Harry Potter’ Series Bets on Millennial Nostalgia. Some Have Franchise Fatigue Instead",
-            "summary": "Streaming giant HBO is moving forward with an ambitious television adaptation of the beloved Harry Potter book series. While studio executives are banking heavily on millennial nostalgia to drive subscriber growth, some longtime fans express franchise fatigue. Critics debate whether reimagining the magical universe so soon is commercially viable or creatively necessary. Production teams face high expectations to honor the original source material while offering a fresh cinematic vision.",
-            "tr_note": "HBO'nun yeni Harry Potter dizi projesi, izleyiciler arasında nostalji heyecanı yaratırken bazı hayranlarda yorgunluğa yol açtı."
-          }
-        ]
-      },
-      "expressions": [
-        {
-          "phrase": "resumes strikes",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to start fighting or attacking again after a pause",
-          "meaning_tr": "saldırıları yeniden başlatmak",
-          "in_context": "Following the ceasefire, Russia resumes strikes across Ukraine."
-        },
-        {
-          "phrase": "crack down on",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to enforce rules more strictly or deal severely with something",
-          "meaning_tr": "sıkı denetim getirmek, üzerine gitmek",
-          "in_context": "Authorities decided to crack down on illegal immigration."
-        },
-        {
-          "phrase": "face financial pressure",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to experience economic difficulties or monetary strain",
-          "meaning_tr": "maddi baskıyla karşı karşıya kalmak",
-          "in_context": "Couriers face financial pressure due to rising operational costs."
-        },
-        {
-          "phrase": "spark a debate",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to cause a discussion or argument to begin",
-          "meaning_tr": "tartışma başlatmak, kıvılcım ateşlemek",
-          "in_context": "The new policy sparked a debate among economic experts."
-        },
-        {
-          "phrase": "keep a close eye on",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to watch someone or something carefully",
-          "meaning_tr": "yakından takip etmek, göz hapsinde tutmak",
-          "in_context": "Investors keep a close eye on changing interest rates."
-        },
-        {
-          "phrase": "bear the brunt",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to suffer the worst part of an unpleasant situation",
-          "meaning_tr": "en büyük zararı veya yükü göğüslemek",
-          "in_context": "Local residents bear the brunt of severe winter storms."
-        },
-        {
-          "phrase": "pave the way",
-          "type": "Phrasal Verb / Collocation / Idiom",
-          "meaning_en": "to create the circumstances for something to happen",
-          "meaning_tr": "zemin hazırlamak, yol açmak",
-          "in_context": "New technological investments pave the way for future growth."
         }
       ]
     }
